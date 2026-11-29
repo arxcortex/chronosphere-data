@@ -14060,6 +14060,16 @@
     "lon": -0.1278,
     "desc": "In 1904 Halford Mackinder told the Royal Geographical Society that whoever held inner Eurasia's pivot area could dominate the world. His heartland theory helped found modern geopolitics.",
     "wiki": "The_Geographical_Pivot_of_History"
+   },
+   {
+    "id": "geo-dawes-plan-1924",
+    "name": "Dawes Plan reschedules German reparations with a foreign loan and ends the Ruhr crisis",
+    "year": 1924,
+    "lat": 51.5074,
+    "lon": -0.1278,
+    "desc": "Signed in London in August 1924, the plan set rising yearly payments and an 800-million-mark loan, about half raised in the US. It ended the Ruhr crisis but left Germany reliant on foreign credit.",
+    "wiki": "Dawes_Plan",
+    "grokipedia": "Dawes_Plan"
    }
   ],
   "polities": [
@@ -17116,6 +17126,16 @@
     "desc": "On 22 February 1946 US diplomat George Kennan cabled Washington from Moscow, tracing Soviet conduct to Russian history and Marxist-Leninist ideology. It became the basis of US containment policy.",
     "wiki": "Long_Telegram",
     "grokipedia": "George_F._Kennan"
+   },
+   {
+    "id": "geo-universal-declaration-of-human-rights-1948",
+    "name": "UN General Assembly adopts the Universal Declaration of Human Rights in Paris",
+    "year": 1948,
+    "lat": 48.8622,
+    "lon": 2.2876,
+    "desc": "On 10 December 1948 the UN General Assembly voted 48-0, with eight abstentions, for a 30-article list of rights owed to all people. It became the template for later human rights law.",
+    "wiki": "Universal_Declaration_of_Human_Rights",
+    "grokipedia": "Universal_Declaration_of_Human_Rights"
    }
   ],
   "polities": [
