@@ -26898,6 +26898,16 @@
     "desc": "In 2021 President Nayib Bukele's El Salvador became the first country to make bitcoin legal tender. Public use stayed low, and the country dropped bitcoin's legal-tender status in 2025.",
     "wiki": "Bitcoin_in_El_Salvador",
     "grokipedia": "Bitcoin_in_El_Salvador"
+   },
+   {
+    "id": "geo-guinea-coup-2021",
+    "name": "Guinea's special forces depose President Alpha Condé in Conakry",
+    "year": 2021,
+    "lat": 9.51,
+    "lon": -13.7175,
+    "desc": "On 5 September 2021 Col. Mamady Doumbouya's special forces seized Condé, who had changed the constitution to win a third term. Guinea joined West Africa's run of military takeovers.",
+    "wiki": "2021_Guinean_coup_d'état",
+    "grokipedia": "2021_Guinean_coup_d'état"
    }
   ],
   "polities": [
