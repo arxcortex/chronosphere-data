@@ -4881,6 +4881,16 @@
     "desc": "Crowned shah in 1501, the Safavid founder proclaimed a Shia state and began forcibly converting Iran's largely Sunni population. It made Iran the Shia heartland it remains today.",
     "wiki": "Safavid_conversion_of_Iran_to_Shia_Islam",
     "grokipedia": "Safavid_conversion_of_Iran_to_Shia_Islam"
+   },
+   {
+    "id": "religion-erasmus-praise-of-folly-1511",
+    "name": "Erasmus's In Praise of Folly is printed, mocking popes, monks and theologians",
+    "year": 1511,
+    "lat": 48.8566,
+    "lon": 2.3522,
+    "desc": "First printed in Paris in June 1511, Erasmus's Latin satire mocked superstition and church abuses. Hugely popular, it was later seen as helping prepare the way for the Reformation.",
+    "wiki": "In_Praise_of_Folly",
+    "grokipedia": "In_Praise_of_Folly"
    }
   ],
   "polities": [
@@ -7627,6 +7637,16 @@
     "desc": "In May 1873 Prussia passed the May Laws, putting the training and appointment of Catholic clergy under state control. By 1878 nearly 1,800 priests were jailed or exiled, but the Centre Party grew.",
     "wiki": "Kulturkampf",
     "grokipedia": "Kulturkampf"
+   },
+   {
+    "id": "religion-lateran-treaty-1929",
+    "name": "Mussolini's Italy and the Holy See sign the Lateran Treaty, creating Vatican City",
+    "year": 1929,
+    "lat": 41.8859,
+    "lon": 12.5057,
+    "desc": "On 11 February 1929 Cardinal Gasparri and Mussolini signed pacts recognizing papal sovereignty over Vatican City. Italy paid for the lost Papal States, settling the Roman Question.",
+    "wiki": "Lateran_Treaty",
+    "grokipedia": "Lateran_Treaty"
    }
   ],
   "polities": [
