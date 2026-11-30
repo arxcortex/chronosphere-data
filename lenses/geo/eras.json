@@ -14070,6 +14070,16 @@
     "desc": "Signed in London in August 1924, the plan set rising yearly payments and an 800-million-mark loan, about half raised in the US. It ended the Ruhr crisis but left Germany reliant on foreign credit.",
     "wiki": "Dawes_Plan",
     "grokipedia": "Dawes_Plan"
+   },
+   {
+    "id": "geo-occupation-of-the-ruhr-1923",
+    "name": "France and Belgium occupy the Ruhr over unpaid German reparations",
+    "year": 1923,
+    "lat": 51.4556,
+    "lon": 7.0116,
+    "desc": "French and Belgian troops entered Germany's industrial heartland on 11 January 1923 after Berlin defaulted on reparations. German passive resistance fed hyperinflation and set up the 1924 Dawes Plan.",
+    "wiki": "Occupation_of_the_Ruhr",
+    "grokipedia": "Occupation_of_the_Ruhr"
    }
   ],
   "polities": [
@@ -34380,6 +34390,16 @@
     "desc": "Youth protests over a social media ban and graft forced K. P. Sharma Oli to resign on 9 September 2025 as parliament burned. Interim PM Sushila Karki dissolved the house and called a March 2026 vote.",
     "wiki": "2025_Nepalese_Gen_Z_protests",
     "grokipedia": "2025_Nepalese_Gen_Z_protests"
+   },
+   {
+    "id": "geo-gaza-ceasefire-2025",
+    "name": "Israel and Hamas begin the first phase of a US-brokered Gaza ceasefire",
+    "year": 2025,
+    "lat": 31.5017,
+    "lon": 34.4668,
+    "desc": "Under Trump's plan, the truce took effect on 10 October 2025, swapping living hostages for about 2,000 Palestinian prisoners. It paused two years of war, though violations went on.",
+    "wiki": "Gaza_peace_plan",
+    "grokipedia": "Israel–Hamas_war"
    }
   ],
   "polities": [
