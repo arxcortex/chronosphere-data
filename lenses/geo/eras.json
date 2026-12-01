@@ -12917,6 +12917,16 @@
     "desc": "Published in Leipzig in 1911, Michels's study of Germany's Social Democrats argued that 'who says organization, says oligarchy.' It became a founding text of elite theory.",
     "wiki": "Political_Parties",
     "grokipedia": "Political_Parties"
+   },
+   {
+    "id": "geo-lenin-imperialism-1917",
+    "name": "Lenin's Imperialism, the Highest Stage of Capitalism ties empire to finance capital",
+    "year": 1917,
+    "lat": 59.9343,
+    "lon": 30.3351,
+    "desc": "Written in 1916 and published in Petrograd in 1917, it argued that bank and industrial capital had fused into a financial oligarchy driving colonial rivalry and the First World War.",
+    "wiki": "Imperialism,_the_Highest_Stage_of_Capitalism",
+    "grokipedia": "Imperialism,_the_Highest_Stage_of_Capitalism"
    }
   ],
   "polities": [
@@ -14090,16 +14100,6 @@
     "desc": "French and Belgian troops entered Germany's industrial heartland on 11 January 1923 after Berlin defaulted on reparations. German passive resistance fed hyperinflation and set up the 1924 Dawes Plan.",
     "wiki": "Occupation_of_the_Ruhr",
     "grokipedia": "Occupation_of_the_Ruhr"
-   },
-   {
-    "id": "geo-lenin-imperialism-1917",
-    "name": "Lenin's Imperialism, the Highest Stage of Capitalism ties empire to finance capital",
-    "year": 1917,
-    "lat": 59.9343,
-    "lon": 30.3351,
-    "desc": "Written in 1916 and published in Petrograd in 1917, it argued that bank and industrial capital had fused into a financial oligarchy driving colonial rivalry and the First World War.",
-    "wiki": "Imperialism,_the_Highest_Stage_of_Capitalism",
-    "grokipedia": "Imperialism,_the_Highest_Stage_of_Capitalism"
    }
   ],
   "polities": [
