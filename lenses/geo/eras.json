@@ -12907,6 +12907,16 @@
     "desc": "In 1902 the English economist J. A. Hobson argued that capital with no profitable outlet at home drove Britain to empire abroad. Lenin drew on the book for his 1916 Imperialism.",
     "wiki": "Imperialism_(Hobson_book)",
     "grokipedia": "Imperialism_(Hobson_book)"
+   },
+   {
+    "id": "geo-michels-iron-law-of-oligarchy-1911",
+    "name": "Robert Michels's Political Parties sets out the 'iron law of oligarchy'",
+    "year": 1911,
+    "lat": 51.3397,
+    "lon": 12.3731,
+    "desc": "Published in Leipzig in 1911, Michels's study of Germany's Social Democrats argued that 'who says organization, says oligarchy.' It became a founding text of elite theory.",
+    "wiki": "Political_Parties",
+    "grokipedia": "Political_Parties"
    }
   ],
   "polities": [
@@ -17146,6 +17156,16 @@
     "desc": "On 10 December 1948 the UN General Assembly voted 48-0, with eight abstentions, for a 30-article list of rights owed to all people. It became the template for later human rights law.",
     "wiki": "Universal_Declaration_of_Human_Rights",
     "grokipedia": "Universal_Declaration_of_Human_Rights"
+   },
+   {
+    "id": "geo-churchill-iron-curtain-speech-1946",
+    "name": "Churchill warns of an 'iron curtain' across Europe in a speech at Fulton, Missouri",
+    "year": 1946,
+    "lat": 38.8473,
+    "lon": -91.9488,
+    "desc": "On 5 March 1946, with Truman present, Churchill said an iron curtain had fallen from Stettin to Trieste and urged a US-British special relationship. It became an early marker of the Cold War.",
+    "wiki": "Fulton_Speech",
+    "grokipedia": "Iron_Curtain"
    }
   ],
   "polities": [
@@ -30666,6 +30686,16 @@
     "desc": "On 19 November 2023 Yemen's Houthis hijacked the Galaxy Leader, citing Gaza, then struck ships near Bab el-Mandeb. Carriers rerouted around Africa, choking a lane for about 10% of world trade.",
     "wiki": "Red_Sea_crisis",
     "grokipedia": "Red_Sea_crisis"
+   },
+   {
+    "id": "geo-karabakh-offensive-2023",
+    "name": "Azerbaijan's offensive ends Artsakh as Nagorno-Karabakh's Armenians flee",
+    "year": 2023,
+    "lat": 39.8153,
+    "lon": 46.7519,
+    "desc": "Azerbaijan attacked on 19 September 2023 and Artsakh surrendered a day later; over 100,000 ethnic Armenians fled. It ended three decades of Armenian self-rule in Nagorno-Karabakh.",
+    "wiki": "2023_Azerbaijani_offensive_in_Nagorno-Karabakh",
+    "grokipedia": "2023_Azerbaijani_offensive_in_Nagorno-Karabakh"
    }
   ],
   "polities": [
