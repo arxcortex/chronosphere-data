@@ -14090,6 +14090,16 @@
     "desc": "French and Belgian troops entered Germany's industrial heartland on 11 January 1923 after Berlin defaulted on reparations. German passive resistance fed hyperinflation and set up the 1924 Dawes Plan.",
     "wiki": "Occupation_of_the_Ruhr",
     "grokipedia": "Occupation_of_the_Ruhr"
+   },
+   {
+    "id": "geo-lenin-imperialism-1917",
+    "name": "Lenin's Imperialism, the Highest Stage of Capitalism ties empire to finance capital",
+    "year": 1917,
+    "lat": 59.9343,
+    "lon": 30.3351,
+    "desc": "Written in 1916 and published in Petrograd in 1917, it argued that bank and industrial capital had fused into a financial oligarchy driving colonial rivalry and the First World War.",
+    "wiki": "Imperialism,_the_Highest_Stage_of_Capitalism",
+    "grokipedia": "Imperialism,_the_Highest_Stage_of_Capitalism"
    }
   ],
   "polities": [
@@ -17166,6 +17176,16 @@
     "desc": "On 5 March 1946, with Truman present, Churchill said an iron curtain had fallen from Stettin to Trieste and urged a US-British special relationship. It became an early marker of the Cold War.",
     "wiki": "Fulton_Speech",
     "grokipedia": "Iron_Curtain"
+   },
+   {
+    "id": "geo-north-atlantic-treaty-1949",
+    "name": "Twelve nations sign the North Atlantic Treaty in Washington, founding NATO",
+    "year": 1949,
+    "lat": 38.8936,
+    "lon": -77.0286,
+    "desc": "Signed on 4 April 1949, its Article 5 treats an armed attack on one member in Europe or North America as an attack on all. It bound the US to Western Europe's defense in the Cold War.",
+    "wiki": "North_Atlantic_Treaty",
+    "grokipedia": "North_Atlantic_Treaty"
    }
   ],
   "polities": [
