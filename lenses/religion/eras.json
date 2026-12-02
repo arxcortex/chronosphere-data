@@ -564,6 +564,15 @@
     "desc": "From about 1250 BCE Shang diviners at Anyang cracked ox bones and turtle shells to put questions to ancestors and gods. Their carved records are the earliest large body of Chinese writing.",
     "wiki": "Oracle_bone",
     "grokipedia": "Oracle_bone"
+   },
+   {
+    "id": "religion-babylonian-exile--586",
+    "name": "Babylonian Exile",
+    "year": -586,
+    "lat": 32.5419,
+    "lon": 44.421,
+    "desc": "Nebuchadnezzar destroys Jerusalem and deports the Judean elite to Babylon. In exile the Torah is compiled; Yahweh becomes the universal creator rather than a tribal god; a synagogue-and-text religion replaces the cult of the temple.",
+    "wiki": "Babylonian_captivity"
    }
   ],
   "polities": [
@@ -1103,15 +1112,6 @@
     "lon": 60,
     "desc": "Ahura Mazda against Angra Mainyu — the first systematic dualism of good and evil, with a final judgment and bodily resurrection. Zoroastrianism's vocabulary will flow into Judaism, Christianity, and Islam.",
     "wiki": "Zoroaster"
-   },
-   {
-    "id": "religion-babylonian-exile--586",
-    "name": "Babylonian Exile",
-    "year": -586,
-    "lat": 32.5419,
-    "lon": 44.421,
-    "desc": "Nebuchadnezzar destroys Jerusalem and deports the Judean elite to Babylon. In exile the Torah is compiled; Yahweh becomes the universal creator rather than a tribal god; a synagogue-and-text religion replaces the cult of the temple.",
-    "wiki": "Babylonian_captivity"
    },
    {
     "id": "religion-edict-of-cyrus-return-to-zion--539",
