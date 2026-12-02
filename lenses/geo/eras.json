@@ -31,6 +31,16 @@
     "lon": 31.22,
     "desc": "Traditionally credited to King Narmer, the unification of the Two Lands creates the first territorial nation-state in history. The capital at Memphis, founded at the head of the Delta, will anchor Egyptian civilization for 3,000 years.",
     "wiki": "Narmer"
+   },
+   {
+    "id": "geo-founding-of-carthage--814",
+    "name": "Phoenician merchants from Tyre settle Carthage on the North African coast",
+    "year": -814,
+    "lat": 36.8528,
+    "lon": 10.3233,
+    "desc": "Merchants from Tyre settled Carthage in what is now Tunisia, traditionally in 814 BCE. Its navy and trade built an empire that ruled the western Mediterranean until it lost the Punic Wars to Rome.",
+    "wiki": "Ancient_Carthage",
+    "grokipedia": "Ancient_Carthage"
    }
   ],
   "polities": [
@@ -25108,6 +25118,16 @@
     "desc": "On 15 May 2020 the US Commerce Department barred Huawei from chips made abroad with US technology or software. It showed Washington could use its grip on chip tools to choke a Chinese champion.",
     "wiki": "Huawei",
     "grokipedia": "Huawei"
+   },
+   {
+    "id": "geo-tigray-war-begins-2020",
+    "name": "Ethiopia goes to war with Tigray's ruling TPLF after attacks on federal army bases",
+    "year": 2020,
+    "lat": 13.4967,
+    "lon": 39.4753,
+    "desc": "In November 2020 Abiy Ahmed's government launched an offensive in Tigray, joined by Eritrea, after TPLF forces hit army bases. The two-year war brought famine and ended in a 2022 Pretoria truce.",
+    "wiki": "Tigray_war",
+    "grokipedia": "Ethiopian_civil_conflict_(2018–present)"
    }
   ],
   "polities": [
