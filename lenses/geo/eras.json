@@ -41,6 +41,25 @@
     "desc": "Merchants from Tyre settled Carthage in what is now Tunisia, traditionally in 814 BCE. Its navy and trade built an empire that ruled the western Mediterranean until it lost the Punic Wars to Rome.",
     "wiki": "Ancient_Carthage",
     "grokipedia": "Ancient_Carthage"
+   },
+   {
+    "id": "geo-founding-of-the-roman-republic--509",
+    "name": "Founding of the Roman Republic",
+    "year": -509,
+    "lat": 41.89,
+    "lon": 12.48,
+    "desc": "Rome expels Tarquinius Superbus, its last king, and establishes a republic of consuls, Senate, and popular assemblies. The constitutional framework will outlast Rome itself — every later republic from Venice to the United States draws on its vocabulary.",
+    "wiki": "Roman_Republic"
+   },
+   {
+    "id": "geo-cleisthenes-reforms--508",
+    "name": "Cleisthenes regroups Athenians into ten tribes and founds the democracy",
+    "year": -508,
+    "lat": 37.9747,
+    "lon": 23.7224,
+    "desc": "In 508 BCE, after Athenians drove out the Spartan-backed Isagoras, Cleisthenes split citizens into ten tribes by deme. His reforms put Athens on a democratic footing and added ostracism.",
+    "wiki": "Cleisthenes",
+    "grokipedia": "Cleisthenes"
    }
   ],
   "polities": [
@@ -488,15 +507,6 @@
     "wiki": "Gautama_Buddha"
    },
    {
-    "id": "geo-founding-of-the-roman-republic--509",
-    "name": "Founding of the Roman Republic",
-    "year": -509,
-    "lat": 41.89,
-    "lon": 12.48,
-    "desc": "Rome expels Tarquinius Superbus, its last king, and establishes a republic of consuls, Senate, and popular assemblies. The constitutional framework will outlast Rome itself — every later republic from Venice to the United States draws on its vocabulary.",
-    "wiki": "Roman_Republic"
-   },
-   {
     "id": "geo-delian-treasury-to-athens--454",
     "name": "Athens moves the Delian League treasury from Delos to Athens",
     "year": -454,
@@ -516,16 +526,6 @@
     "wiki": "Alexander_the_Great"
    },
    {
-    "id": "geo-cleisthenes-reforms--508",
-    "name": "Cleisthenes regroups Athenians into ten tribes and founds the democracy",
-    "year": -508,
-    "lat": 37.9747,
-    "lon": 23.7224,
-    "desc": "In 508 BCE, after Athenians drove out the Spartan-backed Isagoras, Cleisthenes split citizens into ten tribes by deme. His reforms put Athens on a democratic footing and added ostracism.",
-    "wiki": "Cleisthenes",
-    "grokipedia": "Cleisthenes"
-   },
-   {
     "id": "geo-battle-of-zama--202",
     "name": "Scipio Africanus defeats Hannibal at Zama, ending the Second Punic War",
     "year": -202,
@@ -534,6 +534,92 @@
     "desc": "In 202 BCE Scipio Africanus defeated Hannibal at Zama, in what is now Tunisia. Carthage sued for peace, ending the Second Punic War and its days as a Mediterranean power.",
     "wiki": "Battle_of_Zama",
     "grokipedia": "Battle_of_Zama"
+   },
+   {
+    "id": "geo-crossing-of-the-rubicon--49",
+    "name": "Crossing of the Rubicon",
+    "year": -49,
+    "lat": 44.09,
+    "lon": 12.39,
+    "desc": "Caesar leads the 13th Legion across the Rubicon, a small river marking the boundary between his province of Cisalpine Gaul and Italy proper. The act is constitutionally treasonous. Alea iacta est — the die is cast.",
+    "wiki": "Crossing_the_Rubicon"
+   },
+   {
+    "id": "geo-battle-of-carrhae--53",
+    "name": "Battle of Carrhae",
+    "year": -53,
+    "lat": 36.86,
+    "lon": 39.03,
+    "desc": "Crassus, seeking glory equal to Caesar's and Pompey's, leads seven Roman legions into Parthian territory. Parthian horse archers annihilate them. Crassus is killed; molten gold reportedly poured down his throat. The Euphrates becomes Rome's permanent eastern limit.",
+    "wiki": "Battle_of_Carrhae"
+   },
+   {
+    "id": "geo-debate-on-salt-and-iron--81",
+    "name": "Han court stages the Debate on Salt and Iron",
+    "year": -81,
+    "lat": 34.3,
+    "lon": 108.86,
+    "desc": "In 81 BCE Confucian scholars at Chang'an debated the ministers who ran the Han salt and iron monopolies. The monopolies survived, and Huan Kuan's record keeps both sides of the argument.",
+    "wiki": "Discourses_on_Salt_and_Iron"
+   },
+   {
+    "id": "geo-han-taixue-imperial-academy--124",
+    "name": "Emperor Wu founds the Imperial Academy to train Han officials in the Confucian classics",
+    "year": -124,
+    "lat": 34.3,
+    "lon": 108.86,
+    "desc": "In 124 BCE Emperor Wu approved Gongsun Hong's plan for fifty students under the court erudites at Chang'an. The Taixue tied office to the classics, a link China kept until 1905.",
+    "wiki": "Taixue"
+   },
+   {
+    "id": "geo-qin-unifies-china-legalist-state--221",
+    "name": "Qin conquers the last rival state and builds China's first empire on Legalist lines",
+    "year": -221,
+    "lat": 34.33,
+    "lon": 108.71,
+    "desc": "In 221 BCE Qin took Qi, and Ying Zheng named himself First Emperor, ruling through 36 commanderies. The Han kept his Legalist-built system of law and appointed officials as the imperial template.",
+    "wiki": "Qin's_wars_of_unification",
+    "grokipedia": "Legalism_(Chinese_philosophy)"
+   },
+   {
+    "id": "geo-lex-gabinia-pompey-pirates--67",
+    "name": "Rome's assembly gives Pompey command of the whole Mediterranean to crush the pirates",
+    "year": -67,
+    "lat": 41.8925,
+    "lon": 12.4853,
+    "desc": "In 67 BCE, over Senate objections, the Gabinian law gave Pompey command of the sea and its coasts; he beat the pirates in three months. His sweeping powers became a model for Augustus.",
+    "wiki": "Cilician_pirates",
+    "grokipedia": "Cilician_pirates"
+   },
+   {
+    "id": "geo-sima-qian-completes-shiji--94",
+    "name": "Sima Qian completes the Shiji, the model for China's dynastic histories",
+    "year": -94,
+    "lat": 34.3,
+    "lon": 108.87,
+    "desc": "About 94 BCE Han historian Sima Qian, castrated for defending a disgraced general, finished the Shiji, a history from the Yellow Emperor to his day. It set the form for China's official histories.",
+    "wiki": "Shiji",
+    "grokipedia": "Sima_Qian"
+   },
+   {
+    "id": "geo-cicero-de-re-publica--51",
+    "name": "Cicero finishes De re publica, his dialogue on the best Roman state",
+    "year": -51,
+    "lat": 41.8925,
+    "lon": 12.4853,
+    "desc": "Between 54 and 51 BCE Cicero wrote De re publica, a dialogue modeled on Plato's Republic about the ideal Roman state. Its idea of a natural law binding all nations shaped later legal thought.",
+    "wiki": "De_re_publica",
+    "grokipedia": "De_re_publica"
+   },
+   {
+    "id": "geo-battle-of-cynoscephalae--197",
+    "name": "Rome's legions break Philip V's phalanx at Cynoscephalae",
+    "year": -197,
+    "lat": 39.43,
+    "lon": 22.55,
+    "desc": "In June 197 BCE Flamininus's Roman-Aetolian army routed Philip V of Macedon in Thessaly. Macedon kept its throne but gave up its Greek conquests and never again checked Rome's rise in the east.",
+    "wiki": "Battle_of_Cynoscephalae",
+    "grokipedia": "Battle_of_Cynoscephalae"
    }
   ],
   "polities": [
@@ -963,92 +1049,6 @@
     "wiki": "Assassination_of_Julius_Caesar"
    },
    {
-    "id": "geo-crossing-of-the-rubicon--49",
-    "name": "Crossing of the Rubicon",
-    "year": -49,
-    "lat": 44.09,
-    "lon": 12.39,
-    "desc": "Caesar leads the 13th Legion across the Rubicon, a small river marking the boundary between his province of Cisalpine Gaul and Italy proper. The act is constitutionally treasonous. Alea iacta est — the die is cast.",
-    "wiki": "Crossing_the_Rubicon"
-   },
-   {
-    "id": "geo-battle-of-carrhae--53",
-    "name": "Battle of Carrhae",
-    "year": -53,
-    "lat": 36.86,
-    "lon": 39.03,
-    "desc": "Crassus, seeking glory equal to Caesar's and Pompey's, leads seven Roman legions into Parthian territory. Parthian horse archers annihilate them. Crassus is killed; molten gold reportedly poured down his throat. The Euphrates becomes Rome's permanent eastern limit.",
-    "wiki": "Battle_of_Carrhae"
-   },
-   {
-    "id": "geo-debate-on-salt-and-iron--81",
-    "name": "Han court stages the Debate on Salt and Iron",
-    "year": -81,
-    "lat": 34.3,
-    "lon": 108.86,
-    "desc": "In 81 BCE Confucian scholars at Chang'an debated the ministers who ran the Han salt and iron monopolies. The monopolies survived, and Huan Kuan's record keeps both sides of the argument.",
-    "wiki": "Discourses_on_Salt_and_Iron"
-   },
-   {
-    "id": "geo-han-taixue-imperial-academy--124",
-    "name": "Emperor Wu founds the Imperial Academy to train Han officials in the Confucian classics",
-    "year": -124,
-    "lat": 34.3,
-    "lon": 108.86,
-    "desc": "In 124 BCE Emperor Wu approved Gongsun Hong's plan for fifty students under the court erudites at Chang'an. The Taixue tied office to the classics, a link China kept until 1905.",
-    "wiki": "Taixue"
-   },
-   {
-    "id": "geo-qin-unifies-china-legalist-state--221",
-    "name": "Qin conquers the last rival state and builds China's first empire on Legalist lines",
-    "year": -221,
-    "lat": 34.33,
-    "lon": 108.71,
-    "desc": "In 221 BCE Qin took Qi, and Ying Zheng named himself First Emperor, ruling through 36 commanderies. The Han kept his Legalist-built system of law and appointed officials as the imperial template.",
-    "wiki": "Qin's_wars_of_unification",
-    "grokipedia": "Legalism_(Chinese_philosophy)"
-   },
-   {
-    "id": "geo-lex-gabinia-pompey-pirates--67",
-    "name": "Rome's assembly gives Pompey command of the whole Mediterranean to crush the pirates",
-    "year": -67,
-    "lat": 41.8925,
-    "lon": 12.4853,
-    "desc": "In 67 BCE, over Senate objections, the Gabinian law gave Pompey command of the sea and its coasts; he beat the pirates in three months. His sweeping powers became a model for Augustus.",
-    "wiki": "Cilician_pirates",
-    "grokipedia": "Cilician_pirates"
-   },
-   {
-    "id": "geo-sima-qian-completes-shiji--94",
-    "name": "Sima Qian completes the Shiji, the model for China's dynastic histories",
-    "year": -94,
-    "lat": 34.3,
-    "lon": 108.87,
-    "desc": "About 94 BCE Han historian Sima Qian, castrated for defending a disgraced general, finished the Shiji, a history from the Yellow Emperor to his day. It set the form for China's official histories.",
-    "wiki": "Shiji",
-    "grokipedia": "Sima_Qian"
-   },
-   {
-    "id": "geo-cicero-de-re-publica--51",
-    "name": "Cicero finishes De re publica, his dialogue on the best Roman state",
-    "year": -51,
-    "lat": 41.8925,
-    "lon": 12.4853,
-    "desc": "Between 54 and 51 BCE Cicero wrote De re publica, a dialogue modeled on Plato's Republic about the ideal Roman state. Its idea of a natural law binding all nations shaped later legal thought.",
-    "wiki": "De_re_publica",
-    "grokipedia": "De_re_publica"
-   },
-   {
-    "id": "geo-battle-of-cynoscephalae--197",
-    "name": "Rome's legions break Philip V's phalanx at Cynoscephalae",
-    "year": -197,
-    "lat": 39.43,
-    "lon": 22.55,
-    "desc": "In June 197 BCE Flamininus's Roman-Aetolian army routed Philip V of Macedon in Thessaly. Macedon kept its throne but gave up its Greek conquests and never again checked Rome's rise in the east.",
-    "wiki": "Battle_of_Cynoscephalae",
-    "grokipedia": "Battle_of_Cynoscephalae"
-   },
-   {
     "id": "geo-second-triumvirate-lex-titia--43",
     "name": "Lex Titia makes Octavian, Antony and Lepidus Rome's legal triumvirs",
     "year": -43,
@@ -1057,6 +1057,34 @@
     "desc": "On 27 November 43 BCE the lex Titia gave Octavian, Antony and Lepidus near-absolute power for five years. Their proscriptions and war on Caesar's assassins hastened the end of the Roman Republic.",
     "wiki": "Second_Triumvirate",
     "grokipedia": "Second_Triumvirate"
+   },
+   {
+    "id": "geo-eruption-of-vesuvius-79",
+    "name": "Eruption of Vesuvius",
+    "year": 79,
+    "lat": 40.82,
+    "lon": 14.43,
+    "desc": "Vesuvius erupts on August 24 (traditional date), burying Pompeii and Herculaneum under volcanic ash. The eruption kills perhaps 16,000 and preserves, in near-perfect condition, a snapshot of Roman daily life that archaeology would begin excavating 1,700 years later.",
+    "wiki": "Eruption_of_Mount_Vesuvius_in_79_AD"
+   },
+   {
+    "id": "geo-invention-of-paper-105",
+    "name": "Invention of Paper",
+    "year": 105,
+    "lat": 34.25,
+    "lon": 108.94,
+    "desc": "The Han court official Cai Lun presents a process for making paper from tree bark, hemp, and old rags. The invention will take a thousand years to reach Europe but will, when it does, make printing economically feasible.",
+    "wiki": "History_of_paper"
+   },
+   {
+    "id": "geo-octavian-named-augustus--27",
+    "name": "Rome's Senate names Octavian Augustus, launching the principate",
+    "year": -27,
+    "lat": 41.893,
+    "lon": 12.4853,
+    "desc": "In January 27 BCE Octavian handed power back to the Senate, which gave him key provinces and their legions and, on 16 January, the name Augustus. The Republic gave way to rule by one man.",
+    "wiki": "Augustus",
+    "grokipedia": "Augustus"
    }
   ],
   "polities": [
@@ -1846,24 +1874,6 @@
     "wiki": "Trajan"
    },
    {
-    "id": "geo-eruption-of-vesuvius-79",
-    "name": "Eruption of Vesuvius",
-    "year": 79,
-    "lat": 40.82,
-    "lon": 14.43,
-    "desc": "Vesuvius erupts on August 24 (traditional date), burying Pompeii and Herculaneum under volcanic ash. The eruption kills perhaps 16,000 and preserves, in near-perfect condition, a snapshot of Roman daily life that archaeology would begin excavating 1,700 years later.",
-    "wiki": "Eruption_of_Mount_Vesuvius_in_79_AD"
-   },
-   {
-    "id": "geo-invention-of-paper-105",
-    "name": "Invention of Paper",
-    "year": 105,
-    "lat": 34.25,
-    "lon": 108.94,
-    "desc": "The Han court official Cai Lun presents a process for making paper from tree bark, hemp, and old rags. The invention will take a thousand years to reach Europe but will, when it does, make printing economically feasible.",
-    "wiki": "History_of_paper"
-   },
-   {
     "id": "geo-marcus-aurelius-meditations-170",
     "name": "Marcus Aurelius writes his Stoic Meditations while campaigning on the Danube frontier",
     "year": 170,
@@ -1874,14 +1884,13 @@
     "grokipedia": "Meditations"
    },
    {
-    "id": "geo-octavian-named-augustus--27",
-    "name": "Rome's Senate names Octavian Augustus, launching the principate",
-    "year": -27,
-    "lat": 41.893,
-    "lon": 12.4853,
-    "desc": "In January 27 BCE Octavian handed power back to the Senate, which gave him key provinces and their legions and, on 16 January, the name Augustus. The Republic gave way to rule by one man.",
-    "wiki": "Augustus",
-    "grokipedia": "Augustus"
+    "id": "geo-sack-of-rome-by-the-visigoths-410",
+    "name": "Sack of Rome by the Visigoths",
+    "year": 410,
+    "lat": 41.8955,
+    "lon": 12.4823,
+    "desc": "Alaric's Visigoths enter Rome and sack the city for three days. The symbolic blow is greater than the material damage — the city has not been taken by a foreign enemy in 800 years. Augustine's *City of God* is written in response.",
+    "wiki": "Sack_of_Rome_(410)"
    }
   ],
   "polities": [
@@ -2717,15 +2726,6 @@
     "wiki": "Romulus_Augustulus"
    },
    {
-    "id": "geo-sack-of-rome-by-the-visigoths-410",
-    "name": "Sack of Rome by the Visigoths",
-    "year": 410,
-    "lat": 41.8955,
-    "lon": 12.4823,
-    "desc": "Alaric's Visigoths enter Rome and sack the city for three days. The symbolic blow is greater than the material damage — the city has not been taken by a foreign enemy in 800 years. Augustine's *City of God* is written in response.",
-    "wiki": "Sack_of_Rome_(410)"
-   },
-   {
     "id": "geo-baptism-of-clovis-496",
     "name": "Baptism of Clovis",
     "year": 496,
@@ -2733,6 +2733,25 @@
     "lon": 4.03,
     "desc": "The Frankish king Clovis is baptized at Reims by Bishop Remigius. The first Germanic king to convert to Nicene Christianity rather than Arianism, the act aligns the Franks with the Roman Church and sets the foundation for medieval Western Christendom.",
     "wiki": "Clovis_I"
+   },
+   {
+    "id": "geo-death-of-muhammad-632",
+    "name": "Death of Muhammad",
+    "year": 632,
+    "lat": 24.4672,
+    "lon": 39.6111,
+    "desc": "Muhammad dies at Medina in June 632, ten years after the Hijra. Abu Bakr becomes the first caliph and spends two years bringing the Arabian tribes back under Medina.",
+    "wiki": "Muhammad"
+   },
+   {
+    "id": "geo-salic-law-507",
+    "name": "Clovis has the Salian Franks' customary law written down as the Salic law",
+    "year": 507,
+    "lat": 48.8566,
+    "lon": 2.3522,
+    "desc": "Clovis I had the Franks' customary law compiled in Late Latin between 507 and 511. Its later use to bar women from inheriting the throne shaped royal succession in France for centuries.",
+    "wiki": "Salic_law",
+    "grokipedia": "Salic_law"
    }
   ],
   "polities": [
@@ -3363,15 +3382,6 @@
   "desc": "Twenty-five years of war between Byzantium and Persia end in 628 with both empires exhausted. Within a decade, armies from Medina break them both at Yarmouk and al-Qadisiyyah in 636.",
   "events": [
    {
-    "id": "geo-death-of-muhammad-632",
-    "name": "Death of Muhammad",
-    "year": 632,
-    "lat": 24.4672,
-    "lon": 39.6111,
-    "desc": "Muhammad dies at Medina in June 632, ten years after the Hijra. Abu Bakr becomes the first caliph and spends two years bringing the Arabian tribes back under Medina.",
-    "wiki": "Muhammad"
-   },
-   {
     "id": "geo-battle-of-the-yarmuk-636",
     "name": "Battle of the Yarmuk",
     "year": 636,
@@ -3417,14 +3427,14 @@
     "wiki": "Battle_of_Nahavand"
    },
    {
-    "id": "geo-salic-law-507",
-    "name": "Clovis has the Salian Franks' customary law written down as the Salic law",
-    "year": 507,
-    "lat": 48.8566,
-    "lon": 2.3522,
-    "desc": "Clovis I had the Franks' customary law compiled in Late Latin between 507 and 511. Its later use to bar women from inheriting the throne shaped royal succession in France for centuries.",
-    "wiki": "Salic_law",
-    "grokipedia": "Salic_law"
+    "id": "geo-tang-code-commentary-653",
+    "name": "Tang court adds an official commentary to its Confucian-Legalist law code",
+    "year": 653,
+    "lat": 34.27,
+    "lon": 108.95,
+    "desc": "In 653 Gaozong's court issued the Tanglü shuyi, glossing a 502-article code that fixed penalties by rank and kinship. It is the oldest Chinese code to survive whole and a model for East Asian law.",
+    "wiki": "Tang_Code",
+    "grokipedia": "Tang_dynasty"
    }
   ],
   "polities": [
@@ -4194,16 +4204,6 @@
     "grokipedia": "Kingdom_of_Dublin"
    },
    {
-    "id": "geo-tang-code-commentary-653",
-    "name": "Tang court adds an official commentary to its Confucian-Legalist law code",
-    "year": 653,
-    "lat": 34.27,
-    "lon": 108.95,
-    "desc": "In 653 Gaozong's court issued the Tanglü shuyi, glossing a 502-article code that fixed penalties by rank and kinship. It is the oldest Chinese code to survive whole and a model for East Asian law.",
-    "wiki": "Tang_Code",
-    "grokipedia": "Tang_dynasty"
-   },
-   {
     "id": "geo-battle-of-hastings-1066",
     "name": "Duke William defeats and kills King Harold at Hastings, starting the Norman Conquest",
     "year": 1066,
@@ -4212,6 +4212,24 @@
     "desc": "On 14 October 1066 Duke William's army beat Harold Godwinson's English host near Hastings, and William was crowned on Christmas Day. Norman lords soon replaced England's old ruling class.",
     "wiki": "Battle_of_Hastings",
     "grokipedia": "Battle_of_Hastings"
+   },
+   {
+    "id": "geo-council-of-clermont-1095",
+    "name": "Council of Clermont",
+    "year": 1095,
+    "lat": 45.78,
+    "lon": 3.08,
+    "desc": "Pope Urban II preaches the First Crusade, calling on Western Christendom to aid the Byzantines and recover Jerusalem. The speech — of which no transcript survives — becomes the most consequential papal address in medieval history.",
+    "wiki": "Council_of_Clermont"
+   },
+   {
+    "id": "geo-battle-of-manzikert-1071",
+    "name": "Battle of Manzikert",
+    "year": 1071,
+    "lat": 39.15,
+    "lon": 41.28,
+    "desc": "The Seljuk Turks destroy the Byzantine field army and capture Emperor Romanos IV. Anatolia — the empire's demographic and military heartland — is lost. The Byzantine appeal for Western help that follows will produce the First Crusade.",
+    "wiki": "Battle_of_Manzikert"
    }
   ],
   "polities": [
@@ -4732,24 +4750,6 @@
     "wiki": "Siege_of_Jerusalem_(1099)"
    },
    {
-    "id": "geo-council-of-clermont-1095",
-    "name": "Council of Clermont",
-    "year": 1095,
-    "lat": 45.78,
-    "lon": 3.08,
-    "desc": "Pope Urban II preaches the First Crusade, calling on Western Christendom to aid the Byzantines and recover Jerusalem. The speech — of which no transcript survives — becomes the most consequential papal address in medieval history.",
-    "wiki": "Council_of_Clermont"
-   },
-   {
-    "id": "geo-battle-of-manzikert-1071",
-    "name": "Battle of Manzikert",
-    "year": 1071,
-    "lat": 39.15,
-    "lon": 41.28,
-    "desc": "The Seljuk Turks destroy the Byzantine field army and capture Emperor Romanos IV. Anatolia — the empire's demographic and military heartland — is lost. The Byzantine appeal for Western help that follows will produce the First Crusade.",
-    "wiki": "Battle_of_Manzikert"
-   },
-   {
     "id": "geo-john-of-salisbury-policraticus-1159",
     "name": "John of Salisbury's Policraticus binds kings to the law and defends killing tyrants",
     "year": 1159,
@@ -4758,6 +4758,62 @@
     "desc": "Written around 1159 by a Canterbury archbishop's secretary, it held that a true prince obeys the law and a tyrant may be killed. It was the first systematic defense of tyrannicide since antiquity.",
     "wiki": "Policraticus",
     "grokipedia": "John_of_Salisbury"
+   },
+   {
+    "id": "geo-marco-polo-at-the-yuan-court-1275",
+    "name": "Marco Polo at the Yuan Court",
+    "year": 1275,
+    "lat": 39.9042,
+    "lon": 116.4074,
+    "desc": "The Venetian merchant Marco Polo arrives at Khanbaliq (modern Beijing) and enters the service of Kublai Khan. His account on returning to Venice will introduce Europe to Chinese paper money, coal, porcelain, and the scale of Asian wealth.",
+    "wiki": "Marco_Polo"
+   },
+   {
+    "id": "geo-mongol-sack-of-baghdad-1258",
+    "name": "Mongol Sack of Baghdad",
+    "year": 1258,
+    "lat": 33.32,
+    "lon": 44.42,
+    "desc": "Hulagu Khan's army takes Baghdad after a twelve-day siege. The last Abbasid caliph is executed; the House of Wisdom's library is thrown into the Tigris; perhaps 200,000 are killed. The symbolic center of Islamic civilization for five centuries is destroyed.",
+    "wiki": "Siege_of_Baghdad_(1258)",
+    "grokipedia": "Siege_of_Baghdad"
+   },
+   {
+    "id": "geo-battle-of-ain-jalut-1260",
+    "name": "Battle of Ain Jalut",
+    "year": 1260,
+    "lat": 32.55,
+    "lon": 35.36,
+    "desc": "The Mamluks of Egypt under Sultan Qutuz defeat a Mongol army at Ain Jalut in Palestine. The first significant Mongol defeat; the event that fixes the Euphrates as the western limit of Mongol power and preserves the Islamic heartland.",
+    "wiki": "Battle_of_Ain_Jalut"
+   },
+   {
+    "id": "geo-founding-of-yuan-dynasty-1271",
+    "name": "Founding of Yuan Dynasty",
+    "year": 1271,
+    "lat": 39.9042,
+    "lon": 116.4074,
+    "desc": "Kublai Khan formally proclaims the Yuan dynasty, the first non-Han dynasty to rule all of China. He moves the capital from Karakorum to Dadu (Beijing) and adopts Chinese administrative forms.",
+    "wiki": "Yuan_dynasty"
+   },
+   {
+    "id": "geo-battle-of-yamen-1279",
+    "name": "Mongol fleet destroys the last Song court at the Battle of Yamen",
+    "year": 1279,
+    "lat": 22.27,
+    "lon": 113.08,
+    "desc": "Yuan ships broke the chained Song fleet at Yamen on 19 March 1279, and Lu Xiufu drowned himself with the boy emperor. Kublai Khan's Yuan now held all of China.",
+    "wiki": "Battle_of_Yamen"
+   },
+   {
+    "id": "geo-magna-carta-1215",
+    "name": "King John seals Magna Carta at Runnymede",
+    "year": 1215,
+    "lat": 51.4444,
+    "lon": -0.5653,
+    "desc": "On 15 June 1215 rebel barons forced King John to seal Magna Carta at Runnymede. Its clauses on lawful judgment and limits on arbitrary rule became the English template for constitutional restraint.",
+    "wiki": "Magna_Carta",
+    "grokipedia": "Magna_Carta"
    }
   ],
   "polities": [
@@ -5572,43 +5628,6 @@
   "desc": "The largest contiguous land empire in history. From Korea to Hungary under one Khan. The Pax Mongolica re-opens Eurasian trade. Marco Polo is in Beijing.",
   "events": [
    {
-    "id": "geo-marco-polo-at-the-yuan-court-1275",
-    "name": "Marco Polo at the Yuan Court",
-    "year": 1275,
-    "lat": 39.9042,
-    "lon": 116.4074,
-    "desc": "The Venetian merchant Marco Polo arrives at Khanbaliq (modern Beijing) and enters the service of Kublai Khan. His account on returning to Venice will introduce Europe to Chinese paper money, coal, porcelain, and the scale of Asian wealth.",
-    "wiki": "Marco_Polo"
-   },
-   {
-    "id": "geo-mongol-sack-of-baghdad-1258",
-    "name": "Mongol Sack of Baghdad",
-    "year": 1258,
-    "lat": 33.32,
-    "lon": 44.42,
-    "desc": "Hulagu Khan's army takes Baghdad after a twelve-day siege. The last Abbasid caliph is executed; the House of Wisdom's library is thrown into the Tigris; perhaps 200,000 are killed. The symbolic center of Islamic civilization for five centuries is destroyed.",
-    "wiki": "Siege_of_Baghdad_(1258)",
-    "grokipedia": "Siege_of_Baghdad"
-   },
-   {
-    "id": "geo-battle-of-ain-jalut-1260",
-    "name": "Battle of Ain Jalut",
-    "year": 1260,
-    "lat": 32.55,
-    "lon": 35.36,
-    "desc": "The Mamluks of Egypt under Sultan Qutuz defeat a Mongol army at Ain Jalut in Palestine. The first significant Mongol defeat; the event that fixes the Euphrates as the western limit of Mongol power and preserves the Islamic heartland.",
-    "wiki": "Battle_of_Ain_Jalut"
-   },
-   {
-    "id": "geo-founding-of-yuan-dynasty-1271",
-    "name": "Founding of Yuan Dynasty",
-    "year": 1271,
-    "lat": 39.9042,
-    "lon": 116.4074,
-    "desc": "Kublai Khan formally proclaims the Yuan dynasty, the first non-Han dynasty to rule all of China. He moves the capital from Karakorum to Dadu (Beijing) and adopts Chinese administrative forms.",
-    "wiki": "Yuan_dynasty"
-   },
-   {
     "id": "geo-yuan-zhu-xi-exam-canon-1313",
     "name": "Yuan court makes Zhu Xi's Four Books the civil service exam canon",
     "year": 1313,
@@ -5618,23 +5637,23 @@
     "wiki": "Zhu_Xi"
    },
    {
-    "id": "geo-battle-of-yamen-1279",
-    "name": "Mongol fleet destroys the last Song court at the Battle of Yamen",
-    "year": 1279,
-    "lat": 22.27,
-    "lon": 113.08,
-    "desc": "Yuan ships broke the chained Song fleet at Yamen on 19 March 1279, and Lu Xiufu drowned himself with the boy emperor. Kublai Khan's Yuan now held all of China.",
-    "wiki": "Battle_of_Yamen"
+    "id": "geo-gutenberg-s-printing-press-1440",
+    "name": "Gutenberg's Printing Press",
+    "year": 1440,
+    "lat": 50,
+    "lon": 8.27,
+    "desc": "Johannes Gutenberg develops movable-type printing in Mainz. The Gutenberg Bible appears around 1455. Within fifty years, more than twenty million books will be printed in Europe — more than were produced in the preceding thousand years of manuscript copying.",
+    "wiki": "Johannes_Gutenberg"
    },
    {
-    "id": "geo-magna-carta-1215",
-    "name": "King John seals Magna Carta at Runnymede",
-    "year": 1215,
-    "lat": 51.4444,
-    "lon": -0.5653,
-    "desc": "On 15 June 1215 rebel barons forced King John to seal Magna Carta at Runnymede. Its clauses on lawful judgment and limits on arbitrary rule became the English template for constitutional restraint.",
-    "wiki": "Magna_Carta",
-    "grokipedia": "Magna_Carta"
+    "id": "geo-ibn-khaldun-muqaddimah-1377",
+    "name": "Ibn Khaldun writes the Muqaddimah, a theory of how dynasties rise and fall",
+    "year": 1377,
+    "lat": 35.0185,
+    "lon": 1.0681,
+    "desc": "In 1377, in retreat at the fortress of Qal'at Ibn Salama, Ibn Khaldun drafted the Muqaddimah. Its asabiyyah, the cohesion that builds dynasties and then fades, still shapes theories of power.",
+    "wiki": "Muqaddimah",
+    "grokipedia": "Muqaddimah"
    }
   ],
   "polities": [
@@ -6235,15 +6254,6 @@
     "wiki": "Fall_of_Constantinople"
    },
    {
-    "id": "geo-gutenberg-s-printing-press-1440",
-    "name": "Gutenberg's Printing Press",
-    "year": 1440,
-    "lat": 50,
-    "lon": 8.27,
-    "desc": "Johannes Gutenberg develops movable-type printing in Mainz. The Gutenberg Bible appears around 1455. Within fifty years, more than twenty million books will be printed in Europe — more than were produced in the preceding thousand years of manuscript copying.",
-    "wiki": "Johannes_Gutenberg"
-   },
-   {
     "id": "geo-end-of-the-hundred-years-war-1453",
     "name": "End of the Hundred Years' War",
     "year": 1453,
@@ -6262,14 +6272,22 @@
     "wiki": "Great_Stand_on_the_Ugra_River"
    },
    {
-    "id": "geo-ibn-khaldun-muqaddimah-1377",
-    "name": "Ibn Khaldun writes the Muqaddimah, a theory of how dynasties rise and fall",
-    "year": 1377,
-    "lat": 35.0185,
-    "lon": 1.0681,
-    "desc": "In 1377, in retreat at the fortress of Qal'at Ibn Salama, Ibn Khaldun drafted the Muqaddimah. Its asabiyyah, the cohesion that builds dynasties and then fades, still shapes theories of power.",
-    "wiki": "Muqaddimah",
-    "grokipedia": "Muqaddimah"
+    "id": "geo-wang-yangming-longchang-1508",
+    "name": "Exiled to Longchang, Wang Yangming reaches the insight behind his School of Mind",
+    "year": 1508,
+    "lat": 26.8389,
+    "lon": 106.592,
+    "desc": "In 1508, exiled to a remote post station at Longchang in Guizhou, Wang Yangming concluded that moral principle lies within the mind. His school became the chief rival to Zhu Xi's orthodoxy.",
+    "wiki": "Wang_Yangming"
+   },
+   {
+    "id": "geo-publication-of-the-prince-1513",
+    "name": "Machiavelli writes The Prince",
+    "year": 1513,
+    "lat": 43.77,
+    "lon": 11.26,
+    "desc": "Niccolò Machiavelli writes *Il Principe* in Florence, dedicated to Lorenzo de' Medici. The first modern treatise on politics as craft rather than moral philosophy. Banned by the Church; indispensable to every subsequent political thinker. Printed posthumously in 1532.",
+    "wiki": "The_Prince"
    }
   ],
   "polities": [
@@ -7232,15 +7250,6 @@
   "desc": "Luther posts the Ninety-Five Theses at Wittenberg. Within a generation Latin Christendom will be permanently split. The religious wars that follow will kill millions and, by exhausting everyone, produce the modern state system.",
   "events": [
    {
-    "id": "geo-wang-yangming-longchang-1508",
-    "name": "Exiled to Longchang, Wang Yangming reaches the insight behind his School of Mind",
-    "year": 1508,
-    "lat": 26.8389,
-    "lon": 106.592,
-    "desc": "In 1508, exiled to a remote post station at Longchang in Guizhou, Wang Yangming concluded that moral principle lies within the mind. His school became the chief rival to Zhu Xi's orthodoxy.",
-    "wiki": "Wang_Yangming"
-   },
-   {
     "id": "geo-luther-s-ninety-five-theses-1517",
     "name": "Luther's Ninety-Five Theses",
     "year": 1517,
@@ -7268,15 +7277,6 @@
     "wiki": "Magellan_expedition"
    },
    {
-    "id": "geo-publication-of-the-prince-1513",
-    "name": "Machiavelli writes The Prince",
-    "year": 1513,
-    "lat": 43.77,
-    "lon": 11.26,
-    "desc": "Niccolò Machiavelli writes *Il Principe* in Florence, dedicated to Lorenzo de' Medici. The first modern treatise on politics as craft rather than moral philosophy. Banned by the Church; indispensable to every subsequent political thinker. Printed posthumously in 1532.",
-    "wiki": "The_Prince"
-   },
-   {
     "id": "geo-ming-lifts-sea-ban-yuegang-1567",
     "name": "Ming China lifts its sea ban and opens Yuegang to licensed overseas trade",
     "year": 1567,
@@ -7284,6 +7284,54 @@
     "lon": 117.8508,
     "desc": "In 1567 the new Longqing court lifted the Ming sea ban and licensed private merchants to sail abroad from Yuegang in Fujian. The port soon fed the Manila galleon trade in American silver.",
     "wiki": "Haijin"
+   },
+   {
+    "id": "geo-portuguese-settle-macau-1557",
+    "name": "Portuguese settle Macau",
+    "year": 1557,
+    "lat": 22.1987,
+    "lon": 113.5439,
+    "desc": "1557. Portuguese traders, already working the Canton coast for two decades, secure informal Ming permission to establish a permanent trading post on a small peninsula at the mouth of the Pearl River in exchange for suppressing local piracy. Macau becomes the first European settlement in China and the hinge of the silver-for-silk trade: Spanish silver from Potosí and Japanese silver from Iwami flow through Macau in exchange for Chinese silk, porcelain, and tea. Jesuit missionaries — Matteo Ricci, Adam Schall — use the city as their entry into the Ming court. Macau remains Portuguese for 442 years, the longest-held European possession in Asia, returned to China only in 1999.",
+    "wiki": "Portuguese_Macau"
+   },
+   {
+    "id": "geo-michael-romanov-elected-tsar-1613",
+    "name": "Zemsky Sobor elects 16-year-old Michael Romanov tsar, ending the Time of Troubles",
+    "year": 1613,
+    "lat": 55.7517,
+    "lon": 37.6178,
+    "desc": "On 3 March 1613 an assembly of the realm in the Kremlin chose Michael Romanov as tsar after Polish-Lithuanian forces were driven out. His house ruled Russia until 1917.",
+    "wiki": "Zemsky_Sobor",
+    "grokipedia": "Michael_of_Russia"
+   },
+   {
+    "id": "geo-bodin-six-books-commonwealth-1576",
+    "name": "Jean Bodin defines sovereignty in Six Books of the Commonwealth",
+    "year": 1576,
+    "lat": 48.8567,
+    "lon": 2.3522,
+    "desc": "In 1576 Bodin published Six Books of the Commonwealth in Paris, defining sovereignty as absolute and perpetual power still bound by divine and natural law, distinct from officers who only exercise it.",
+    "wiki": "Jean_Bodin",
+    "grokipedia": null
+   },
+   {
+    "id": "geo-drake-golden-hind-returns-1580",
+    "name": "Drake's Golden Hind returns to Plymouth after sailing round the world",
+    "year": 1580,
+    "lat": 50.3755,
+    "lon": -4.1427,
+    "desc": "On 26 September 1580 the Golden Hind reached Plymouth after a three-year voyage, the first English circumnavigation and a hard blow to Spain's Pacific monopoly.",
+    "wiki": "Francis_Drake's_circumnavigation"
+   },
+   {
+    "id": "geo-battle-of-liaoluo-bay-1633",
+    "name": "Zheng Zhilong's Ming fleet beats the Dutch at Liaoluo Bay off Kinmen",
+    "year": 1633,
+    "lat": 24.41,
+    "lon": 118.38,
+    "desc": "On 22 October 1633 Zheng Zhilong's fireships routed a Dutch East India Company fleet off Kinmen. The largest Sino-European sea battle before the Opium Wars left Zheng master of the Fujian trade.",
+    "wiki": "Battle_of_Liaoluo_Bay",
+    "grokipedia": "Battle_of_Liaoluo_Bay"
    }
   ],
   "polities": [
@@ -8238,15 +8286,6 @@
     "wiki": "Taj_Mahal"
    },
    {
-    "id": "geo-portuguese-settle-macau-1557",
-    "name": "Portuguese settle Macau",
-    "year": 1557,
-    "lat": 22.1987,
-    "lon": 113.5439,
-    "desc": "1557. Portuguese traders, already working the Canton coast for two decades, secure informal Ming permission to establish a permanent trading post on a small peninsula at the mouth of the Pearl River in exchange for suppressing local piracy. Macau becomes the first European settlement in China and the hinge of the silver-for-silk trade: Spanish silver from Potosí and Japanese silver from Iwami flow through Macau in exchange for Chinese silk, porcelain, and tea. Jesuit missionaries — Matteo Ricci, Adam Schall — use the city as their entry into the Ming court. Macau remains Portuguese for 442 years, the longest-held European possession in Asia, returned to China only in 1999.",
-    "wiki": "Portuguese_Macau"
-   },
-   {
     "id": "geo-sobornoye-ulozheniye-1649",
     "name": "Tsar Alexis's Council Code binds Russia's peasants to the land",
     "year": 1649,
@@ -8254,16 +8293,6 @@
     "lon": 37.6178,
     "desc": "The Ulozhenie of 1649, adopted by the Zemsky Sobor after Moscow's Salt Riot, ended the time limit on recovering runaway peasants. The hereditary serfdom it fixed lasted until 1861.",
     "wiki": "Sobornoye_Ulozheniye"
-   },
-   {
-    "id": "geo-michael-romanov-elected-tsar-1613",
-    "name": "Zemsky Sobor elects 16-year-old Michael Romanov tsar, ending the Time of Troubles",
-    "year": 1613,
-    "lat": 55.7517,
-    "lon": 37.6178,
-    "desc": "On 3 March 1613 an assembly of the realm in the Kremlin chose Michael Romanov as tsar after Polish-Lithuanian forces were driven out. His house ruled Russia until 1917.",
-    "wiki": "Zemsky_Sobor",
-    "grokipedia": "Michael_of_Russia"
    },
    {
     "id": "geo-hobbes-leviathan-1651",
@@ -8276,16 +8305,6 @@
     "grokipedia": "Leviathan_(Hobbes_book)"
    },
    {
-    "id": "geo-bodin-six-books-commonwealth-1576",
-    "name": "Jean Bodin defines sovereignty in Six Books of the Commonwealth",
-    "year": 1576,
-    "lat": 48.8567,
-    "lon": 2.3522,
-    "desc": "In 1576 Bodin published Six Books of the Commonwealth in Paris, defining sovereignty as absolute and perpetual power still bound by divine and natural law, distinct from officers who only exercise it.",
-    "wiki": "Jean_Bodin",
-    "grokipedia": null
-   },
-   {
     "id": "geo-harrington-oceana-1656",
     "name": "James Harrington publishes The Commonwealth of Oceana",
     "year": 1656,
@@ -8293,25 +8312,6 @@
     "lon": -0.1278,
     "desc": "In 1656 Harrington published The Commonwealth of Oceana, laying out a republican constitution of agrarian law, rotation in office, and balanced chambers for a post-civil-war England.",
     "wiki": "James_Harrington_(author)"
-   },
-   {
-    "id": "geo-drake-golden-hind-returns-1580",
-    "name": "Drake's Golden Hind returns to Plymouth after sailing round the world",
-    "year": 1580,
-    "lat": 50.3755,
-    "lon": -4.1427,
-    "desc": "On 26 September 1580 the Golden Hind reached Plymouth after a three-year voyage, the first English circumnavigation and a hard blow to Spain's Pacific monopoly.",
-    "wiki": "Francis_Drake's_circumnavigation"
-   },
-   {
-    "id": "geo-battle-of-liaoluo-bay-1633",
-    "name": "Zheng Zhilong's Ming fleet beats the Dutch at Liaoluo Bay off Kinmen",
-    "year": 1633,
-    "lat": 24.41,
-    "lon": 118.38,
-    "desc": "On 22 October 1633 Zheng Zhilong's fireships routed a Dutch East India Company fleet off Kinmen. The largest Sino-European sea battle before the Opium Wars left Zheng master of the Fujian trade.",
-    "wiki": "Battle_of_Liaoluo_Bay",
-    "grokipedia": "Battle_of_Liaoluo_Bay"
    },
    {
     "id": "geo-milton-tenure-of-kings-1649",
@@ -8322,6 +8322,34 @@
     "desc": "In 1649 John Milton published The Tenure of Kings and Magistrates, defending a people's right to execute a guilty sovereign. He argued that Parliament had the right to prosecute Charles I.",
     "wiki": "The_Tenure_of_Kings_and_Magistrates",
     "grokipedia": "John_Milton"
+   },
+   {
+    "id": "geo-treaty-of-madrid-1750",
+    "name": "Spain and Portugal redraw South America's borders in the Treaty of Madrid",
+    "year": 1750,
+    "lat": 40.4168,
+    "lon": -3.7038,
+    "desc": "Spain and Portugal dropped the Tordesillas line in January 1750, trading Colonia del Sacramento for seven Jesuit missions. Its river borders largely set the shape of modern Brazil.",
+    "wiki": "Treaty_of_Madrid_(13_January_1750)"
+   },
+   {
+    "id": "geo-lisbon-earthquake-1755",
+    "name": "Lisbon Earthquake",
+    "year": 1755,
+    "lat": 38.7223,
+    "lon": -9.1393,
+    "desc": "On All Saints' Day, a magnitude-8.5 earthquake, tsunami, and fire destroy Lisbon. Perhaps 60,000 dead. The catastrophe reshapes European theodicy — Voltaire's *Candide* is a direct response — and accelerates Enlightenment skepticism about providential design.",
+    "wiki": "1755_Lisbon_earthquake"
+   },
+   {
+    "id": "geo-encyclopedie-first-volume-1751",
+    "name": "First volume of Diderot and d'Alembert's Encyclopédie appears in Paris",
+    "year": 1751,
+    "lat": 48.8566,
+    "lon": 2.3522,
+    "desc": "In June 1751 the first volume of the Encyclopédie, edited by Denis Diderot and Jean le Rond d'Alembert, came out in Paris. The work ran to 1772 and carried Enlightenment thought across Europe.",
+    "wiki": "Encyclopédie",
+    "grokipedia": "Encyclopédie"
    }
   ],
   "polities": [
@@ -8963,15 +8991,6 @@
   "desc": "The Battle of Plassey. The East India Company, a private joint-stock corporation chartered in London in 1600, becomes the effective sovereign of Bengal. For the next century, chartered companies — not kingdoms — administer a meaningful share of the planet. This map shows the companies themselves as the polities.",
   "events": [
    {
-    "id": "geo-treaty-of-madrid-1750",
-    "name": "Spain and Portugal redraw South America's borders in the Treaty of Madrid",
-    "year": 1750,
-    "lat": 40.4168,
-    "lon": -3.7038,
-    "desc": "Spain and Portugal dropped the Tordesillas line in January 1750, trading Colonia del Sacramento for seven Jesuit missions. Its river borders largely set the shape of modern Brazil.",
-    "wiki": "Treaty_of_Madrid_(13_January_1750)"
-   },
-   {
     "id": "geo-battle-of-plassey-1757",
     "name": "Battle of Plassey",
     "year": 1757,
@@ -8988,25 +9007,6 @@
     "lon": -71.208,
     "desc": "British forces under Wolfe defeat the French on the Plains of Abraham. Both commanders die. The Seven Years' War (the true first world war — fought on five continents) ends French colonial power in North America and establishes Britain as the dominant global empire.",
     "wiki": "Battle_of_the_Plains_of_Abraham"
-   },
-   {
-    "id": "geo-lisbon-earthquake-1755",
-    "name": "Lisbon Earthquake",
-    "year": 1755,
-    "lat": 38.7223,
-    "lon": -9.1393,
-    "desc": "On All Saints' Day, a magnitude-8.5 earthquake, tsunami, and fire destroy Lisbon. Perhaps 60,000 dead. The catastrophe reshapes European theodicy — Voltaire's *Candide* is a direct response — and accelerates Enlightenment skepticism about providential design.",
-    "wiki": "1755_Lisbon_earthquake"
-   },
-   {
-    "id": "geo-encyclopedie-first-volume-1751",
-    "name": "First volume of Diderot and d'Alembert's Encyclopédie appears in Paris",
-    "year": 1751,
-    "lat": 48.8566,
-    "lon": 2.3522,
-    "desc": "In June 1751 the first volume of the Encyclopédie, edited by Denis Diderot and Jean le Rond d'Alembert, came out in Paris. The work ran to 1772 and carried Enlightenment thought across Europe.",
-    "wiki": "Encyclopédie",
-    "grokipedia": "Encyclopédie"
    }
   ],
   "polities": [
@@ -9637,6 +9637,42 @@
     "desc": "In February 1776 Edward Gibbon published the first volume of his history of Rome's fall, blaming lost civic virtue among other causes. It became a touchstone for debates over why empires decline.",
     "wiki": "The_History_of_the_Decline_and_Fall_of_the_Roman_Empire",
     "grokipedia": "The_History_of_the_Decline_and_Fall_of_the_Roman_Empire"
+   },
+   {
+    "id": "geo-start-of-latin-american-independence-1810",
+    "name": "Start of Latin American Independence",
+    "year": 1810,
+    "lat": 4.711,
+    "lon": -74.0721,
+    "desc": "The Cry of Independence in Bogotá in 1810 and the Grito de Dolores in Mexico in the same year begin the collapse of Spanish America. Within fifteen years, Bolívar and San Martín will have ended three centuries of Spanish rule on the continent.",
+    "wiki": "Spanish_American_wars_of_independence"
+   },
+   {
+    "id": "geo-louisiana-purchase-1803",
+    "name": "Louisiana Purchase",
+    "year": 1803,
+    "lat": 29.9511,
+    "lon": -90.0715,
+    "desc": "Napoleon sells 828,000 square miles — the entire Mississippi watershed from New Orleans to the Rockies — to Jefferson's United States for $15 million, about 3 cents an acre. France, having reacquired the territory from Spain in 1800, needs cash for the coming European war and cannot defend it after losing Saint-Domingue (Haiti) to the Haitian Revolution. The single stroke doubles US territory, eliminates a European rival from mid-continent, and opens the path to Pacific expansion.",
+    "wiki": "Louisiana_Purchase"
+   },
+   {
+    "id": "geo-lewis-and-clark-expedition-1805",
+    "name": "Lewis and Clark Expedition",
+    "year": 1805,
+    "lat": 46.2087,
+    "lon": -123.9156,
+    "desc": "The Corps of Discovery reaches the Pacific near the mouth of the Columbia River after a two-and-a-half-year overland journey from St. Louis. Their maps, specimens, and diplomatic contacts with Native nations lay the factual basis for American claims to the continent's western half.",
+    "wiki": "Lewis_and_Clark_Expedition"
+   },
+   {
+    "id": "geo-honda-toshiaki-secret-plan-1798",
+    "name": "Honda Toshiaki urges Japan to trade and colonize in A Secret Plan of Government",
+    "year": 1798,
+    "lat": 35.6762,
+    "lon": 139.6503,
+    "desc": "In 1798 the Edo economist Honda Toshiaki wrote Keisei Hisaku, urging an end to the ban on foreign trade and the settlement of Ezo. It set out a Western-style case for opening Japan decades early.",
+    "wiki": "Honda_Toshiaki"
    }
   ],
   "polities": [
@@ -10625,42 +10661,6 @@
     "wiki": "Battle_of_Waterloo"
    },
    {
-    "id": "geo-start-of-latin-american-independence-1810",
-    "name": "Start of Latin American Independence",
-    "year": 1810,
-    "lat": 4.711,
-    "lon": -74.0721,
-    "desc": "The Cry of Independence in Bogotá in 1810 and the Grito de Dolores in Mexico in the same year begin the collapse of Spanish America. Within fifteen years, Bolívar and San Martín will have ended three centuries of Spanish rule on the continent.",
-    "wiki": "Spanish_American_wars_of_independence"
-   },
-   {
-    "id": "geo-louisiana-purchase-1803",
-    "name": "Louisiana Purchase",
-    "year": 1803,
-    "lat": 29.9511,
-    "lon": -90.0715,
-    "desc": "Napoleon sells 828,000 square miles — the entire Mississippi watershed from New Orleans to the Rockies — to Jefferson's United States for $15 million, about 3 cents an acre. France, having reacquired the territory from Spain in 1800, needs cash for the coming European war and cannot defend it after losing Saint-Domingue (Haiti) to the Haitian Revolution. The single stroke doubles US territory, eliminates a European rival from mid-continent, and opens the path to Pacific expansion.",
-    "wiki": "Louisiana_Purchase"
-   },
-   {
-    "id": "geo-lewis-and-clark-expedition-1805",
-    "name": "Lewis and Clark Expedition",
-    "year": 1805,
-    "lat": 46.2087,
-    "lon": -123.9156,
-    "desc": "The Corps of Discovery reaches the Pacific near the mouth of the Columbia River after a two-and-a-half-year overland journey from St. Louis. Their maps, specimens, and diplomatic contacts with Native nations lay the factual basis for American claims to the continent's western half.",
-    "wiki": "Lewis_and_Clark_Expedition"
-   },
-   {
-    "id": "geo-honda-toshiaki-secret-plan-1798",
-    "name": "Honda Toshiaki urges Japan to trade and colonize in A Secret Plan of Government",
-    "year": 1798,
-    "lat": 35.6762,
-    "lon": 139.6503,
-    "desc": "In 1798 the Edo economist Honda Toshiaki wrote Keisei Hisaku, urging an end to the ban on foreign trade and the settlement of Ezo. It set out a Western-style case for opening Japan decades early.",
-    "wiki": "Honda_Toshiaki"
-   },
-   {
     "id": "geo-ranke-as-it-actually-happened-1824",
     "name": "Ranke's first book vows to show the past 'as it actually happened'",
     "year": 1824,
@@ -10709,6 +10709,63 @@
     "desc": "The Democratic Review essay, usually credited to John L. O'Sullivan, claimed a 'manifest destiny to overspread the continent.' The phrase became the creed of US westward expansion.",
     "wiki": "Manifest_destiny",
     "grokipedia": "Manifest_destiny"
+   },
+   {
+    "id": "geo-fort-sumter-1861",
+    "name": "Fort Sumter",
+    "year": 1861,
+    "lat": 32.7525,
+    "lon": -79.8741,
+    "desc": "Confederate forces bombard the Union-held Fort Sumter in Charleston Harbor. The garrison surrenders the next day. The war begins. Four years and 750,000 American dead later, slavery is abolished and the federal government has definitively subordinated the states.",
+    "wiki": "Battle_of_Fort_Sumter"
+   },
+   {
+    "id": "geo-raffles-founds-singapore-1819",
+    "name": "Raffles founds Singapore",
+    "year": 1819,
+    "lat": 1.2897,
+    "lon": 103.8501,
+    "desc": "January 29, 1819. Stamford Raffles of the East India Company lands on a swampy island of about a thousand Malays and Chinese fishermen at the southern tip of the Malay Peninsula. Within a week he has signed a treaty with the Temenggong and the Sultan of Johor granting a British trading post. Declared a free port, Singapore's population reaches 10,000 within five years and 80,000 by 1860. The choke point of the Strait of Malacca — the shortest sea route between the Indian Ocean and China — is now in British hands. Within a century Singapore is the busiest port in Asia; within two, the wealthiest city in Southeast Asia and the model developmental state of the post-colonial era.",
+    "wiki": "Founding_of_modern_Singapore",
+    "grokipedia": "Stamford_Raffles"
+   },
+   {
+    "id": "geo-treaty-of-nanking-hong-kong-ceded-1842",
+    "name": "Treaty of Nanking — Hong Kong ceded",
+    "year": 1842,
+    "lat": 22.2793,
+    "lon": 114.1628,
+    "desc": "August 29, 1842. After three years of the First Opium War — British gunboats up the Yangtze and Grand Canal, the Qing humiliated at every engagement — China cedes Hong Kong Island 'in perpetuity' to Queen Victoria, opens five treaty ports (Canton, Amoy, Foochow, Ningpo, Shanghai) to British residence and trade, abolishes the Cohong monopoly, and pays a $21 million indemnity. The first of the 'unequal treaties.' Kowloon is added in 1860; the New Territories leased for 99 years in 1898. Hong Kong grows from a rocky fishing anchorage into one of the world's great entrepôts — refuge from every upheaval on the mainland, financial hinge between China and the Western world.",
+    "wiki": "Treaty_of_Nanking"
+   },
+   {
+    "id": "geo-drake-s-well-birth-of-the-oil-industry-1859",
+    "name": "Drake's Well — birth of the oil industry",
+    "year": 1859,
+    "lat": 41.612,
+    "lon": -79.6631,
+    "desc": "Edwin Drake drills the first commercially successful oil well near Titusville, Pennsylvania, at 69 feet using a steam-powered rig. Within a year a forest of derricks covers Oil Creek Valley; Pithole City goes from farmland to 15,000 people in eighteen months. Kerosene for lighting displaces whale oil within a decade, saving the whales by accident. John D. Rockefeller arrives in 1863. The modern petroleum industry — and every politics that follows from it — begins here.",
+    "wiki": "Drake_Well"
+   },
+   {
+    "id": "geo-thoreau-civil-disobedience-1849",
+    "name": "Thoreau publishes Resistance to Civil Government, later known as Civil Disobedience",
+    "year": 1849,
+    "lat": 42.4604,
+    "lon": -71.3489,
+    "desc": "In 1849 Thoreau argued that conscience must come before unjust laws, pointing to slavery and the Mexican War. Gandhi and Martin Luther King Jr. later drew on the essay.",
+    "wiki": "Civil_Disobedience_(essay)",
+    "grokipedia": "Henry_David_Thoreau"
+   },
+   {
+    "id": "geo-russia-emancipates-serfs-1861",
+    "name": "Alexander II's Emancipation Manifesto frees Russia's serfs",
+    "year": 1861,
+    "lat": 59.9398,
+    "lon": 30.3146,
+    "desc": "On 3 March 1861 Alexander II's manifesto freed more than 23 million serfs, after defeat in Crimea exposed Russia's weakness. Its land terms still favored the landowners.",
+    "wiki": "Emancipation_reform_of_1861",
+    "grokipedia": "Emancipation_reform_of_1861"
    }
   ],
   "polities": [
@@ -11684,15 +11741,6 @@
     "wiki": "Siege_of_Vicksburg"
    },
    {
-    "id": "geo-fort-sumter-1861",
-    "name": "Fort Sumter",
-    "year": 1861,
-    "lat": 32.7525,
-    "lon": -79.8741,
-    "desc": "Confederate forces bombard the Union-held Fort Sumter in Charleston Harbor. The garrison surrenders the next day. The war begins. Four years and 750,000 American dead later, slavery is abolished and the federal government has definitively subordinated the states.",
-    "wiki": "Battle_of_Fort_Sumter"
-   },
-   {
     "id": "geo-emancipation-proclamation-1863",
     "name": "Emancipation Proclamation",
     "year": 1863,
@@ -11720,25 +11768,6 @@
     "wiki": "Standard_Oil"
    },
    {
-    "id": "geo-raffles-founds-singapore-1819",
-    "name": "Raffles founds Singapore",
-    "year": 1819,
-    "lat": 1.2897,
-    "lon": 103.8501,
-    "desc": "January 29, 1819. Stamford Raffles of the East India Company lands on a swampy island of about a thousand Malays and Chinese fishermen at the southern tip of the Malay Peninsula. Within a week he has signed a treaty with the Temenggong and the Sultan of Johor granting a British trading post. Declared a free port, Singapore's population reaches 10,000 within five years and 80,000 by 1860. The choke point of the Strait of Malacca — the shortest sea route between the Indian Ocean and China — is now in British hands. Within a century Singapore is the busiest port in Asia; within two, the wealthiest city in Southeast Asia and the model developmental state of the post-colonial era.",
-    "wiki": "Founding_of_modern_Singapore",
-    "grokipedia": "Stamford_Raffles"
-   },
-   {
-    "id": "geo-treaty-of-nanking-hong-kong-ceded-1842",
-    "name": "Treaty of Nanking — Hong Kong ceded",
-    "year": 1842,
-    "lat": 22.2793,
-    "lon": 114.1628,
-    "desc": "August 29, 1842. After three years of the First Opium War — British gunboats up the Yangtze and Grand Canal, the Qing humiliated at every engagement — China cedes Hong Kong Island 'in perpetuity' to Queen Victoria, opens five treaty ports (Canton, Amoy, Foochow, Ningpo, Shanghai) to British residence and trade, abolishes the Cohong monopoly, and pays a $21 million indemnity. The first of the 'unequal treaties.' Kowloon is added in 1860; the New Territories leased for 99 years in 1898. Hong Kong grows from a rocky fishing anchorage into one of the world's great entrepôts — refuge from every upheaval on the mainland, financial hinge between China and the Western world.",
-    "wiki": "Treaty_of_Nanking"
-   },
-   {
     "id": "geo-suez-canal-opens-1869",
     "name": "Suez Canal opens",
     "year": 1869,
@@ -11746,35 +11775,6 @@
     "lon": 32.2654,
     "desc": "November 17, 1869. After ten years of construction under Ferdinand de Lesseps and a Franco-Egyptian company — with perhaps 120,000 Egyptian laborers dead in the cutting — a 164-kilometer channel connects the Mediterranean to the Red Sea. The voyage from London to Bombay is cut from 20,000 to 12,000 kilometers. Egypt's ruler Ismail Pasha opens the canal in a ceremony featuring Verdi's commission for Aida. Within six years Egypt is bankrupt; Britain's Disraeli borrows from the Rothschilds overnight to buy the Khedive's 44 percent stake. British occupation of Egypt follows in 1882 and lasts seventy years; the canal becomes the single most strategically important choke point of the imperial era, fought over at El Alamein in 1942 and nationalized by Nasser in 1956.",
     "wiki": "Suez_Canal"
-   },
-   {
-    "id": "geo-drake-s-well-birth-of-the-oil-industry-1859",
-    "name": "Drake's Well — birth of the oil industry",
-    "year": 1859,
-    "lat": 41.612,
-    "lon": -79.6631,
-    "desc": "Edwin Drake drills the first commercially successful oil well near Titusville, Pennsylvania, at 69 feet using a steam-powered rig. Within a year a forest of derricks covers Oil Creek Valley; Pithole City goes from farmland to 15,000 people in eighteen months. Kerosene for lighting displaces whale oil within a decade, saving the whales by accident. John D. Rockefeller arrives in 1863. The modern petroleum industry — and every politics that follows from it — begins here.",
-    "wiki": "Drake_Well"
-   },
-   {
-    "id": "geo-thoreau-civil-disobedience-1849",
-    "name": "Thoreau publishes Resistance to Civil Government, later known as Civil Disobedience",
-    "year": 1849,
-    "lat": 42.4604,
-    "lon": -71.3489,
-    "desc": "In 1849 Thoreau argued that conscience must come before unjust laws, pointing to slavery and the Mexican War. Gandhi and Martin Luther King Jr. later drew on the essay.",
-    "wiki": "Civil_Disobedience_(essay)",
-    "grokipedia": "Henry_David_Thoreau"
-   },
-   {
-    "id": "geo-russia-emancipates-serfs-1861",
-    "name": "Alexander II's Emancipation Manifesto frees Russia's serfs",
-    "year": 1861,
-    "lat": 59.9398,
-    "lon": 30.3146,
-    "desc": "On 3 March 1861 Alexander II's manifesto freed more than 23 million serfs, after defeat in Crimea exposed Russia's weakness. Its land terms still favored the landowners.",
-    "wiki": "Emancipation_reform_of_1861",
-    "grokipedia": "Emancipation_reform_of_1861"
    },
    {
     "id": "geo-overthrow-of-hawaiian-kingdom-1893",
@@ -11795,6 +11795,52 @@
     "desc": "Published in 1890 from Mahan's lectures at the US Naval War College, it argued command of the sea and its trade built Britain's rise. Navies adopted it, feeding the naval race before World War I.",
     "wiki": "The_Influence_of_Sea_Power_upon_History",
     "grokipedia": "The_Influence_of_Sea_Power_upon_History"
+   },
+   {
+    "id": "geo-battle-of-omdurman-1898",
+    "name": "Battle of Omdurman",
+    "year": 1898,
+    "lat": 15.6445,
+    "lon": 32.4778,
+    "desc": "Kitchener's Anglo-Egyptian army annihilates the Mahdist forces outside Khartoum. 11,000 Sudanese dead to 48 British. Winston Churchill, there as a young lieutenant, called it 'the most signal triumph ever gained by the arms of science over barbarians.' The maxim gun had its first major field test.",
+    "wiki": "Battle_of_Omdurman"
+   },
+   {
+    "id": "geo-spanish-american-war-1898",
+    "name": "Spanish-American War",
+    "year": 1898,
+    "lat": 23.1136,
+    "lon": -82.3666,
+    "desc": "The explosion of the USS Maine in Havana harbor triggers a war that ends Spain's empire. The United States emerges with Cuba, Puerto Rico, Guam, and the Philippines — its first overseas colonies. Imperial in fact, republican in self-image.",
+    "wiki": "Spanish%E2%80%93American_War"
+   },
+   {
+    "id": "geo-baku-oil-boom-1883",
+    "name": "Baku oil boom",
+    "year": 1883,
+    "lat": 40.4093,
+    "lon": 49.8671,
+    "desc": "Branobel (the Nobel brothers' company) and the Rothschilds' Caspian and Black Sea Company turn Baku into the source of roughly half the world's oil. Russian, Swedish, French, and American capital flows into a frontier city on the Caspian. The Nobel Prize is partly funded by Baku crude.",
+    "wiki": "Baku"
+   },
+   {
+    "id": "geo-transcontinental-railroad-completed-1869",
+    "name": "Transcontinental Railroad completed",
+    "year": 1869,
+    "lat": 41.6175,
+    "lon": -112.5517,
+    "desc": "The Central Pacific and Union Pacific meet at Promontory Summit, Utah, on May 10, 1869. Leland Stanford drives the golden spike. A journey that took six months by wagon now takes a week. The railroad is built largely by Chinese and Irish labor; it accelerates the closing of the frontier, the destruction of the Plains buffalo, and the subjugation of the Plains nations. The continental United States becomes, for the first time, a single market.",
+    "wiki": "First_transcontinental_railroad"
+   },
+   {
+    "id": "geo-nietzsche-use-and-abuse-of-history-1874",
+    "name": "Nietzsche publishes On the Use and Abuse of History for Life",
+    "year": 1874,
+    "lat": 47.5596,
+    "lon": 7.5886,
+    "desc": "In 1874 Nietzsche held that monumental, antiquarian and critical history serve life when balanced and poison it when one form rules. The essay remains the brief against history that buries action.",
+    "wiki": "Untimely_Meditations",
+    "grokipedia": "Untimely_Meditations"
    }
   ],
   "polities": [
@@ -12808,15 +12854,6 @@
     "wiki": "Boxer_Rebellion"
    },
    {
-    "id": "geo-battle-of-omdurman-1898",
-    "name": "Battle of Omdurman",
-    "year": 1898,
-    "lat": 15.6445,
-    "lon": 32.4778,
-    "desc": "Kitchener's Anglo-Egyptian army annihilates the Mahdist forces outside Khartoum. 11,000 Sudanese dead to 48 British. Winston Churchill, there as a young lieutenant, called it 'the most signal triumph ever gained by the arms of science over barbarians.' The maxim gun had its first major field test.",
-    "wiki": "Battle_of_Omdurman"
-   },
-   {
     "id": "geo-wright-brothers-first-flight-1903",
     "name": "Wright Brothers' First Flight",
     "year": 1903,
@@ -12824,15 +12861,6 @@
     "lon": -75.6674,
     "desc": "Orville Wright flies a powered aircraft for twelve seconds at Kitty Hawk, North Carolina. Within sixty-five years humans will land on the moon.",
     "wiki": "Wright_brothers"
-   },
-   {
-    "id": "geo-spanish-american-war-1898",
-    "name": "Spanish-American War",
-    "year": 1898,
-    "lat": 23.1136,
-    "lon": -82.3666,
-    "desc": "The explosion of the USS Maine in Havana harbor triggers a war that ends Spain's empire. The United States emerges with Cuba, Puerto Rico, Guam, and the Philippines — its first overseas colonies. Imperial in fact, republican in self-image.",
-    "wiki": "Spanish%E2%80%93American_War"
    },
    {
     "id": "geo-standard-oil-broken-up-1911",
@@ -12853,15 +12881,6 @@
     "wiki": "Anglo-Persian_Oil_Company"
    },
    {
-    "id": "geo-baku-oil-boom-1883",
-    "name": "Baku oil boom",
-    "year": 1883,
-    "lat": 40.4093,
-    "lon": 49.8671,
-    "desc": "Branobel (the Nobel brothers' company) and the Rothschilds' Caspian and Black Sea Company turn Baku into the source of roughly half the world's oil. Russian, Swedish, French, and American capital flows into a frontier city on the Caspian. The Nobel Prize is partly funded by Baku crude.",
-    "wiki": "Baku"
-   },
-   {
     "id": "geo-spindletop-gusher-1901",
     "name": "Spindletop gusher",
     "year": 1901,
@@ -12869,15 +12888,6 @@
     "lon": -94.0853,
     "desc": "January 10, 1901. A well on Spindletop Hill near Beaumont, Texas blows in at 100,000 barrels a day — more than all other US wells combined. Texaco and Gulf Oil are founded to exploit the find. American oil's center of gravity moves from Pennsylvania to the Gulf coast.",
     "wiki": "Spindletop"
-   },
-   {
-    "id": "geo-transcontinental-railroad-completed-1869",
-    "name": "Transcontinental Railroad completed",
-    "year": 1869,
-    "lat": 41.6175,
-    "lon": -112.5517,
-    "desc": "The Central Pacific and Union Pacific meet at Promontory Summit, Utah, on May 10, 1869. Leland Stanford drives the golden spike. A journey that took six months by wagon now takes a week. The railroad is built largely by Chinese and Irish labor; it accelerates the closing of the frontier, the destruction of the Plains buffalo, and the subjugation of the Plains nations. The continental United States becomes, for the first time, a single market.",
-    "wiki": "First_transcontinental_railroad"
    },
    {
     "id": "geo-panama-canal-opens-1914",
@@ -12909,16 +12919,6 @@
     "grokipedia": "Wuchang_Uprising"
    },
    {
-    "id": "geo-nietzsche-use-and-abuse-of-history-1874",
-    "name": "Nietzsche publishes On the Use and Abuse of History for Life",
-    "year": 1874,
-    "lat": 47.5596,
-    "lon": 7.5886,
-    "desc": "In 1874 Nietzsche held that monumental, antiquarian and critical history serve life when balanced and poison it when one form rules. The essay remains the brief against history that buries action.",
-    "wiki": "Untimely_Meditations",
-    "grokipedia": "Untimely_Meditations"
-   },
-   {
     "id": "geo-hobson-imperialism-a-study-1902",
     "name": "J. A. Hobson's Imperialism: A Study blames empire on surplus capital",
     "year": 1902,
@@ -12947,6 +12947,98 @@
     "desc": "Written in 1916 and published in Petrograd in 1917, it argued that bank and industrial capital had fused into a financial oligarchy driving colonial rivalry and the First World War.",
     "wiki": "Imperialism,_the_Highest_Stage_of_Capitalism",
     "grokipedia": "Imperialism,_the_Highest_Stage_of_Capitalism"
+   },
+   {
+    "id": "geo-assassination-of-archduke-franz-ferdinand-1914",
+    "name": "Assassination of Archduke Franz Ferdinand",
+    "year": 1914,
+    "lat": 43.8584,
+    "lon": 18.4305,
+    "desc": "June 28, 1914. Gavrilo Princip, a Bosnian Serb nationalist, shoots the heir to the Austro-Hungarian throne on the Latin Bridge in Sarajevo. Within five weeks the alliance systems pull Austria-Hungary, Russia, Germany, France, Britain, and the Ottoman Empire into general war. The 19th century ends here.",
+    "wiki": "Assassination_of_Archduke_Franz_Ferdinand"
+   },
+   {
+    "id": "geo-battle-of-the-somme-1916",
+    "name": "Battle of the Somme",
+    "year": 1916,
+    "lat": 50.005,
+    "lon": 2.7017,
+    "desc": "July 1 – November 18, 1916. Over a million casualties across the five-month offensive on a twenty-mile front in Picardy. 57,000 British casualties on the first day alone — still the worst day in British military history. The tank makes its combat debut. Kitchener's volunteer armies are ground up; conscription follows.",
+    "wiki": "Battle_of_the_Somme"
+   },
+   {
+    "id": "geo-sykes-picot-agreement-1916",
+    "name": "Sykes-Picot Agreement",
+    "year": 1916,
+    "lat": 33.5138,
+    "lon": 36.2765,
+    "desc": "Britain and France secretly partition the Ottoman Arab provinces between them. France gets Syria and Lebanon; Britain gets Palestine, Transjordan, and Iraq. Contradicts simultaneous British promises to the Sharif of Mecca and the Balfour Declaration's pledge to Jewish Zionists. The three incompatible commitments become the structural problem of the modern Middle East.",
+    "wiki": "Sykes%E2%80%93Picot_Agreement"
+   },
+   {
+    "id": "geo-balfour-declaration-1917",
+    "name": "Balfour Declaration",
+    "year": 1917,
+    "lat": 51.5074,
+    "lon": -0.1278,
+    "desc": "November 2, 1917. Foreign Secretary Arthur Balfour writes Lord Rothschild that His Majesty's Government 'view with favour the establishment in Palestine of a national home for the Jewish people.' The first great-power endorsement of Zionism. Seventy-six words that set the twentieth century's Middle East on its trajectory.",
+    "wiki": "Balfour_Declaration"
+   },
+   {
+    "id": "geo-american-entry-into-the-war-1917",
+    "name": "American entry into the war",
+    "year": 1917,
+    "lat": 38.8977,
+    "lon": -77.0365,
+    "desc": "April 6, 1917. Wilson asks Congress to declare war on Germany after the resumption of unrestricted submarine warfare and the Zimmermann telegram. Two million doughboys in France by 1918 tip the balance. The United States emerges as the decisive industrial and financial power; Wilson's Fourteen Points define the postwar settlement's ideology, though not its practice.",
+    "wiki": "United_States_in_World_War_I"
+   },
+   {
+    "id": "geo-armenian-genocide-1915",
+    "name": "Armenian Genocide",
+    "year": 1915,
+    "lat": 40.1792,
+    "lon": 44.4991,
+    "desc": "The Young Turk government of the Ottoman Empire deports and massacres perhaps 1.2 million Armenians in the eastern Anatolian provinces between April 1915 and 1918. The first modern genocide of the century — a template the Holocaust will later echo. Turkey has not officially acknowledged it to this day.",
+    "wiki": "Armenian_genocide"
+   },
+   {
+    "id": "geo-russian-revolution-1917",
+    "name": "Russian Revolution",
+    "year": 1917,
+    "lat": 59.9343,
+    "lon": 30.3351,
+    "desc": "February 1917 — the tsar abdicates. October 1917 — Bolsheviks storm the Winter Palace. Lenin sues for peace at Brest-Litovsk in 1918, losing Finland, the Baltics, Poland, Ukraine, and the Caucasus to secure Bolshevik rule. Civil war rages until 1922. The first Marxist state is created out of tsarist collapse — the twentieth century's second founding act, after the war itself.",
+    "wiki": "Russian_Revolution"
+   },
+   {
+    "id": "geo-french-army-mutinies-1917",
+    "name": "French troops refuse to attack after the failed Nivelle offensive",
+    "year": 1917,
+    "lat": 49.44,
+    "lon": 3.66,
+    "desc": "After the April 1917 Nivelle offensive failed, units in nearly half of France's Western Front infantry divisions refused to attack. Pétain restored order with leave, reform and 26 executions.",
+    "wiki": "1917_French_Army_mutinies",
+    "grokipedia": "1917_French_Army_mutinies"
+   },
+   {
+    "id": "geo-young-turk-revolution-1908",
+    "name": "Young Turk officers force Sultan Abdul Hamid II to restore the Ottoman constitution",
+    "year": 1908,
+    "lat": 40.6401,
+    "lon": 22.9444,
+    "desc": "In July 1908 Unionist officers in Ottoman Macedonia revolted and made Abdul Hamid II restore the constitution and recall parliament. After 1908 the sultan no longer held the empire's real power.",
+    "wiki": "Young_Turk_Revolution",
+    "grokipedia": "Young_Turk_Revolution"
+   },
+   {
+    "id": "geo-mackinder-geographical-pivot-1904",
+    "name": "Mackinder's 'Geographical Pivot of History' puts inner Eurasia at the center of power",
+    "year": 1904,
+    "lat": 51.5074,
+    "lon": -0.1278,
+    "desc": "In 1904 Halford Mackinder told the Royal Geographical Society that whoever held inner Eurasia's pivot area could dominate the world. His heartland theory helped found modern geopolitics.",
+    "wiki": "The_Geographical_Pivot_of_History"
    }
   ],
   "polities": [
@@ -13981,51 +14073,6 @@
   "desc": "Four years of industrial slaughter end with four empires gone — Hohenzollern, Habsburg, Romanov, Ottoman. Ten million dead in uniform, perhaps seven million civilians, plus fifty to a hundred million in the influenza pandemic of 1918–19. The map of Europe and the Middle East redrawn at Versailles will last, with adjustments, into our present.",
   "events": [
    {
-    "id": "geo-assassination-of-archduke-franz-ferdinand-1914",
-    "name": "Assassination of Archduke Franz Ferdinand",
-    "year": 1914,
-    "lat": 43.8584,
-    "lon": 18.4305,
-    "desc": "June 28, 1914. Gavrilo Princip, a Bosnian Serb nationalist, shoots the heir to the Austro-Hungarian throne on the Latin Bridge in Sarajevo. Within five weeks the alliance systems pull Austria-Hungary, Russia, Germany, France, Britain, and the Ottoman Empire into general war. The 19th century ends here.",
-    "wiki": "Assassination_of_Archduke_Franz_Ferdinand"
-   },
-   {
-    "id": "geo-battle-of-the-somme-1916",
-    "name": "Battle of the Somme",
-    "year": 1916,
-    "lat": 50.005,
-    "lon": 2.7017,
-    "desc": "July 1 – November 18, 1916. Over a million casualties across the five-month offensive on a twenty-mile front in Picardy. 57,000 British casualties on the first day alone — still the worst day in British military history. The tank makes its combat debut. Kitchener's volunteer armies are ground up; conscription follows.",
-    "wiki": "Battle_of_the_Somme"
-   },
-   {
-    "id": "geo-sykes-picot-agreement-1916",
-    "name": "Sykes-Picot Agreement",
-    "year": 1916,
-    "lat": 33.5138,
-    "lon": 36.2765,
-    "desc": "Britain and France secretly partition the Ottoman Arab provinces between them. France gets Syria and Lebanon; Britain gets Palestine, Transjordan, and Iraq. Contradicts simultaneous British promises to the Sharif of Mecca and the Balfour Declaration's pledge to Jewish Zionists. The three incompatible commitments become the structural problem of the modern Middle East.",
-    "wiki": "Sykes%E2%80%93Picot_Agreement"
-   },
-   {
-    "id": "geo-balfour-declaration-1917",
-    "name": "Balfour Declaration",
-    "year": 1917,
-    "lat": 51.5074,
-    "lon": -0.1278,
-    "desc": "November 2, 1917. Foreign Secretary Arthur Balfour writes Lord Rothschild that His Majesty's Government 'view with favour the establishment in Palestine of a national home for the Jewish people.' The first great-power endorsement of Zionism. Seventy-six words that set the twentieth century's Middle East on its trajectory.",
-    "wiki": "Balfour_Declaration"
-   },
-   {
-    "id": "geo-american-entry-into-the-war-1917",
-    "name": "American entry into the war",
-    "year": 1917,
-    "lat": 38.8977,
-    "lon": -77.0365,
-    "desc": "April 6, 1917. Wilson asks Congress to declare war on Germany after the resumption of unrestricted submarine warfare and the Zimmermann telegram. Two million doughboys in France by 1918 tip the balance. The United States emerges as the decisive industrial and financial power; Wilson's Fourteen Points define the postwar settlement's ideology, though not its practice.",
-    "wiki": "United_States_in_World_War_I"
-   },
-   {
     "id": "geo-treaty-of-versailles-1919",
     "name": "Treaty of Versailles",
     "year": 1919,
@@ -14033,15 +14080,6 @@
     "lon": 2.1204,
     "desc": "June 28, 1919, the Hall of Mirrors, five years to the day after Sarajevo. The treaty strips Germany of 13 percent of its territory and 10 percent of its population, demands reparations of £6.6 billion, and assigns sole war guilt via Article 231. Keynes, walking out in disgust, predicts within months that the terms will produce another war. The League of Nations is founded in the same document; the US Senate refuses to join.",
     "wiki": "Treaty_of_Versailles"
-   },
-   {
-    "id": "geo-armenian-genocide-1915",
-    "name": "Armenian Genocide",
-    "year": 1915,
-    "lat": 40.1792,
-    "lon": 44.4991,
-    "desc": "The Young Turk government of the Ottoman Empire deports and massacres perhaps 1.2 million Armenians in the eastern Anatolian provinces between April 1915 and 1918. The first modern genocide of the century — a template the Holocaust will later echo. Turkey has not officially acknowledged it to this day.",
-    "wiki": "Armenian_genocide"
    },
    {
     "id": "geo-1918-influenza-pandemic-1918",
@@ -14054,15 +14092,6 @@
     "grokipedia": "Spanish_flu"
    },
    {
-    "id": "geo-russian-revolution-1917",
-    "name": "Russian Revolution",
-    "year": 1917,
-    "lat": 59.9343,
-    "lon": 30.3351,
-    "desc": "February 1917 — the tsar abdicates. October 1917 — Bolsheviks storm the Winter Palace. Lenin sues for peace at Brest-Litovsk in 1918, losing Finland, the Baltics, Poland, Ukraine, and the Caucasus to secure Bolshevik rule. Civil war rages until 1922. The first Marxist state is created out of tsarist collapse — the twentieth century's second founding act, after the war itself.",
-    "wiki": "Russian_Revolution"
-   },
-   {
     "id": "geo-treaty-of-lausanne-1923",
     "name": "Treaty of Lausanne replaces Sèvres and recognizes the new Turkish state",
     "year": 1923,
@@ -14071,35 +14100,6 @@
     "desc": "On 24 July 1923 Turkey and the Allies signed the Treaty of Lausanne, replacing Sèvres and recognizing the new Turkish state. The Republic was proclaimed on 29 October.",
     "wiki": "Treaty_of_Lausanne",
     "grokipedia": "Treaty_of_Lausanne"
-   },
-   {
-    "id": "geo-french-army-mutinies-1917",
-    "name": "French troops refuse to attack after the failed Nivelle offensive",
-    "year": 1917,
-    "lat": 49.44,
-    "lon": 3.66,
-    "desc": "After the April 1917 Nivelle offensive failed, units in nearly half of France's Western Front infantry divisions refused to attack. Pétain restored order with leave, reform and 26 executions.",
-    "wiki": "1917_French_Army_mutinies",
-    "grokipedia": "1917_French_Army_mutinies"
-   },
-   {
-    "id": "geo-young-turk-revolution-1908",
-    "name": "Young Turk officers force Sultan Abdul Hamid II to restore the Ottoman constitution",
-    "year": 1908,
-    "lat": 40.6401,
-    "lon": 22.9444,
-    "desc": "In July 1908 Unionist officers in Ottoman Macedonia revolted and made Abdul Hamid II restore the constitution and recall parliament. After 1908 the sultan no longer held the empire's real power.",
-    "wiki": "Young_Turk_Revolution",
-    "grokipedia": "Young_Turk_Revolution"
-   },
-   {
-    "id": "geo-mackinder-geographical-pivot-1904",
-    "name": "Mackinder's 'Geographical Pivot of History' puts inner Eurasia at the center of power",
-    "year": 1904,
-    "lat": 51.5074,
-    "lon": -0.1278,
-    "desc": "In 1904 Halford Mackinder told the Royal Geographical Society that whoever held inner Eurasia's pivot area could dominate the world. His heartland theory helped found modern geopolitics.",
-    "wiki": "The_Geographical_Pivot_of_History"
    },
    {
     "id": "geo-dawes-plan-1924",
@@ -14120,6 +14120,61 @@
     "desc": "French and Belgian troops entered Germany's industrial heartland on 11 January 1923 after Berlin defaulted on reparations. German passive resistance fed hyperinflation and set up the 1924 Dawes Plan.",
     "wiki": "Occupation_of_the_Ruhr",
     "grokipedia": "Occupation_of_the_Ruhr"
+   },
+   {
+    "id": "geo-mussolini-s-march-on-rome-1922",
+    "name": "Mussolini's March on Rome",
+    "year": 1922,
+    "lat": 41.9028,
+    "lon": 12.4964,
+    "desc": "October 28, 1922. Forty thousand Blackshirts converge on Rome; King Victor Emmanuel III, rather than order the army to disperse them, invites Mussolini to form a government. Il Duce is thirty-nine. Within four years the Fascist state is consolidated — opposition parties banned, press controlled, parliament neutered. The template for every subsequent interwar fascism, including Hitler's, is set in Italy first.",
+    "wiki": "March_on_Rome"
+   },
+   {
+    "id": "geo-hitler-becomes-chancellor-1933",
+    "name": "Hitler becomes Chancellor",
+    "year": 1933,
+    "lat": 52.5186,
+    "lon": 13.3763,
+    "desc": "January 30, 1933. Paul von Hindenburg appoints Hitler Chancellor of Germany. Within six months the Reichstag Fire Decree suspends civil liberties, the Enabling Act makes Hitler dictator, the SPD and KPD are outlawed, and the first concentration camp opens at Dachau. By August 1934 Hindenburg is dead and Hitler is Führer. A modern industrial democracy disassembles itself in twenty months.",
+    "wiki": "Adolf_Hitler%27s_rise_to_power"
+   },
+   {
+    "id": "geo-japanese-invasion-of-manchuria-1931",
+    "name": "Japanese invasion of Manchuria",
+    "year": 1931,
+    "lat": 41.8057,
+    "lon": 123.4315,
+    "desc": "September 18, 1931. The Mukden Incident — Japanese Kwantung Army officers stage a bombing on the South Manchuria Railway and use it as pretext to seize the entire region. The puppet state of Manchukuo is proclaimed in 1932 with the last Qing emperor, Puyi, as figurehead. The League of Nations condemns the aggression; Japan walks out. The first revisionist power to defy the Versailles system does so without consequence — and is watched closely from Rome and Berlin.",
+    "wiki": "Japanese_invasion_of_Manchuria"
+   },
+   {
+    "id": "geo-italy-invades-ethiopia-1935",
+    "name": "Italy invades Ethiopia",
+    "year": 1935,
+    "lat": 9.032,
+    "lon": 38.7469,
+    "desc": "October 1935. Mussolini's armies invade Ethiopia from Eritrea and Italian Somaliland, using mustard gas and aerial bombardment to overcome the last independent African state. Haile Selassie's appeal to the League of Nations is heard but not answered. Sanctions are half-hearted; the British and French appease Mussolini to keep him out of Hitler's orbit. The League's credibility is broken; four years later Mussolini and Hitler sign the Pact of Steel.",
+    "wiki": "Second_Italo-Ethiopian_War"
+   },
+   {
+    "id": "geo-aramco-concession-1933",
+    "name": "Aramco concession",
+    "year": 1933,
+    "lat": 26.4207,
+    "lon": 50.0888,
+    "desc": "Standard Oil of California secures exclusive rights to prospect for oil across Saudi Arabia from Ibn Saud for £50,000 in gold. In 1938 Dammam Well No. 7 strikes commercial quantities. Aramco will become the most valuable industrial enterprise in history.",
+    "wiki": "Saudi_Aramco"
+   },
+   {
+    "id": "geo-mauss-the-gift-1925",
+    "name": "Marcel Mauss publishes The Gift, on how giving and repaying bind societies",
+    "year": 1925,
+    "lat": 48.8566,
+    "lon": 2.3522,
+    "desc": "In 1925 French sociologist Marcel Mauss argued in The Gift that archaic societies rest on duties to give, receive and repay. It became the foundation of social theories of reciprocity and exchange.",
+    "wiki": "The_Gift_(essay)",
+    "grokipedia": "The_Gift_(essay)"
    }
   ],
   "polities": [
@@ -14989,42 +15044,6 @@
   "desc": "Hitler has been Chancellor for three years, Mussolini for fourteen. Spain descends into civil war in July. Japan has seized Manchuria and is building toward full war with China. Stalin's purges begin in earnest. The League of Nations has failed; the democracies are paralyzed. The Second World War is, in retrospect, already underway.",
   "events": [
    {
-    "id": "geo-mussolini-s-march-on-rome-1922",
-    "name": "Mussolini's March on Rome",
-    "year": 1922,
-    "lat": 41.9028,
-    "lon": 12.4964,
-    "desc": "October 28, 1922. Forty thousand Blackshirts converge on Rome; King Victor Emmanuel III, rather than order the army to disperse them, invites Mussolini to form a government. Il Duce is thirty-nine. Within four years the Fascist state is consolidated — opposition parties banned, press controlled, parliament neutered. The template for every subsequent interwar fascism, including Hitler's, is set in Italy first.",
-    "wiki": "March_on_Rome"
-   },
-   {
-    "id": "geo-hitler-becomes-chancellor-1933",
-    "name": "Hitler becomes Chancellor",
-    "year": 1933,
-    "lat": 52.5186,
-    "lon": 13.3763,
-    "desc": "January 30, 1933. Paul von Hindenburg appoints Hitler Chancellor of Germany. Within six months the Reichstag Fire Decree suspends civil liberties, the Enabling Act makes Hitler dictator, the SPD and KPD are outlawed, and the first concentration camp opens at Dachau. By August 1934 Hindenburg is dead and Hitler is Führer. A modern industrial democracy disassembles itself in twenty months.",
-    "wiki": "Adolf_Hitler%27s_rise_to_power"
-   },
-   {
-    "id": "geo-japanese-invasion-of-manchuria-1931",
-    "name": "Japanese invasion of Manchuria",
-    "year": 1931,
-    "lat": 41.8057,
-    "lon": 123.4315,
-    "desc": "September 18, 1931. The Mukden Incident — Japanese Kwantung Army officers stage a bombing on the South Manchuria Railway and use it as pretext to seize the entire region. The puppet state of Manchukuo is proclaimed in 1932 with the last Qing emperor, Puyi, as figurehead. The League of Nations condemns the aggression; Japan walks out. The first revisionist power to defy the Versailles system does so without consequence — and is watched closely from Rome and Berlin.",
-    "wiki": "Japanese_invasion_of_Manchuria"
-   },
-   {
-    "id": "geo-italy-invades-ethiopia-1935",
-    "name": "Italy invades Ethiopia",
-    "year": 1935,
-    "lat": 9.032,
-    "lon": 38.7469,
-    "desc": "October 1935. Mussolini's armies invade Ethiopia from Eritrea and Italian Somaliland, using mustard gas and aerial bombardment to overcome the last independent African state. Haile Selassie's appeal to the League of Nations is heard but not answered. Sanctions are half-hearted; the British and French appease Mussolini to keep him out of Hitler's orbit. The League's credibility is broken; four years later Mussolini and Hitler sign the Pact of Steel.",
-    "wiki": "Second_Italo-Ethiopian_War"
-   },
-   {
     "id": "geo-spanish-civil-war-1936",
     "name": "Spanish Civil War",
     "year": 1936,
@@ -15061,15 +15080,6 @@
     "wiki": "Great_Purge"
    },
    {
-    "id": "geo-aramco-concession-1933",
-    "name": "Aramco concession",
-    "year": 1933,
-    "lat": 26.4207,
-    "lon": 50.0888,
-    "desc": "Standard Oil of California secures exclusive rights to prospect for oil across Saudi Arabia from Ibn Saud for £50,000 in gold. In 1938 Dammam Well No. 7 strikes commercial quantities. Aramco will become the most valuable industrial enterprise in history.",
-    "wiki": "Saudi_Aramco"
-   },
-   {
     "id": "geo-hoover-dam-completed-1936",
     "name": "Hoover Dam completed",
     "year": 1936,
@@ -15077,16 +15087,6 @@
     "lon": -114.7377,
     "desc": "221 meters of concrete across Black Canyon on the Colorado River, dedicated by Roosevelt in 1935 — the largest concrete structure on earth at the time. The dam electrifies Los Angeles, creates Lake Mead, makes the desert Southwest habitable at scale, and inaugurates the era of big-state infrastructure: the TVA, the Grand Coulee, Glen Canyon, the Aswan High Dam, China's Three Gorges. 96 workers died in the construction. Every later dispute over Western water — and there are many more coming — traces back to the allocation compact signed around its pouring.",
     "wiki": "Hoover_Dam"
-   },
-   {
-    "id": "geo-mauss-the-gift-1925",
-    "name": "Marcel Mauss publishes The Gift, on how giving and repaying bind societies",
-    "year": 1925,
-    "lat": 48.8566,
-    "lon": 2.3522,
-    "desc": "In 1925 French sociologist Marcel Mauss argued in The Gift that archaic societies rest on duties to give, receive and repay. It became the foundation of social theories of reciprocity and exchange.",
-    "wiki": "The_Gift_(essay)",
-    "grokipedia": "The_Gift_(essay)"
    },
    {
     "id": "geo-einstein-szilard-letter-1939",
@@ -15107,6 +15107,15 @@
     "desc": "On 14 August 1941, months before the US entered the war, the two leaders set postwar aims: no land grabs, self-determination, freer trade. It became the basis of the 1942 UN declaration.",
     "wiki": "Atlantic_Charter",
     "grokipedia": "Atlantic_Charter"
+   },
+   {
+    "id": "geo-lend-lease-act-signed-1941",
+    "name": "Roosevelt signs the Lend-Lease Act, arming Britain and later the Soviet Union",
+    "year": 1941,
+    "lat": 38.8977,
+    "lon": -77.0365,
+    "desc": "On 11 March 1941 Roosevelt signed the Lend-Lease Act, letting the US supply arms, fuel and food free to nations whose defense it deemed vital. Aid reached Britain, China and the USSR until 1945.",
+    "wiki": "Lend-Lease"
    }
   ],
   "polities": [
@@ -16092,15 +16101,6 @@
     "wiki": "Wannsee_Conference"
    },
    {
-    "id": "geo-lend-lease-act-signed-1941",
-    "name": "Roosevelt signs the Lend-Lease Act, arming Britain and later the Soviet Union",
-    "year": 1941,
-    "lat": 38.8977,
-    "lon": -77.0365,
-    "desc": "On 11 March 1941 Roosevelt signed the Lend-Lease Act, letting the US supply arms, fuel and food free to nations whose defense it deemed vital. Aid reached Britain, China and the USSR until 1945.",
-    "wiki": "Lend-Lease"
-   },
-   {
     "id": "geo-bretton-woods-conference-1944",
     "name": "Allied delegates at Bretton Woods create the IMF and World Bank for the postwar economy",
     "year": 1944,
@@ -16109,6 +16109,15 @@
     "desc": "In July 1944, 730 delegates from 44 Allied nations met in New Hampshire and agreed pegged exchange rates under a new IMF and World Bank. The deal anchored the dollar-centered postwar order.",
     "wiki": "Bretton_Woods_Conference",
     "grokipedia": "Bretton_Woods_Conference"
+   },
+   {
+    "id": "geo-d-day-1944",
+    "name": "D-Day",
+    "year": 1944,
+    "lat": 49.3419,
+    "lon": -0.4944,
+    "desc": "Operation Overlord: 156,000 Allied troops land on the Normandy beaches on June 6, 1944. The largest amphibious invasion in history opens the Western Front. Within eleven months the Wehrmacht surrenders unconditionally.",
+    "wiki": "Normandy_landings"
    }
   ],
   "polities": [
@@ -17065,15 +17074,6 @@
     "wiki": "Yalta_Conference"
    },
    {
-    "id": "geo-d-day-1944",
-    "name": "D-Day",
-    "year": 1944,
-    "lat": 49.3419,
-    "lon": -0.4944,
-    "desc": "Operation Overlord: 156,000 Allied troops land on the Normandy beaches on June 6, 1944. The largest amphibious invasion in history opens the Western Front. Within eleven months the Wehrmacht surrenders unconditionally.",
-    "wiki": "Normandy_landings"
-   },
-   {
     "id": "geo-fall-of-berlin-1945",
     "name": "Fall of Berlin",
     "year": 1945,
@@ -17215,6 +17215,125 @@
     "lon": 44.3661,
     "desc": "Saudi Arabia, Iraq, Iran, Kuwait, and Venezuela found the Organization of Petroleum Exporting Countries in Baghdad. The end of the Seven Sisters' pricing monopoly. By 1973 OPEC will hold the industrialized world hostage.",
     "wiki": "OPEC"
+   },
+   {
+    "id": "geo-korean-war-1950",
+    "name": "Korean War",
+    "year": 1950,
+    "lat": 38.3194,
+    "lon": 127.2123,
+    "desc": "June 25, 1950. Kim Il-sung's Korean People's Army crosses the 38th parallel with Stalin's approval. Seoul falls in three days. The UN (with the USSR boycotting the Security Council) authorizes intervention; MacArthur's Inchon landing reverses the tide; the Chinese Volunteer Army crosses the Yalu in November and drives the UN back to the parallel. Three years of trench warfare along roughly the 38th. Armistice signed at Panmunjom in July 1953; no peace treaty to this day. Three million Koreans dead, a country permanently divided, 28,000 American troops still in the South seventy-three years later. The first hot war of the Cold War and the template for every proxy conflict that follows.",
+    "wiki": "Korean_War"
+   },
+   {
+    "id": "geo-suez-crisis-1956",
+    "name": "Suez Crisis",
+    "year": 1956,
+    "lat": 30.5852,
+    "lon": 32.2654,
+    "desc": "Nasser nationalizes the Suez Canal in July. Britain, France, and Israel launch a secret joint invasion in October. Eisenhower, furious at the Anglo-French move without US consultation and at the disastrous timing during the Hungarian crisis, forces a humiliating withdrawal by threatening the pound sterling. Britain's imperial pretensions effectively end here; Nasser becomes the hero of pan-Arab nationalism; the US replaces the old colonial powers as the dominant extra-regional force in the Middle East.",
+    "wiki": "Suez_Crisis"
+   },
+   {
+    "id": "geo-hungarian-revolution-1956",
+    "name": "Hungarian Revolution",
+    "year": 1956,
+    "lat": 47.4979,
+    "lon": 19.0402,
+    "desc": "October–November 1956. A student-led uprising in Budapest overthrows the Stalinist government. Imre Nagy declares neutrality and withdrawal from the Warsaw Pact. Khrushchev, after initial hesitation, orders 200,000 Soviet troops and 2,500 tanks into Hungary. Perhaps 20,000 Hungarians dead, 200,000 refugees fleeing west. Nagy executed in 1958. The Western powers, distracted by Suez and unwilling to risk nuclear war, do nothing. The limits of 'rollback' are established; the Brezhnev Doctrine takes shape.",
+    "wiki": "Hungarian_Revolution_of_1956"
+   },
+   {
+    "id": "geo-sputnik-and-the-space-race-1957",
+    "name": "Sputnik and the Space Race",
+    "year": 1957,
+    "lat": 45.9204,
+    "lon": 63.3422,
+    "desc": "October 4, 1957. An R-7 rocket from Baikonur puts an 84-kilogram aluminum sphere into orbit, beeping on shortwave every 96 minutes. The American shock is total. Eisenhower creates NASA and ARPA within months. Yuri Gagarin orbits the earth in April 1961. Kennedy commits to the Moon six weeks later. The space race — simultaneously a scientific, ideological, and military competition, since every rocket that launches a satellite can launch a warhead — defines the next fifteen years of technology policy. Apollo 11 lands in July 1969; the Soviet N-1 rocket fails four times; the USSR never quite catches up after that single October morning.",
+    "wiki": "Sputnik_1"
+   },
+   {
+    "id": "geo-bay-of-pigs-1961",
+    "name": "Bay of Pigs",
+    "year": 1961,
+    "lat": 22.105,
+    "lon": -81.1,
+    "desc": "April 17, 1961. A CIA-trained brigade of 1,400 Cuban exiles lands at the Bay of Pigs on the southern coast of Cuba, intending to trigger a general uprising against Castro. Kennedy withholds promised air cover. The invaders are crushed in three days. The humiliation radicalizes Castro — he declares himself a Marxist-Leninist in December — and sets up the confrontation that becomes the Missile Crisis eighteen months later.",
+    "wiki": "Bay_of_Pigs_Invasion"
+   },
+   {
+    "id": "geo-berlin-wall-erected-1961",
+    "name": "Berlin Wall erected",
+    "year": 1961,
+    "lat": 52.5163,
+    "lon": 13.3777,
+    "desc": "Overnight on August 13, 1961, East German troops begin stringing barbed wire along the sector boundary in Berlin. Within weeks a concrete wall replaces it. 3.5 million East Germans had fled west through Berlin since 1945 — a hemorrhage the GDR could not survive. The wall stops the flow; it also becomes the iconic image of the Cold War for the next 28 years. Kennedy at the Brandenburg Gate in 1963: 'Ich bin ein Berliner.' Reagan at the same spot in 1987: 'Mr. Gorbachev, tear down this wall.' It comes down on November 9, 1989.",
+    "wiki": "Berlin_Wall"
+   },
+   {
+    "id": "geo-cuban-missile-crisis-1962",
+    "name": "Cuban Missile Crisis",
+    "year": 1962,
+    "lat": 22.9709,
+    "lon": -82.24,
+    "desc": "October 14–28, 1962. U-2 reconnaissance photos show Soviet SS-4 medium-range ballistic missiles being installed in Cuba. Kennedy orders a naval 'quarantine' rather than the airstrike favored by the Joint Chiefs. For thirteen days the world comes closer to nuclear war than at any other moment in its history — on October 27, a US destroyer drops warning charges on a Soviet B-59 submarine unaware that the sub is armed with a nuclear torpedo and that only the intervention of executive officer Vasily Arkhipov prevents its launch. Khrushchev withdraws the missiles in exchange for a public US pledge not to invade Cuba and a secret pledge to remove Jupiter missiles from Turkey. Both leaders, sobered, establish the Moscow-Washington hotline in 1963 and sign the Partial Test Ban Treaty the same year.",
+    "wiki": "Cuban_Missile_Crisis"
+   },
+   {
+    "id": "geo-sino-soviet-split-1960",
+    "name": "Sino-Soviet Split",
+    "year": 1960,
+    "lat": 47.9077,
+    "lon": 106.8832,
+    "desc": "The ideological break between Moscow and Beijing, visible by 1956 and public by 1960. Mao denounces Khrushchev's 'revisionism' and peaceful coexistence with the West; Khrushchev withdraws all Soviet technicians and aid from China in August 1960. By 1969 Soviet and Chinese troops are shooting at each other along the Ussuri River at Zhenbao Island. The split shatters the Communist monolith and opens the diplomatic space that Nixon and Kissinger will exploit in 1971–72. Mao's willingness to court the United States against the USSR reshapes the geometry of the Cold War more than any event since 1945.",
+    "wiki": "Sino-Soviet_split"
+   },
+   {
+    "id": "geo-cultural-revolution-1966",
+    "name": "Cultural Revolution",
+    "year": 1966,
+    "lat": 39.9055,
+    "lon": 116.3972,
+    "desc": "May 1966. Mao launches the Great Proletarian Cultural Revolution to reassert control after the catastrophe of the Great Leap Forward (30+ million dead, 1959–61). Red Guards attack teachers, intellectuals, 'capitalist roaders,' and ultimately the Party itself. Liu Shaoqi dies in prison; Deng Xiaoping is purged; universities close for a decade; perhaps 1.5 to 2 million die, tens of millions persecuted. The destruction of Chinese cultural and institutional capital is vast. Mao dies in 1976; the Gang of Four is arrested within weeks; Deng returns in 1978 with the reform-and-opening program that will make China the world's industrial base.",
+    "wiki": "Cultural_Revolution"
+   },
+   {
+    "id": "geo-singapore-independence-1965",
+    "name": "Singapore independence",
+    "year": 1965,
+    "lat": 1.3521,
+    "lon": 103.8198,
+    "desc": "August 9, 1965. Singapore is expelled from the Federation of Malaysia after two years of political conflict. Lee Kuan Yew announces independence on television, tears in his eyes — he had believed the merger was his city's only viable future. Over the next three decades the PAP-governed city-state pursues export-led industrialization, public housing, rigorous English-language education, and ruthless meritocracy; per-capita GDP rises from that of a poor country to among the highest in the world. Singapore becomes the model invoked from Dubai to Rwanda to Shenzhen — the developmental authoritarian case study of the post-colonial era.",
+    "wiki": "Singapore"
+   },
+   {
+    "id": "geo-partition-of-india-1947",
+    "name": "British India is partitioned into India and Pakistan",
+    "year": 1947,
+    "lat": 28.6139,
+    "lon": 77.209,
+    "desc": "In August 1947 British India split into independent India and Pakistan along the Radcliffe Line; partition displaced 12–20 million people and left lasting Indo-Pakistani hostility.",
+    "wiki": "Partition_of_India"
+   },
+   {
+    "id": "geo-wittfogel-oriental-despotism-1957",
+    "name": "Wittfogel's Oriental Despotism ties total state power to control of water",
+    "year": 1957,
+    "lat": 41.3083,
+    "lon": -72.9279,
+    "desc": "In 1957 Karl Wittfogel's Oriental Despotism traced bureaucratic despotism to states that ran big irrigation works. It fed Cold War debate on whether Soviet and Chinese rule extended that power.",
+    "wiki": "Oriental_Despotism",
+    "grokipedia": "Oriental_Despotism"
+   },
+   {
+    "id": "geo-imperialism-of-free-trade-1953",
+    "name": "Gallagher and Robinson argue Britain ruled an informal empire through free trade",
+    "year": 1953,
+    "lat": 52.2053,
+    "lon": 0.1218,
+    "desc": "In 1953 Jack Gallagher and Ronald Robinson argued that Victorian Britain preferred informal control through trade to formal rule. Their essay became one of the most cited articles in imperial history.",
+    "wiki": "The_Imperialism_of_Free_Trade",
+    "grokipedia": "Informal_empire"
    }
   ],
   "polities": [
@@ -18160,87 +18279,6 @@
   "desc": "The bipolar system at its peak. Two nuclear superpowers, two blocs, two economic systems, two visions of modernity. Between the Cuban Missile Crisis in 1962 and the Soviet invasion of Afghanistan in 1979, the Cold War is fought everywhere at once — proxy wars in Korea, Vietnam, Angola, Nicaragua; a space race from Sputnik to the Moon; an ideological war on campuses from Berkeley to Prague; a nuclear arms race that peaks at 70,000 warheads. China breaks with Moscow and then with itself in the Cultural Revolution; Nixon flies to Beijing; OPEC seizes the oil. The Third World is a prize to be contested.",
   "events": [
    {
-    "id": "geo-korean-war-1950",
-    "name": "Korean War",
-    "year": 1950,
-    "lat": 38.3194,
-    "lon": 127.2123,
-    "desc": "June 25, 1950. Kim Il-sung's Korean People's Army crosses the 38th parallel with Stalin's approval. Seoul falls in three days. The UN (with the USSR boycotting the Security Council) authorizes intervention; MacArthur's Inchon landing reverses the tide; the Chinese Volunteer Army crosses the Yalu in November and drives the UN back to the parallel. Three years of trench warfare along roughly the 38th. Armistice signed at Panmunjom in July 1953; no peace treaty to this day. Three million Koreans dead, a country permanently divided, 28,000 American troops still in the South seventy-three years later. The first hot war of the Cold War and the template for every proxy conflict that follows.",
-    "wiki": "Korean_War"
-   },
-   {
-    "id": "geo-suez-crisis-1956",
-    "name": "Suez Crisis",
-    "year": 1956,
-    "lat": 30.5852,
-    "lon": 32.2654,
-    "desc": "Nasser nationalizes the Suez Canal in July. Britain, France, and Israel launch a secret joint invasion in October. Eisenhower, furious at the Anglo-French move without US consultation and at the disastrous timing during the Hungarian crisis, forces a humiliating withdrawal by threatening the pound sterling. Britain's imperial pretensions effectively end here; Nasser becomes the hero of pan-Arab nationalism; the US replaces the old colonial powers as the dominant extra-regional force in the Middle East.",
-    "wiki": "Suez_Crisis"
-   },
-   {
-    "id": "geo-hungarian-revolution-1956",
-    "name": "Hungarian Revolution",
-    "year": 1956,
-    "lat": 47.4979,
-    "lon": 19.0402,
-    "desc": "October–November 1956. A student-led uprising in Budapest overthrows the Stalinist government. Imre Nagy declares neutrality and withdrawal from the Warsaw Pact. Khrushchev, after initial hesitation, orders 200,000 Soviet troops and 2,500 tanks into Hungary. Perhaps 20,000 Hungarians dead, 200,000 refugees fleeing west. Nagy executed in 1958. The Western powers, distracted by Suez and unwilling to risk nuclear war, do nothing. The limits of 'rollback' are established; the Brezhnev Doctrine takes shape.",
-    "wiki": "Hungarian_Revolution_of_1956"
-   },
-   {
-    "id": "geo-sputnik-and-the-space-race-1957",
-    "name": "Sputnik and the Space Race",
-    "year": 1957,
-    "lat": 45.9204,
-    "lon": 63.3422,
-    "desc": "October 4, 1957. An R-7 rocket from Baikonur puts an 84-kilogram aluminum sphere into orbit, beeping on shortwave every 96 minutes. The American shock is total. Eisenhower creates NASA and ARPA within months. Yuri Gagarin orbits the earth in April 1961. Kennedy commits to the Moon six weeks later. The space race — simultaneously a scientific, ideological, and military competition, since every rocket that launches a satellite can launch a warhead — defines the next fifteen years of technology policy. Apollo 11 lands in July 1969; the Soviet N-1 rocket fails four times; the USSR never quite catches up after that single October morning.",
-    "wiki": "Sputnik_1"
-   },
-   {
-    "id": "geo-bay-of-pigs-1961",
-    "name": "Bay of Pigs",
-    "year": 1961,
-    "lat": 22.105,
-    "lon": -81.1,
-    "desc": "April 17, 1961. A CIA-trained brigade of 1,400 Cuban exiles lands at the Bay of Pigs on the southern coast of Cuba, intending to trigger a general uprising against Castro. Kennedy withholds promised air cover. The invaders are crushed in three days. The humiliation radicalizes Castro — he declares himself a Marxist-Leninist in December — and sets up the confrontation that becomes the Missile Crisis eighteen months later.",
-    "wiki": "Bay_of_Pigs_Invasion"
-   },
-   {
-    "id": "geo-berlin-wall-erected-1961",
-    "name": "Berlin Wall erected",
-    "year": 1961,
-    "lat": 52.5163,
-    "lon": 13.3777,
-    "desc": "Overnight on August 13, 1961, East German troops begin stringing barbed wire along the sector boundary in Berlin. Within weeks a concrete wall replaces it. 3.5 million East Germans had fled west through Berlin since 1945 — a hemorrhage the GDR could not survive. The wall stops the flow; it also becomes the iconic image of the Cold War for the next 28 years. Kennedy at the Brandenburg Gate in 1963: 'Ich bin ein Berliner.' Reagan at the same spot in 1987: 'Mr. Gorbachev, tear down this wall.' It comes down on November 9, 1989.",
-    "wiki": "Berlin_Wall"
-   },
-   {
-    "id": "geo-cuban-missile-crisis-1962",
-    "name": "Cuban Missile Crisis",
-    "year": 1962,
-    "lat": 22.9709,
-    "lon": -82.24,
-    "desc": "October 14–28, 1962. U-2 reconnaissance photos show Soviet SS-4 medium-range ballistic missiles being installed in Cuba. Kennedy orders a naval 'quarantine' rather than the airstrike favored by the Joint Chiefs. For thirteen days the world comes closer to nuclear war than at any other moment in its history — on October 27, a US destroyer drops warning charges on a Soviet B-59 submarine unaware that the sub is armed with a nuclear torpedo and that only the intervention of executive officer Vasily Arkhipov prevents its launch. Khrushchev withdraws the missiles in exchange for a public US pledge not to invade Cuba and a secret pledge to remove Jupiter missiles from Turkey. Both leaders, sobered, establish the Moscow-Washington hotline in 1963 and sign the Partial Test Ban Treaty the same year.",
-    "wiki": "Cuban_Missile_Crisis"
-   },
-   {
-    "id": "geo-sino-soviet-split-1960",
-    "name": "Sino-Soviet Split",
-    "year": 1960,
-    "lat": 47.9077,
-    "lon": 106.8832,
-    "desc": "The ideological break between Moscow and Beijing, visible by 1956 and public by 1960. Mao denounces Khrushchev's 'revisionism' and peaceful coexistence with the West; Khrushchev withdraws all Soviet technicians and aid from China in August 1960. By 1969 Soviet and Chinese troops are shooting at each other along the Ussuri River at Zhenbao Island. The split shatters the Communist monolith and opens the diplomatic space that Nixon and Kissinger will exploit in 1971–72. Mao's willingness to court the United States against the USSR reshapes the geometry of the Cold War more than any event since 1945.",
-    "wiki": "Sino-Soviet_split"
-   },
-   {
-    "id": "geo-cultural-revolution-1966",
-    "name": "Cultural Revolution",
-    "year": 1966,
-    "lat": 39.9055,
-    "lon": 116.3972,
-    "desc": "May 1966. Mao launches the Great Proletarian Cultural Revolution to reassert control after the catastrophe of the Great Leap Forward (30+ million dead, 1959–61). Red Guards attack teachers, intellectuals, 'capitalist roaders,' and ultimately the Party itself. Liu Shaoqi dies in prison; Deng Xiaoping is purged; universities close for a decade; perhaps 1.5 to 2 million die, tens of millions persecuted. The destruction of Chinese cultural and institutional capital is vast. Mao dies in 1976; the Gang of Four is arrested within weeks; Deng returns in 1978 with the reform-and-opening program that will make China the world's industrial base.",
-    "wiki": "Cultural_Revolution"
-   },
-   {
     "id": "geo-tet-offensive-1968",
     "name": "Tet Offensive",
     "year": 1968,
@@ -18304,24 +18342,6 @@
     "wiki": "Soviet%E2%80%93Afghan_War"
    },
    {
-    "id": "geo-singapore-independence-1965",
-    "name": "Singapore independence",
-    "year": 1965,
-    "lat": 1.3521,
-    "lon": 103.8198,
-    "desc": "August 9, 1965. Singapore is expelled from the Federation of Malaysia after two years of political conflict. Lee Kuan Yew announces independence on television, tears in his eyes — he had believed the merger was his city's only viable future. Over the next three decades the PAP-governed city-state pursues export-led industrialization, public housing, rigorous English-language education, and ruthless meritocracy; per-capita GDP rises from that of a poor country to among the highest in the world. Singapore becomes the model invoked from Dubai to Rwanda to Shenzhen — the developmental authoritarian case study of the post-colonial era.",
-    "wiki": "Singapore"
-   },
-   {
-    "id": "geo-partition-of-india-1947",
-    "name": "British India is partitioned into India and Pakistan",
-    "year": 1947,
-    "lat": 28.6139,
-    "lon": 77.209,
-    "desc": "In August 1947 British India split into independent India and Pakistan along the Radcliffe Line; partition displaced 12–20 million people and left lasting Indo-Pakistani hostility.",
-    "wiki": "Partition_of_India"
-   },
-   {
     "id": "geo-said-orientalism-1978",
     "name": "Edward Said publishes Orientalism",
     "year": 1978,
@@ -18329,16 +18349,6 @@
     "lon": -73.9626,
     "desc": "In 1978 Edward Said published Orientalism in New York, arguing Western study of the East served imperial power. It helped found postcolonial studies and a dispute over how the West represents Asia.",
     "wiki": "Orientalism_(book)"
-   },
-   {
-    "id": "geo-wittfogel-oriental-despotism-1957",
-    "name": "Wittfogel's Oriental Despotism ties total state power to control of water",
-    "year": 1957,
-    "lat": 41.3083,
-    "lon": -72.9279,
-    "desc": "In 1957 Karl Wittfogel's Oriental Despotism traced bureaucratic despotism to states that ran big irrigation works. It fed Cold War debate on whether Soviet and Chinese rule extended that power.",
-    "wiki": "Oriental_Despotism",
-    "grokipedia": "Oriental_Despotism"
    },
    {
     "id": "geo-hayden-white-metahistory-1973",
@@ -18351,14 +18361,40 @@
     "grokipedia": "Hayden_White"
    },
    {
-    "id": "geo-imperialism-of-free-trade-1953",
-    "name": "Gallagher and Robinson argue Britain ruled an informal empire through free trade",
-    "year": 1953,
-    "lat": 52.2053,
-    "lon": 0.1218,
-    "desc": "In 1953 Jack Gallagher and Ronald Robinson argued that Victorian Britain preferred informal control through trade to formal rule. Their essay became one of the most cited articles in imperial history.",
-    "wiki": "The_Imperialism_of_Free_Trade",
-    "grokipedia": "Informal_empire"
+    "id": "geo-iranian-revolution-1979",
+    "name": "Iranian Revolution",
+    "year": 1979,
+    "lat": 35.6892,
+    "lon": 51.389,
+    "desc": "The Shah — America's policeman in the Gulf — flees in January. Khomeini returns from exile in February. The hostage crisis at the US embassy (November 1979 – January 1981) destroys Carter's presidency and locks in four decades of US-Iranian enmity. The revolution also removes 5 million barrels per day from world markets overnight, triggering the second oil shock and the recession of the early 1980s. The Soviet invasion of Afghanistan in December 1979 is the direct counterpart: Moscow's last southward push, the one that will bleed the empire dry.",
+    "wiki": "Iranian_Revolution"
+   },
+   {
+    "id": "geo-chernobyl-disaster-1986",
+    "name": "Chernobyl disaster",
+    "year": 1986,
+    "lat": 51.3896,
+    "lon": 30.0991,
+    "desc": "Reactor No. 4 at the Chernobyl Nuclear Power Plant explodes during a safety test. Radioactive fallout over Europe. The disaster damages nuclear power's public standing for decades and reveals the Soviet state's incapacity to handle its own infrastructure — contributing to the regime's collapse five years later.",
+    "wiki": "Chernobyl_disaster"
+   },
+   {
+    "id": "geo-intel-founded-1968",
+    "name": "Intel founded",
+    "year": 1968,
+    "lat": 37.3883,
+    "lon": -121.9658,
+    "desc": "Robert Noyce and Gordon Moore leave Fairchild Semiconductor and start Intel in Mountain View. Moore has already published his law — transistor counts doubling every two years. Intel ships the first DRAM in 1970, the first microprocessor (the 4004) in 1971, and by the 1990s is the most valuable semiconductor company on earth. The 'Intel Inside' PC era defines three decades of computing. The company's later stumble against Nvidia and TSMC becomes one of the great industrial stories of the 2020s.",
+    "wiki": "Intel"
+   },
+   {
+    "id": "geo-tsmc-founded-1987",
+    "name": "TSMC founded",
+    "year": 1987,
+    "lat": 24.774,
+    "lon": 120.9977,
+    "desc": "Morris Chang founds Taiwan Semiconductor Manufacturing Company in Hsinchu Science Park as a pure-play foundry — a company that only manufactures chips designed by others. The model is initially dismissed; it becomes the foundation of the modern semiconductor industry. By 2025 TSMC fabricates over 90 percent of the world's most advanced logic chips, including every leading-edge Apple, AMD, Nvidia, and Broadcom product. The Taiwan Strait becomes the single most important choke point in the global economy — the 'silicon shield' underwriting Taiwanese sovereignty and locking American and Chinese strategic interests into direct confrontation.",
+    "wiki": "TSMC"
    }
   ],
   "polities": [
@@ -19363,42 +19399,6 @@
     "wiki": "World_Wide_Web"
    },
    {
-    "id": "geo-iranian-revolution-1979",
-    "name": "Iranian Revolution",
-    "year": 1979,
-    "lat": 35.6892,
-    "lon": 51.389,
-    "desc": "The Shah — America's policeman in the Gulf — flees in January. Khomeini returns from exile in February. The hostage crisis at the US embassy (November 1979 – January 1981) destroys Carter's presidency and locks in four decades of US-Iranian enmity. The revolution also removes 5 million barrels per day from world markets overnight, triggering the second oil shock and the recession of the early 1980s. The Soviet invasion of Afghanistan in December 1979 is the direct counterpart: Moscow's last southward push, the one that will bleed the empire dry.",
-    "wiki": "Iranian_Revolution"
-   },
-   {
-    "id": "geo-chernobyl-disaster-1986",
-    "name": "Chernobyl disaster",
-    "year": 1986,
-    "lat": 51.3896,
-    "lon": 30.0991,
-    "desc": "Reactor No. 4 at the Chernobyl Nuclear Power Plant explodes during a safety test. Radioactive fallout over Europe. The disaster damages nuclear power's public standing for decades and reveals the Soviet state's incapacity to handle its own infrastructure — contributing to the regime's collapse five years later.",
-    "wiki": "Chernobyl_disaster"
-   },
-   {
-    "id": "geo-intel-founded-1968",
-    "name": "Intel founded",
-    "year": 1968,
-    "lat": 37.3883,
-    "lon": -121.9658,
-    "desc": "Robert Noyce and Gordon Moore leave Fairchild Semiconductor and start Intel in Mountain View. Moore has already published his law — transistor counts doubling every two years. Intel ships the first DRAM in 1970, the first microprocessor (the 4004) in 1971, and by the 1990s is the most valuable semiconductor company on earth. The 'Intel Inside' PC era defines three decades of computing. The company's later stumble against Nvidia and TSMC becomes one of the great industrial stories of the 2020s.",
-    "wiki": "Intel"
-   },
-   {
-    "id": "geo-tsmc-founded-1987",
-    "name": "TSMC founded",
-    "year": 1987,
-    "lat": 24.774,
-    "lon": 120.9977,
-    "desc": "Morris Chang founds Taiwan Semiconductor Manufacturing Company in Hsinchu Science Park as a pure-play foundry — a company that only manufactures chips designed by others. The model is initially dismissed; it becomes the foundation of the modern semiconductor industry. By 2025 TSMC fabricates over 90 percent of the world's most advanced logic chips, including every leading-edge Apple, AMD, Nvidia, and Broadcom product. The Taiwan Strait becomes the single most important choke point in the global economy — the 'silicon shield' underwriting Taiwanese sovereignty and locking American and Chinese strategic interests into direct confrontation.",
-    "wiki": "TSMC"
-   },
-   {
     "id": "geo-deep-blue-beats-kasparov-1997",
     "name": "Deep Blue beats Kasparov",
     "year": 1997,
@@ -19454,6 +19454,51 @@
     "desc": "In summer 1989 Francis Fukuyama argued in The National Interest that liberal democracy might be the end point of ideological evolution. It became a defining, and contested, post-Cold War thesis.",
     "wiki": "The_End_of_History_and_the_Last_Man",
     "grokipedia": "The_End_of_History_and_the_Last_Man"
+   },
+   {
+    "id": "geo-september-11-attacks-2001",
+    "name": "September 11 Attacks",
+    "year": 2001,
+    "lat": 40.7115,
+    "lon": -74.0134,
+    "desc": "Al-Qaeda hijackers crash aircraft into the World Trade Center and Pentagon. Nearly 3,000 dead. The US response — the 'War on Terror,' the invasions of Afghanistan and Iraq — consumes the following two decades and contributes to the end of the unipolar moment.",
+    "wiki": "September_11_attacks"
+   },
+   {
+    "id": "geo-china-joins-wto-2001",
+    "name": "China joins WTO",
+    "year": 2001,
+    "lat": 39.9042,
+    "lon": 116.4074,
+    "desc": "December 11, 2001. Fifteen years of negotiation end with China inside the liberal trading system. Manufacturing migrates east at scales no previous globalization wave approached. The US deindustrial Midwest follows; the American middle class stagnates; a third of the world's manufacturing ends up in a single country by 2020.",
+    "wiki": "China_and_the_World_Trade_Organization"
+   },
+   {
+    "id": "geo-iraq-war-2003",
+    "name": "Iraq War",
+    "year": 2003,
+    "lat": 33.3152,
+    "lon": 44.3661,
+    "desc": "The United States and a coalition invade Iraq on contested WMD claims. Baghdad falls in three weeks; the insurgency begins in months. Costs — financial, strategic, and moral — contribute to the end of the unipolar moment and the legitimacy of US liberal-internationalist foreign policy.",
+    "wiki": "Iraq_War"
+   },
+   {
+    "id": "geo-iphone-launch-2007",
+    "name": "iPhone launch",
+    "year": 2007,
+    "lat": 37.3318,
+    "lon": -122.0312,
+    "desc": "Steve Jobs unveils the iPhone at Macworld. Pocket-sized, touchscreen, always-on internet. Within a decade 2 billion people carry one. The attention economy, the creator economy, the surveillance economy — all downstream of this single product.",
+    "wiki": "IPhone_(1st_generation)"
+   },
+   {
+    "id": "geo-three-gorges-dam-completed-2006",
+    "name": "Three Gorges Dam completed",
+    "year": 2006,
+    "lat": 30.8235,
+    "lon": 111.0069,
+    "desc": "The largest power station on earth by installed capacity — 22.5 GW across 32 turbines, roughly the output of 20 nuclear reactors. 2.3 kilometers of concrete across the Yangtze in Hubei; 1.3 million people relocated; hundreds of archaeological sites submerged. The dam embodies the Chinese developmental state at its ambition: centralized, enormous, indifferent to cost. Completed in 2006, full generating capacity reached in 2012. Flood-control benefits disputed; sedimentation and seismic side-effects ongoing. The 21st-century successor to the Hoover Dam as the emblem of state-built infrastructure.",
+    "wiki": "Three_Gorges_Dam"
    }
   ],
   "polities": [
@@ -21399,42 +21444,6 @@
   "desc": "The unipolar moment fades. The Asian Financial Crisis, the bursting dot-com bubble, 9/11, the Iraq War, China's WTO accession, the Global Financial Crisis — in a single decade the assumptions of 1989 come apart. Shale oil remakes US energy; smartphones remake daily life; social media remakes politics.",
   "events": [
    {
-    "id": "geo-september-11-attacks-2001",
-    "name": "September 11 Attacks",
-    "year": 2001,
-    "lat": 40.7115,
-    "lon": -74.0134,
-    "desc": "Al-Qaeda hijackers crash aircraft into the World Trade Center and Pentagon. Nearly 3,000 dead. The US response — the 'War on Terror,' the invasions of Afghanistan and Iraq — consumes the following two decades and contributes to the end of the unipolar moment.",
-    "wiki": "September_11_attacks"
-   },
-   {
-    "id": "geo-china-joins-wto-2001",
-    "name": "China joins WTO",
-    "year": 2001,
-    "lat": 39.9042,
-    "lon": 116.4074,
-    "desc": "December 11, 2001. Fifteen years of negotiation end with China inside the liberal trading system. Manufacturing migrates east at scales no previous globalization wave approached. The US deindustrial Midwest follows; the American middle class stagnates; a third of the world's manufacturing ends up in a single country by 2020.",
-    "wiki": "China_and_the_World_Trade_Organization"
-   },
-   {
-    "id": "geo-iraq-war-2003",
-    "name": "Iraq War",
-    "year": 2003,
-    "lat": 33.3152,
-    "lon": 44.3661,
-    "desc": "The United States and a coalition invade Iraq on contested WMD claims. Baghdad falls in three weeks; the insurgency begins in months. Costs — financial, strategic, and moral — contribute to the end of the unipolar moment and the legitimacy of US liberal-internationalist foreign policy.",
-    "wiki": "Iraq_War"
-   },
-   {
-    "id": "geo-iphone-launch-2007",
-    "name": "iPhone launch",
-    "year": 2007,
-    "lat": 37.3318,
-    "lon": -122.0312,
-    "desc": "Steve Jobs unveils the iPhone at Macworld. Pocket-sized, touchscreen, always-on internet. Within a decade 2 billion people carry one. The attention economy, the creator economy, the surveillance economy — all downstream of this single product.",
-    "wiki": "IPhone_(1st_generation)"
-   },
-   {
     "id": "geo-global-financial-crisis-2008",
     "name": "Global Financial Crisis",
     "year": 2008,
@@ -21462,15 +21471,6 @@
     "lon": -122.1496,
     "desc": "Facebook IPOs at $104 billion. A billion users. The social media model — attention harvested and sold, discourse algorithmically sorted — becomes the infrastructure of public life in democracies. Unintended political consequences follow.",
     "wiki": "Initial_public_offering_of_Facebook"
-   },
-   {
-    "id": "geo-three-gorges-dam-completed-2006",
-    "name": "Three Gorges Dam completed",
-    "year": 2006,
-    "lat": 30.8235,
-    "lon": 111.0069,
-    "desc": "The largest power station on earth by installed capacity — 22.5 GW across 32 turbines, roughly the output of 20 nuclear reactors. 2.3 kilometers of concrete across the Yangtze in Hubei; 1.3 million people relocated; hundreds of archaeological sites submerged. The dam embodies the Chinese developmental state at its ambition: centralized, enormous, indifferent to cost. Completed in 2006, full generating capacity reached in 2012. Flood-control benefits disputed; sedimentation and seismic side-effects ongoing. The 21st-century successor to the Hoover Dam as the emblem of state-built infrastructure.",
-    "wiki": "Three_Gorges_Dam"
    },
    {
     "id": "geo-international-space-station-complete-2011",
@@ -21508,6 +21508,25 @@
     "desc": "The 2014 book contrasts Westphalian Europe, imperial China, political Islam and American democratic idealism. It casts today's international order as struggling to reconcile them.",
     "wiki": "World_Order_(book)",
     "grokipedia": "World_Order_(book)"
+   },
+   {
+    "id": "geo-us-shale-revolution-2012",
+    "name": "US Shale Revolution",
+    "year": 2012,
+    "lat": 31.9686,
+    "lon": -102.0779,
+    "desc": "Hydraulic fracturing and horizontal drilling, perfected in the Barnett, Bakken, and Permian basins through the 2000s, turn the United States from a declining oil importer into the world's largest producer of both oil and natural gas by the mid-2010s. By 2018 the US overtakes Saudi Arabia in crude; by 2023 it is the top LNG exporter. The revolution collapses OPEC's pricing power, underwrites American foreign-policy autonomy in the Middle East, and — combined with the collapse of Russian pipeline gas to Europe after 2022 — makes the Permian basin in west Texas the most strategically important patch of ground on earth.",
+    "wiki": "Fracking_in_the_United_States",
+    "grokipedia": "Fracking_in_the_United_States"
+   },
+   {
+    "id": "geo-saudi-vision-2030-2016",
+    "name": "Saudi Vision 2030",
+    "year": 2016,
+    "lat": 24.7136,
+    "lon": 46.6753,
+    "desc": "Mohammed bin Salman's plan to diversify the Saudi economy away from oil. NEOM, the Public Investment Fund's megadeals, the Aramco IPO (2019), and the opening of the kingdom to tourism and entertainment. By 2025 the PIF is one of the world's largest sovereign wealth funds and an active investor in AI, semiconductors, and gaming. The Gulf is buying its way into the post-oil economy.",
+    "wiki": "Saudi_Vision_2030"
    }
   ],
   "polities": [
@@ -23210,25 +23229,6 @@
   "era": "AD",
   "desc": "The decade after the financial crisis. Shale oil makes the United States the world's largest producer. Saudi Arabia turns its surplus toward a post-oil economy.",
   "events": [
-   {
-    "id": "geo-us-shale-revolution-2012",
-    "name": "US Shale Revolution",
-    "year": 2012,
-    "lat": 31.9686,
-    "lon": -102.0779,
-    "desc": "Hydraulic fracturing and horizontal drilling, perfected in the Barnett, Bakken, and Permian basins through the 2000s, turn the United States from a declining oil importer into the world's largest producer of both oil and natural gas by the mid-2010s. By 2018 the US overtakes Saudi Arabia in crude; by 2023 it is the top LNG exporter. The revolution collapses OPEC's pricing power, underwrites American foreign-policy autonomy in the Middle East, and — combined with the collapse of Russian pipeline gas to Europe after 2022 — makes the Permian basin in west Texas the most strategically important patch of ground on earth.",
-    "wiki": "Fracking_in_the_United_States",
-    "grokipedia": "Fracking_in_the_United_States"
-   },
-   {
-    "id": "geo-saudi-vision-2030-2016",
-    "name": "Saudi Vision 2030",
-    "year": 2016,
-    "lat": 24.7136,
-    "lon": 46.6753,
-    "desc": "Mohammed bin Salman's plan to diversify the Saudi economy away from oil. NEOM, the Public Investment Fund's megadeals, the Aramco IPO (2019), and the opening of the kingdom to tourism and entertainment. By 2025 the PIF is one of the world's largest sovereign wealth funds and an active investor in AI, semiconductors, and gaming. The Gulf is buying its way into the post-oil economy.",
-    "wiki": "Saudi_Vision_2030"
-   },
    {
     "id": "geo-bolsonaro-elected-2018",
     "name": "Jair Bolsonaro wins Brazil's presidential runoff",
