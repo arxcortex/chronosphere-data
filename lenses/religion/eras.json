@@ -573,6 +573,34 @@
     "lon": 44.421,
     "desc": "Nebuchadnezzar destroys Jerusalem and deports the Judean elite to Babylon. In exile the Torah is compiled; Yahweh becomes the universal creator rather than a tribal god; a synagogue-and-text religion replaces the cult of the temple.",
     "wiki": "Babylonian_captivity"
+   },
+   {
+    "id": "religion-the-buddha-s-enlightenment--528",
+    "name": "The Buddha's enlightenment",
+    "year": -528,
+    "lat": 24.6958,
+    "lon": 84.9914,
+    "desc": "Siddhartha Gautama awakens under the bodhi tree at Bodh Gaya. Dukkha, anatta, the Eightfold Path — a diagnosis of suffering without recourse to gods. Buddhism begins. Traditional date; many scholars place it c. 450 BCE.",
+    "wiki": "Gautama_Buddha"
+   },
+   {
+    "id": "religion-zarathustra-s-reforms--600",
+    "name": "Zarathustra's reforms",
+    "year": -600,
+    "lat": 40,
+    "lon": 60,
+    "desc": "Ahura Mazda against Angra Mainyu — the first systematic dualism of good and evil, with a final judgment and bodily resurrection. Zoroastrianism's vocabulary will flow into Judaism, Christianity, and Islam.",
+    "wiki": "Zoroaster"
+   },
+   {
+    "id": "religion-edict-of-cyrus-return-to-zion--539",
+    "name": "Cyrus takes Babylon and lets exiled Judeans go home to rebuild the Temple",
+    "year": -539,
+    "lat": 32.5364,
+    "lon": 44.4208,
+    "desc": "After Persia took Babylon in 539 BCE, the Bible records, Cyrus the Great let exiled Judeans return to rebuild Jerusalem's Temple. That Second Temple stood until Rome destroyed it in 70 CE.",
+    "wiki": "Edict_of_Cyrus",
+    "grokipedia": "Edict_of_Cyrus"
    }
   ],
   "polities": [
@@ -1078,15 +1106,6 @@
   "desc": "A single century produces Confucius, the Buddha, the Hebrew prophets, Greek philosophy, and Zoroaster's reforms. The first religions of interior conscience appear almost simultaneously from the Ganges to the Aegean.",
   "events": [
    {
-    "id": "religion-the-buddha-s-enlightenment--528",
-    "name": "The Buddha's enlightenment",
-    "year": -528,
-    "lat": 24.6958,
-    "lon": 84.9914,
-    "desc": "Siddhartha Gautama awakens under the bodhi tree at Bodh Gaya. Dukkha, anatta, the Eightfold Path — a diagnosis of suffering without recourse to gods. Buddhism begins. Traditional date; many scholars place it c. 450 BCE.",
-    "wiki": "Gautama_Buddha"
-   },
-   {
     "id": "religion-confucius-teaching--500",
     "name": "Confucius teaching",
     "year": -500,
@@ -1105,25 +1124,6 @@
     "wiki": "Laozi"
    },
    {
-    "id": "religion-zarathustra-s-reforms--600",
-    "name": "Zarathustra's reforms",
-    "year": -600,
-    "lat": 40,
-    "lon": 60,
-    "desc": "Ahura Mazda against Angra Mainyu — the first systematic dualism of good and evil, with a final judgment and bodily resurrection. Zoroastrianism's vocabulary will flow into Judaism, Christianity, and Islam.",
-    "wiki": "Zoroaster"
-   },
-   {
-    "id": "religion-edict-of-cyrus-return-to-zion--539",
-    "name": "Cyrus takes Babylon and lets exiled Judeans go home to rebuild the Temple",
-    "year": -539,
-    "lat": 32.5364,
-    "lon": 44.4208,
-    "desc": "After Persia took Babylon in 539 BCE, the Bible records, Cyrus the Great let exiled Judeans return to rebuild Jerusalem's Temple. That Second Temple stood until Rome destroyed it in 70 CE.",
-    "wiki": "Edict_of_Cyrus",
-    "grokipedia": "Edict_of_Cyrus"
-   },
-   {
     "id": "religion-magna-mater-brought-to-rome--204",
     "name": "Rome brings the Great Mother, Cybele, from Pessinus during the war with Hannibal",
     "year": -204,
@@ -1132,6 +1132,53 @@
     "desc": "In 204 BCE, on Sibylline advice to drive a foreign enemy from Italy, Rome fetched the Magna Mater's sacred stone from Pessinus. Housed on the Palatine, her cult later spread across Rome's empire.",
     "wiki": "Cybele",
     "grokipedia": "Cybele"
+   },
+   {
+    "id": "religion-qin-burning-of-books--213",
+    "name": "Qin Shi Huang orders the Odes, the Documents and rival histories burned",
+    "year": -213,
+    "lat": 34.38,
+    "lon": 108.82,
+    "desc": "On Li Si's advice, the Qin emperor ordered private copies of the classics and non-Qin histories burned in 213 BCE. Confucians made it the emblem of tyranny, though historians doubt parts of the story.",
+    "wiki": "Burning_of_books_and_burying_of_scholars"
+   },
+   {
+    "id": "religion-birth-of-jesus-christ--4",
+    "name": "Birth of Jesus Christ",
+    "year": -4,
+    "lat": 31.7054,
+    "lon": 35.2024,
+    "desc": "The Incarnation: the eternal Word of God is born of the Virgin Mary in Bethlehem during the last years of Herod the Great — traditionally dated to 1 BCE, historically placed around 6–4 BCE. God has become man. The angel announces peace on earth; shepherds and magi come to worship the newborn King. From this event Christians reckon time itself; the AD of 'anno Domini,' the year of our Lord, begins here. The empire that will crucify him will, within three centuries, be baptized in his name.",
+    "wiki": "Nativity_of_Jesus"
+   },
+   {
+    "id": "religion-xu-fu-eastward-voyage--219",
+    "name": "Qin Shi Huang sends Xu Fu east across the sea to find the elixir of immortality",
+    "year": -219,
+    "lat": 35.6494,
+    "lon": 119.902,
+    "desc": "In 219 BCE Qin Shi Huang sent Xu Fu east from Langya to seek the elixir of immortality. The Shiji records the mission; Xu sailed again in 210 BCE and never returned, feeding later East Asian legends.",
+    "wiki": "Xu_Fu"
+   },
+   {
+    "id": "religion-pali-canon-written-down--29",
+    "name": "Monks in Sri Lanka write the Pali Canon down on palm leaves",
+    "year": -29,
+    "lat": 7.4972,
+    "lon": 80.6219,
+    "desc": "Around 29 BCE, amid famine and invasion under King Vattagamani, monks at Aluvihare wrote the oral Pali Canon on palm leaves. It became the fixed scripture of Theravada Buddhism.",
+    "wiki": "Pali_Canon",
+    "grokipedia": "Pali_Canon"
+   },
+   {
+    "id": "religion-ashoka-kalinga-dharma--261",
+    "name": "After the bloody Kalinga War, Ashoka renounces conquest and turns to the dharma",
+    "year": -261,
+    "lat": 20.1916,
+    "lon": 85.8399,
+    "desc": "Around 261 BCE Ashoka conquered Kalinga, and his own edicts record deep remorse for the dead and deported. He turned to the dharma, and his patronage helped carry Buddhism across Asia.",
+    "wiki": "Kalinga_War",
+    "grokipedia": "Kalinga_War"
    }
   ],
   "polities": [
@@ -1738,24 +1785,6 @@
   "desc": "Augustus rules Rome. The Second Temple still stands. Buddhism is reaching China along the Silk Road. The Son of God is about to be born in Bethlehem.",
   "events": [
    {
-    "id": "religion-qin-burning-of-books--213",
-    "name": "Qin Shi Huang orders the Odes, the Documents and rival histories burned",
-    "year": -213,
-    "lat": 34.38,
-    "lon": 108.82,
-    "desc": "On Li Si's advice, the Qin emperor ordered private copies of the classics and non-Qin histories burned in 213 BCE. Confucians made it the emblem of tyranny, though historians doubt parts of the story.",
-    "wiki": "Burning_of_books_and_burying_of_scholars"
-   },
-   {
-    "id": "religion-birth-of-jesus-christ--4",
-    "name": "Birth of Jesus Christ",
-    "year": -4,
-    "lat": 31.7054,
-    "lon": 35.2024,
-    "desc": "The Incarnation: the eternal Word of God is born of the Virgin Mary in Bethlehem during the last years of Herod the Great — traditionally dated to 1 BCE, historically placed around 6–4 BCE. God has become man. The angel announces peace on earth; shepherds and magi come to worship the newborn King. From this event Christians reckon time itself; the AD of 'anno Domini,' the year of our Lord, begins here. The empire that will crucify him will, within three centuries, be baptized in his name.",
-    "wiki": "Nativity_of_Jesus"
-   },
-   {
     "id": "religion-resurrection-of-christ-easter-30",
     "name": "Resurrection of Christ (Easter)",
     "year": 30,
@@ -1783,33 +1812,14 @@
     "wiki": "Siege_of_Jerusalem_(70_CE)"
    },
    {
-    "id": "religion-xu-fu-eastward-voyage--219",
-    "name": "Qin Shi Huang sends Xu Fu east across the sea to find the elixir of immortality",
-    "year": -219,
-    "lat": 35.6494,
-    "lon": 119.902,
-    "desc": "In 219 BCE Qin Shi Huang sent Xu Fu east from Langya to seek the elixir of immortality. The Shiji records the mission; Xu sailed again in 210 BCE and never returned, feeding later East Asian legends.",
-    "wiki": "Xu_Fu"
-   },
-   {
-    "id": "religion-pali-canon-written-down--29",
-    "name": "Monks in Sri Lanka write the Pali Canon down on palm leaves",
-    "year": -29,
-    "lat": 7.4972,
-    "lon": 80.6219,
-    "desc": "Around 29 BCE, amid famine and invasion under King Vattagamani, monks at Aluvihare wrote the oral Pali Canon on palm leaves. It became the fixed scripture of Theravada Buddhism.",
-    "wiki": "Pali_Canon",
-    "grokipedia": "Pali_Canon"
-   },
-   {
-    "id": "religion-ashoka-kalinga-dharma--261",
-    "name": "After the bloody Kalinga War, Ashoka renounces conquest and turns to the dharma",
-    "year": -261,
-    "lat": 20.1916,
-    "lon": 85.8399,
-    "desc": "Around 261 BCE Ashoka conquered Kalinga, and his own edicts record deep remorse for the dead and deported. He turned to the dharma, and his patronage helped carry Buddhism across Asia.",
-    "wiki": "Kalinga_War",
-    "grokipedia": "Kalinga_War"
+    "id": "religion-diocletian-great-persecution-303",
+    "name": "Diocletian's edict against the Christians opens the Great Persecution",
+    "year": 303,
+    "lat": 40.7656,
+    "lon": 29.9406,
+    "desc": "On 23 February 303 Diocletian had the church at Nicomedia razed; next day an edict ordered scriptures and churches destroyed empire-wide. It opened Rome's last, harshest persecution of Christians.",
+    "wiki": "Diocletianic_Persecution",
+    "grokipedia": "Diocletianic_Persecution"
    }
   ],
   "polities": [
@@ -2380,14 +2390,14 @@
     "wiki": "Persecution_of_pagans_in_the_late_Roman_Empire"
    },
    {
-    "id": "religion-diocletian-great-persecution-303",
-    "name": "Diocletian's edict against the Christians opens the Great Persecution",
-    "year": 303,
-    "lat": 40.7656,
-    "lon": 29.9406,
-    "desc": "On 23 February 303 Diocletian had the church at Nicomedia razed; next day an edict ordered scriptures and churches destroyed empire-wide. It opened Rome's last, harshest persecution of Christians.",
-    "wiki": "Diocletianic_Persecution",
-    "grokipedia": "Diocletianic_Persecution"
+    "id": "religion-council-of-chalcedon-451",
+    "name": "Council of Chalcedon defines Christ's two natures and splits the Eastern churches",
+    "year": 451,
+    "lat": 40.98,
+    "lon": 29.03,
+    "desc": "In 451 over 520 bishops at Chalcedon declared Christ one person in two natures, divine and human. Coptic, Syriac and Armenian churches rejected it, a split that still divides Eastern Christianity.",
+    "wiki": "Council_of_Chalcedon",
+    "grokipedia": "Council_of_Chalcedon"
    }
   ],
   "polities": [
@@ -2967,14 +2977,52 @@
     "wiki": "Battle_of_Tours"
    },
    {
-    "id": "religion-council-of-chalcedon-451",
-    "name": "Council of Chalcedon defines Christ's two natures and splits the Eastern churches",
-    "year": 451,
-    "lat": 40.98,
-    "lon": 29.03,
-    "desc": "In 451 over 520 bishops at Chalcedon declared Christ one person in two natures, divine and human. Coptic, Syriac and Armenian churches rejected it, a split that still divides Eastern Christianity.",
-    "wiki": "Council_of_Chalcedon",
-    "grokipedia": "Council_of_Chalcedon"
+    "id": "religion-cluniac-reform-1000",
+    "name": "Cluniac Reform",
+    "year": 1000,
+    "lat": 46.4344,
+    "lon": 4.6592,
+    "desc": "The Abbey of Cluny leads a revival of Benedictine discipline, liberation of monasteries from lay control, and a vision of papal monarchy that will climax in Gregory VII.",
+    "wiki": "Cluniac_Reforms"
+   },
+   {
+    "id": "religion-conversion-of-vladimir-988",
+    "name": "Conversion of Vladimir",
+    "year": 988,
+    "lat": 50.4501,
+    "lon": 30.5234,
+    "desc": "Vladimir of Kiev chooses Byzantine Christianity after dispatching envoys to test Islam, Latin Christianity, Judaism, and Orthodoxy. The mass baptism in the Dnieper makes Rus' Orthodox — a choice Russia is still living with.",
+    "wiki": "Christianization_of_Kievan_Rus%27"
+   },
+   {
+    "id": "religion-huichang-persecution-845",
+    "name": "Tang emperor Wuzong shuts China's Buddhist monasteries and seizes their wealth",
+    "year": 845,
+    "lat": 34.27,
+    "lon": 108.95,
+    "desc": "In 845 Wuzong's edict destroyed over 4,600 monasteries and sent 260,500 monks and nuns back to the tax rolls. It broke monastic wealth and nearly ended Zoroastrian and Christian worship in China.",
+    "wiki": "Emperor_Wuzong_of_Tang",
+    "grokipedia": "Emperor_Wuzong_of_Tang"
+   },
+   {
+    "id": "religion-han-yu-buddha-bone-memorial-819",
+    "name": "Han Yu's memorial against the Buddha's finger bone gets him exiled",
+    "year": 819,
+    "lat": 34.2667,
+    "lon": 108.9,
+    "desc": "In 819 Han Yu protested bringing the Famen Temple finger-bone into the palace. Nearly executed, he was demoted to Chaozhou; his memorial became the classic Confucian case against state Buddhism.",
+    "wiki": "Han_Yu",
+    "grokipedia": "Han_Yu"
+   },
+   {
+    "id": "religion-second-council-of-nicaea-787",
+    "name": "Second Council of Nicaea restores the veneration of icons",
+    "year": 787,
+    "lat": 40.4292,
+    "lon": 29.7211,
+    "desc": "In 787 a council called by Empress Irene affirmed the veneration, not worship, of icons, reversing an imperial ban. Catholics and Orthodox count it as the seventh ecumenical council.",
+    "wiki": "Second_Council_of_Nicaea",
+    "grokipedia": "Second_Council_of_Nicaea"
    }
   ],
   "polities": [
@@ -3497,54 +3545,6 @@
     "wiki": "East%E2%80%93West_Schism"
    },
    {
-    "id": "religion-cluniac-reform-1000",
-    "name": "Cluniac Reform",
-    "year": 1000,
-    "lat": 46.4344,
-    "lon": 4.6592,
-    "desc": "The Abbey of Cluny leads a revival of Benedictine discipline, liberation of monasteries from lay control, and a vision of papal monarchy that will climax in Gregory VII.",
-    "wiki": "Cluniac_Reforms"
-   },
-   {
-    "id": "religion-conversion-of-vladimir-988",
-    "name": "Conversion of Vladimir",
-    "year": 988,
-    "lat": 50.4501,
-    "lon": 30.5234,
-    "desc": "Vladimir of Kiev chooses Byzantine Christianity after dispatching envoys to test Islam, Latin Christianity, Judaism, and Orthodoxy. The mass baptism in the Dnieper makes Rus' Orthodox — a choice Russia is still living with.",
-    "wiki": "Christianization_of_Kievan_Rus%27"
-   },
-   {
-    "id": "religion-huichang-persecution-845",
-    "name": "Tang emperor Wuzong shuts China's Buddhist monasteries and seizes their wealth",
-    "year": 845,
-    "lat": 34.27,
-    "lon": 108.95,
-    "desc": "In 845 Wuzong's edict destroyed over 4,600 monasteries and sent 260,500 monks and nuns back to the tax rolls. It broke monastic wealth and nearly ended Zoroastrian and Christian worship in China.",
-    "wiki": "Emperor_Wuzong_of_Tang",
-    "grokipedia": "Emperor_Wuzong_of_Tang"
-   },
-   {
-    "id": "religion-han-yu-buddha-bone-memorial-819",
-    "name": "Han Yu's memorial against the Buddha's finger bone gets him exiled",
-    "year": 819,
-    "lat": 34.2667,
-    "lon": 108.9,
-    "desc": "In 819 Han Yu protested bringing the Famen Temple finger-bone into the palace. Nearly executed, he was demoted to Chaozhou; his memorial became the classic Confucian case against state Buddhism.",
-    "wiki": "Han_Yu",
-    "grokipedia": "Han_Yu"
-   },
-   {
-    "id": "religion-second-council-of-nicaea-787",
-    "name": "Second Council of Nicaea restores the veneration of icons",
-    "year": 787,
-    "lat": 40.4292,
-    "lon": 29.7211,
-    "desc": "In 787 a council called by Empress Irene affirmed the veneration, not worship, of icons, reversing an imperial ban. Catholics and Orthodox count it as the seventh ecumenical council.",
-    "wiki": "Second_Council_of_Nicaea",
-    "grokipedia": "Second_Council_of_Nicaea"
-   },
-   {
     "id": "religion-in-nomine-domini-papal-election-1059",
     "name": "Pope Nicholas II's decree In nomine Domini makes the cardinals the electors of the pope",
     "year": 1059,
@@ -3553,6 +3553,43 @@
     "desc": "At a Rome synod in April 1059, Nicholas II gave the cardinal-bishops the lead in choosing popes and cut the emperor's say. It laid the base for the College of Cardinals.",
     "wiki": "In_nomine_Domini",
     "grokipedia": "In_nomine_Domini"
+   },
+   {
+    "id": "religion-council-of-clermont-1095",
+    "name": "Council of Clermont",
+    "year": 1095,
+    "lat": 45.7833,
+    "lon": 3.0833,
+    "desc": "Urban II preaches the First Crusade. Deus vult. A response to a Byzantine request for mercenaries becomes an armed pilgrimage that will take Jerusalem in four years.",
+    "wiki": "Council_of_Clermont"
+   },
+   {
+    "id": "religion-founding-of-the-cistercians-1098",
+    "name": "Founding of the Cistercians",
+    "year": 1098,
+    "lat": 47.1239,
+    "lon": 4.9811,
+    "desc": "Robert of Molesme founds Cîteaux in the Burgundian marshes. Bernard of Clairvaux will make the order the most powerful monastic movement in Europe, draining swamps, preaching crusades, shaping kings.",
+    "wiki": "Cistercians"
+   },
+   {
+    "id": "religion-al-ghazali-incoherence-of-the-philosophers-1095",
+    "name": "Al-Ghazali completes The Incoherence of the Philosophers",
+    "year": 1095,
+    "lat": 33.3406,
+    "lon": 44.4009,
+    "desc": "In 1095 in Baghdad al-Ghazali finished The Incoherence of the Philosophers, attacking twenty Avicennan theses; he branded three as unbelief, including the world's eternity and no bodily resurrection.",
+    "wiki": "The_Incoherence_of_the_Philosophers"
+   },
+   {
+    "id": "religion-road-to-canossa-1077",
+    "name": "Excommunicated Henry IV waits in the snow at Canossa for Pope Gregory VII's pardon",
+    "year": 1077,
+    "lat": 44.5764,
+    "lon": 10.4558,
+    "desc": "In January 1077 Henry IV, excommunicated in the investiture fight, waited three days at Canossa until Gregory VII absolved him. It became a lasting symbol of the struggle between popes and kings.",
+    "wiki": "Road_to_Canossa",
+    "grokipedia": "Road_to_Canossa"
    }
   ],
   "polities": [
@@ -4163,15 +4200,6 @@
   "desc": "Jerusalem falls to the Crusaders. The first sustained military contact between Latin Christendom and the Islamic world since Charles Martel. Banking, algebra, paper, and philosophy will flow west through the wounds the Crusades open.",
   "events": [
    {
-    "id": "religion-council-of-clermont-1095",
-    "name": "Council of Clermont",
-    "year": 1095,
-    "lat": 45.7833,
-    "lon": 3.0833,
-    "desc": "Urban II preaches the First Crusade. Deus vult. A response to a Byzantine request for mercenaries becomes an armed pilgrimage that will take Jerusalem in four years.",
-    "wiki": "Council_of_Clermont"
-   },
-   {
     "id": "religion-siege-of-jerusalem-1099",
     "name": "Siege of Jerusalem",
     "year": 1099,
@@ -4181,15 +4209,6 @@
     "wiki": "Siege_of_Jerusalem_(1099)"
    },
    {
-    "id": "religion-founding-of-the-cistercians-1098",
-    "name": "Founding of the Cistercians",
-    "year": 1098,
-    "lat": 47.1239,
-    "lon": 4.9811,
-    "desc": "Robert of Molesme founds Cîteaux in the Burgundian marshes. Bernard of Clairvaux will make the order the most powerful monastic movement in Europe, draining swamps, preaching crusades, shaping kings.",
-    "wiki": "Cistercians"
-   },
-   {
     "id": "religion-saladin-retakes-jerusalem-1187",
     "name": "Saladin retakes Jerusalem",
     "year": 1187,
@@ -4197,25 +4216,6 @@
     "lon": 35.235,
     "desc": "After the rout at Hattin, Saladin enters Jerusalem. Unlike the Christians of 1099, he does not massacre. The Third Crusade will not recover the city.",
     "wiki": "Siege_of_Jerusalem_(1187)"
-   },
-   {
-    "id": "religion-al-ghazali-incoherence-of-the-philosophers-1095",
-    "name": "Al-Ghazali completes The Incoherence of the Philosophers",
-    "year": 1095,
-    "lat": 33.3406,
-    "lon": 44.4009,
-    "desc": "In 1095 in Baghdad al-Ghazali finished The Incoherence of the Philosophers, attacking twenty Avicennan theses; he branded three as unbelief, including the world's eternity and no bodily resurrection.",
-    "wiki": "The_Incoherence_of_the_Philosophers"
-   },
-   {
-    "id": "religion-road-to-canossa-1077",
-    "name": "Excommunicated Henry IV waits in the snow at Canossa for Pope Gregory VII's pardon",
-    "year": 1077,
-    "lat": 44.5764,
-    "lon": 10.4558,
-    "desc": "In January 1077 Henry IV, excommunicated in the investiture fight, waited three days at Canossa until Gregory VII absolved him. It became a lasting symbol of the struggle between popes and kings.",
-    "wiki": "Road_to_Canossa",
-    "grokipedia": "Road_to_Canossa"
    },
    {
     "id": "religion-papacy-moves-to-avignon-1309",
@@ -4236,6 +4236,61 @@
     "desc": "Issued on 18 November 1302 amid a clash with Philip IV of France over taxing the clergy, it set spiritual power above temporal rule. It marked the peak of medieval claims to papal supremacy.",
     "wiki": "Unam_sanctam",
     "grokipedia": "Unam_sanctam"
+   },
+   {
+    "id": "religion-fall-of-constantinople-1453",
+    "name": "Fall of Constantinople",
+    "year": 1453,
+    "lat": 41.0082,
+    "lon": 28.9784,
+    "desc": "Mehmed II's cannons breach the Theodosian walls. Hagia Sophia becomes a mosque. The Eastern Roman Empire ends; Moscow will claim the title of Third Rome.",
+    "wiki": "Fall_of_Constantinople"
+   },
+   {
+    "id": "religion-savonarola-s-bonfire-1497",
+    "name": "Savonarola's Bonfire",
+    "year": 1497,
+    "lat": 43.7696,
+    "lon": 11.2558,
+    "desc": "The Dominican friar's followers burn books, paintings, and luxuries in the Piazza della Signoria. A year later Savonarola himself is burned. The prelude to Reformation fire-and-brimstone.",
+    "wiki": "Bonfire_of_the_vanities"
+   },
+   {
+    "id": "religion-spanish-inquisition-begins-1478",
+    "name": "Spanish Inquisition begins",
+    "year": 1478,
+    "lat": 40.4168,
+    "lon": -3.7038,
+    "desc": "Ferdinand and Isabella establish the Tribunal of the Holy Office. Conversos, moriscos, Protestants, mystics — the instrument of religious enforcement that will outlast the empire that built it.",
+    "wiki": "Spanish_Inquisition"
+   },
+   {
+    "id": "religion-massacre-at-beziers-1209",
+    "name": "Crusaders sack Béziers as the Albigensian Crusade against the Cathars begins",
+    "year": 1209,
+    "lat": 43.3407,
+    "lon": 3.2103,
+    "desc": "On 22 July 1209 the crusade Innocent III called against the Cathars stormed Béziers and massacred townspeople, Catholics among them. Twenty years of war bound Languedoc to France.",
+    "wiki": "Massacre_at_B%C3%A9ziers"
+   },
+   {
+    "id": "religion-gennadios-patriarch-under-mehmed-1454",
+    "name": "Mehmed II makes the anti-union monk Gennadios patriarch of conquered Constantinople",
+    "year": 1454,
+    "lat": 41.0193,
+    "lon": 28.9497,
+    "desc": "In January 1454 Mehmed II handed the patriarch's staff to Gennadios Scholarios, a foe of union with Rome. The Orthodox of the empire now answered to a church head the sultan had installed.",
+    "wiki": "Gennadius_Scholarius"
+   },
+   {
+    "id": "religion-council-of-constance-1417",
+    "name": "Council of Constance ends the Western Schism by electing Pope Martin V",
+    "year": 1417,
+    "lat": 47.6633,
+    "lon": 9.1753,
+    "desc": "The Council of Constance (1414-1418) deposed or accepted the resignation of rival popes and elected Martin V in 1417, ending the Western Schism. It also condemned Jan Hus, who was burned in 1415.",
+    "wiki": "Council_of_Constance",
+    "grokipedia": "Council_of_Constance"
    }
   ],
   "polities": [
@@ -4837,61 +4892,6 @@
   "era": "AD",
   "desc": "Columbus has reached the Caribbean. Portuguese ships are rounding Africa. Martin Luther is seventeen years old. The religious map of the planet is about to be redrawn by both printing press and caravel.",
   "events": [
-   {
-    "id": "religion-fall-of-constantinople-1453",
-    "name": "Fall of Constantinople",
-    "year": 1453,
-    "lat": 41.0082,
-    "lon": 28.9784,
-    "desc": "Mehmed II's cannons breach the Theodosian walls. Hagia Sophia becomes a mosque. The Eastern Roman Empire ends; Moscow will claim the title of Third Rome.",
-    "wiki": "Fall_of_Constantinople"
-   },
-   {
-    "id": "religion-savonarola-s-bonfire-1497",
-    "name": "Savonarola's Bonfire",
-    "year": 1497,
-    "lat": 43.7696,
-    "lon": 11.2558,
-    "desc": "The Dominican friar's followers burn books, paintings, and luxuries in the Piazza della Signoria. A year later Savonarola himself is burned. The prelude to Reformation fire-and-brimstone.",
-    "wiki": "Bonfire_of_the_vanities"
-   },
-   {
-    "id": "religion-spanish-inquisition-begins-1478",
-    "name": "Spanish Inquisition begins",
-    "year": 1478,
-    "lat": 40.4168,
-    "lon": -3.7038,
-    "desc": "Ferdinand and Isabella establish the Tribunal of the Holy Office. Conversos, moriscos, Protestants, mystics — the instrument of religious enforcement that will outlast the empire that built it.",
-    "wiki": "Spanish_Inquisition"
-   },
-   {
-    "id": "religion-massacre-at-beziers-1209",
-    "name": "Crusaders sack Béziers as the Albigensian Crusade against the Cathars begins",
-    "year": 1209,
-    "lat": 43.3407,
-    "lon": 3.2103,
-    "desc": "On 22 July 1209 the crusade Innocent III called against the Cathars stormed Béziers and massacred townspeople, Catholics among them. Twenty years of war bound Languedoc to France.",
-    "wiki": "Massacre_at_B%C3%A9ziers"
-   },
-   {
-    "id": "religion-gennadios-patriarch-under-mehmed-1454",
-    "name": "Mehmed II makes the anti-union monk Gennadios patriarch of conquered Constantinople",
-    "year": 1454,
-    "lat": 41.0193,
-    "lon": 28.9497,
-    "desc": "In January 1454 Mehmed II handed the patriarch's staff to Gennadios Scholarios, a foe of union with Rome. The Orthodox of the empire now answered to a church head the sultan had installed.",
-    "wiki": "Gennadius_Scholarius"
-   },
-   {
-    "id": "religion-council-of-constance-1417",
-    "name": "Council of Constance ends the Western Schism by electing Pope Martin V",
-    "year": 1417,
-    "lat": 47.6633,
-    "lon": 9.1753,
-    "desc": "The Council of Constance (1414-1418) deposed or accepted the resignation of rival popes and elected Martin V in 1417, ending the Western Schism. It also condemned Jan Hus, who was burned in 1415.",
-    "wiki": "Council_of_Constance",
-    "grokipedia": "Council_of_Constance"
-   },
    {
     "id": "religion-safavid-shia-state-religion-1501",
     "name": "Shah Ismail I takes Tabriz and makes Twelver Shia Islam the state religion of Iran",
@@ -5568,6 +5568,54 @@
     "lon": 37.6171,
     "desc": "Jeremias II of Constantinople made Job the first Patriarch of Moscow in 1589, in a charter that calls Russia the Third Rome. It put Moscow's claim to Byzantium's Orthodox mantle in writing.",
     "wiki": "Patriarch_Job_of_Moscow"
+   },
+   {
+    "id": "religion-peace-of-westphalia-1648",
+    "name": "Peace of Westphalia",
+    "year": 1648,
+    "lat": 52.0316,
+    "lon": 8.5323,
+    "desc": "Cuius regio, eius religio. The wars of religion end by granting each sovereign the right to determine his subjects' confession. The modern state system is born out of religious exhaustion.",
+    "wiki": "Peace_of_Westphalia"
+   },
+   {
+    "id": "religion-edict-of-fontainebleau-1685",
+    "name": "Louis XIV revokes the Edict of Nantes and outlaws Protestant worship in France",
+    "year": 1685,
+    "lat": 48.4022,
+    "lon": 2.7003,
+    "desc": "In October 1685 Louis XIV's Edict of Fontainebleau ordered Huguenot churches destroyed and Protestant schools closed. Hundreds of thousands of Huguenots fled, carrying their skills to rival states.",
+    "wiki": "Edict_of_Fontainebleau",
+    "grokipedia": "Edict_of_Fontainebleau"
+   },
+   {
+    "id": "religion-sabbatai-zevi-converts-1666",
+    "name": "Hailed as messiah, Sabbatai Zevi converts to Islam before the Ottoman court",
+    "year": 1666,
+    "lat": 41.6772,
+    "lon": 26.5557,
+    "desc": "In September 1666 Sabbatai Zevi, whom many Jews across Europe and the Ottoman lands hailed as messiah, chose conversion to Islam at Adrianople. His fall split Jewish communities for generations.",
+    "wiki": "Sabbatai_Zevi"
+   },
+   {
+    "id": "religion-city-upon-a-hill-sermon-1630",
+    "name": "A Puritan sermon casts the Massachusetts Bay colony as 'a city upon a hill'",
+    "year": 1630,
+    "lat": 50.9097,
+    "lon": -1.4044,
+    "desc": "In 1630 a sermon credited to John Winthrop told Puritans leaving for Massachusetts Bay they would be 'as a city upon a hill.' Cold War leaders later made the line a creed of American exceptionalism.",
+    "wiki": "A_Model_of_Christian_Charity",
+    "grokipedia": "A_Model_of_Christian_Charity"
+   },
+   {
+    "id": "religion-khalsa-founded-1699",
+    "name": "Guru Gobind Singh founds the Khalsa at Anandpur, a martial Sikh order",
+    "year": 1699,
+    "lat": 31.235,
+    "lon": 76.4988,
+    "desc": "In 1699 Guru Gobind Singh founded the Khalsa at Anandpur, an initiation Sikhs mark at Vaisakhi. The order crystallized Sikhism into a distinct martial community in the Punjab.",
+    "wiki": "Khalsa",
+    "grokipedia": "Khalsa"
    }
   ],
   "polities": [
@@ -6170,15 +6218,6 @@
   "desc": "A century and a half of religious war has settled Europe into Protestant north and Catholic south. Catholic missions have baptized Latin America. The Jesuits are in Beijing. The Dutch are in Nagasaki. The Enlightenment is beginning.",
   "events": [
    {
-    "id": "religion-peace-of-westphalia-1648",
-    "name": "Peace of Westphalia",
-    "year": 1648,
-    "lat": 52.0316,
-    "lon": 8.5323,
-    "desc": "Cuius regio, eius religio. The wars of religion end by granting each sovereign the right to determine his subjects' confession. The modern state system is born out of religious exhaustion.",
-    "wiki": "Peace_of_Westphalia"
-   },
-   {
     "id": "religion-great-awakening-1740",
     "name": "Great Awakening",
     "year": 1740,
@@ -6197,43 +6236,13 @@
     "wiki": "John_Wesley"
    },
    {
-    "id": "religion-edict-of-fontainebleau-1685",
-    "name": "Louis XIV revokes the Edict of Nantes and outlaws Protestant worship in France",
-    "year": 1685,
-    "lat": 48.4022,
-    "lon": 2.7003,
-    "desc": "In October 1685 Louis XIV's Edict of Fontainebleau ordered Huguenot churches destroyed and Protestant schools closed. Hundreds of thousands of Huguenots fled, carrying their skills to rival states.",
-    "wiki": "Edict_of_Fontainebleau",
-    "grokipedia": "Edict_of_Fontainebleau"
-   },
-   {
-    "id": "religion-sabbatai-zevi-converts-1666",
-    "name": "Hailed as messiah, Sabbatai Zevi converts to Islam before the Ottoman court",
-    "year": 1666,
-    "lat": 41.6772,
-    "lon": 26.5557,
-    "desc": "In September 1666 Sabbatai Zevi, whom many Jews across Europe and the Ottoman lands hailed as messiah, chose conversion to Islam at Adrianople. His fall split Jewish communities for generations.",
-    "wiki": "Sabbatai_Zevi"
-   },
-   {
-    "id": "religion-city-upon-a-hill-sermon-1630",
-    "name": "A Puritan sermon casts the Massachusetts Bay colony as 'a city upon a hill'",
-    "year": 1630,
-    "lat": 50.9097,
-    "lon": -1.4044,
-    "desc": "In 1630 a sermon credited to John Winthrop told Puritans leaving for Massachusetts Bay they would be 'as a city upon a hill.' Cold War leaders later made the line a creed of American exceptionalism.",
-    "wiki": "A_Model_of_Christian_Charity",
-    "grokipedia": "A_Model_of_Christian_Charity"
-   },
-   {
-    "id": "religion-khalsa-founded-1699",
-    "name": "Guru Gobind Singh founds the Khalsa at Anandpur, a martial Sikh order",
-    "year": 1699,
-    "lat": 31.235,
-    "lon": 76.4988,
-    "desc": "In 1699 Guru Gobind Singh founded the Khalsa at Anandpur, an initiation Sikhs mark at Vaisakhi. The order crystallized Sikhism into a distinct martial community in the Punjab.",
-    "wiki": "Khalsa",
-    "grokipedia": "Khalsa"
+    "id": "religion-clement-xiv-suppresses-the-jesuits-1773",
+    "name": "Clement XIV dissolves the Jesuits after Catholic kings expel them",
+    "year": 1773,
+    "lat": 41.9029,
+    "lon": 12.4534,
+    "desc": "Clement XIV abolished the Society of Jesus in July 1773, after Portugal, France and Spain had expelled it. It showed Catholic crowns could make the papacy abolish one of its own orders.",
+    "wiki": "Suppression_of_the_Society_of_Jesus"
    }
   ],
   "polities": [
@@ -6876,15 +6885,6 @@
   "desc": "The French Revolution disestablishes the Church, declares the Rights of Man, and briefly attempts a Cult of Reason. For the first time a major state grounds its legitimacy in something other than religion. The template for every secular republic to come.",
   "events": [
    {
-    "id": "religion-clement-xiv-suppresses-the-jesuits-1773",
-    "name": "Clement XIV dissolves the Jesuits after Catholic kings expel them",
-    "year": 1773,
-    "lat": 41.9029,
-    "lon": 12.4534,
-    "desc": "Clement XIV abolished the Society of Jesus in July 1773, after Portugal, France and Spain had expelled it. It showed Catholic crowns could make the papacy abolish one of its own orders.",
-    "wiki": "Suppression_of_the_Society_of_Jesus"
-   },
-   {
     "id": "religion-civil-constitution-of-the-clergy-1790",
     "name": "Civil Constitution of the Clergy",
     "year": 1790,
@@ -6939,6 +6939,55 @@
     "desc": "In May 1844 the Shiraz merchant ʻAlí-Muḥammad told Mullá Ḥusayn he was the Báb, or gate. Qajar Iran executed him in 1850, but his movement gave rise to the Baháʼí Faith.",
     "wiki": "Báb",
     "grokipedia": "Báb"
+   },
+   {
+    "id": "religion-vivekananda-chicago-parliament-1893",
+    "name": "Vivekananda brings Vedanta to the West at Chicago's World's Parliament of Religions",
+    "year": 1893,
+    "lat": 41.8796,
+    "lon": -87.6237,
+    "desc": "On 11 September 1893 the monk Swami Vivekananda opened with \"Sisters and Brothers of America\". His talks brought Vedanta to Western audiences; the Vedanta Society of New York followed in 1894.",
+    "wiki": "Swami_Vivekananda"
+   },
+   {
+    "id": "religion-jintian-uprising-taiping-1851",
+    "name": "Hong Xiuquan's God Worshippers rise at Jintian and launch the Taiping Rebellion",
+    "year": 1851,
+    "lat": 23.4,
+    "lon": 110.08,
+    "desc": "On 11 January 1851 Hong Xiuquan, who preached that Jesus was his elder brother, declared revolt in Guangxi. His Taiping war on the Qing became the deadliest civil war in history.",
+    "wiki": "Jintian_Uprising",
+    "grokipedia": "Taiping_Rebellion"
+   },
+   {
+    "id": "religion-leo-xiii-aeterni-patris-1879",
+    "name": "Leo XIII urges a return to Thomas Aquinas in Aeterni Patris",
+    "year": 1879,
+    "lat": 41.9022,
+    "lon": 12.4533,
+    "desc": "On 4 August 1879, from Saint Peter's in Rome, Leo XIII urged the bishops to restore Thomas Aquinas in the schools for the defense of the faith, society, and the sciences.",
+    "wiki": "Neo-scholasticism",
+    "grokipedia": null
+   },
+   {
+    "id": "religion-nat-turner-rebellion-1831",
+    "name": "Enslaved preacher Nat Turner leads a revolt in Southampton County, Virginia",
+    "year": 1831,
+    "lat": 36.77,
+    "lon": -77.161,
+    "desc": "In August 1831 Nat Turner, reading an eclipse as a sign, led a revolt that killed about 55 white people. States answered by banning schooling for Black people and requiring white ministers at worship.",
+    "wiki": "Nat_Turner's_Rebellion",
+    "grokipedia": "Nat_Turner's_slave_rebellion"
+   },
+   {
+    "id": "religion-kulturkampf-may-laws-1873",
+    "name": "Bismarck's Prussia passes the May Laws against the Catholic Church",
+    "year": 1873,
+    "lat": 52.52,
+    "lon": 13.405,
+    "desc": "In May 1873 Prussia passed the May Laws, putting the training and appointment of Catholic clergy under state control. By 1878 nearly 1,800 priests were jailed or exiled, but the Centre Party grew.",
+    "wiki": "Kulturkampf",
+    "grokipedia": "Kulturkampf"
    }
   ],
   "polities": [
@@ -7620,55 +7669,6 @@
     "wiki": "Scopes_trial"
    },
    {
-    "id": "religion-vivekananda-chicago-parliament-1893",
-    "name": "Vivekananda brings Vedanta to the West at Chicago's World's Parliament of Religions",
-    "year": 1893,
-    "lat": 41.8796,
-    "lon": -87.6237,
-    "desc": "On 11 September 1893 the monk Swami Vivekananda opened with \"Sisters and Brothers of America\". His talks brought Vedanta to Western audiences; the Vedanta Society of New York followed in 1894.",
-    "wiki": "Swami_Vivekananda"
-   },
-   {
-    "id": "religion-jintian-uprising-taiping-1851",
-    "name": "Hong Xiuquan's God Worshippers rise at Jintian and launch the Taiping Rebellion",
-    "year": 1851,
-    "lat": 23.4,
-    "lon": 110.08,
-    "desc": "On 11 January 1851 Hong Xiuquan, who preached that Jesus was his elder brother, declared revolt in Guangxi. His Taiping war on the Qing became the deadliest civil war in history.",
-    "wiki": "Jintian_Uprising",
-    "grokipedia": "Taiping_Rebellion"
-   },
-   {
-    "id": "religion-leo-xiii-aeterni-patris-1879",
-    "name": "Leo XIII urges a return to Thomas Aquinas in Aeterni Patris",
-    "year": 1879,
-    "lat": 41.9022,
-    "lon": 12.4533,
-    "desc": "On 4 August 1879, from Saint Peter's in Rome, Leo XIII urged the bishops to restore Thomas Aquinas in the schools for the defense of the faith, society, and the sciences.",
-    "wiki": "Neo-scholasticism",
-    "grokipedia": null
-   },
-   {
-    "id": "religion-nat-turner-rebellion-1831",
-    "name": "Enslaved preacher Nat Turner leads a revolt in Southampton County, Virginia",
-    "year": 1831,
-    "lat": 36.77,
-    "lon": -77.161,
-    "desc": "In August 1831 Nat Turner, reading an eclipse as a sign, led a revolt that killed about 55 white people. States answered by banning schooling for Black people and requiring white ministers at worship.",
-    "wiki": "Nat_Turner's_Rebellion",
-    "grokipedia": "Nat_Turner's_slave_rebellion"
-   },
-   {
-    "id": "religion-kulturkampf-may-laws-1873",
-    "name": "Bismarck's Prussia passes the May Laws against the Catholic Church",
-    "year": 1873,
-    "lat": 52.52,
-    "lon": 13.405,
-    "desc": "In May 1873 Prussia passed the May Laws, putting the training and appointment of Catholic clergy under state control. By 1878 nearly 1,800 priests were jailed or exiled, but the Centre Party grew.",
-    "wiki": "Kulturkampf",
-    "grokipedia": "Kulturkampf"
-   },
-   {
     "id": "religion-lateran-treaty-1929",
     "name": "Mussolini's Italy and the Holy See sign the Lateran Treaty, creating Vatican City",
     "year": 1929,
@@ -7677,6 +7677,15 @@
     "desc": "On 11 February 1929 Cardinal Gasparri and Mussolini signed pacts recognizing papal sovereignty over Vatican City. Italy paid for the lost Papal States, settling the Roman Question.",
     "wiki": "Lateran_Treaty",
     "grokipedia": "Lateran_Treaty"
+   },
+   {
+    "id": "religion-dead-sea-scrolls-found-1947",
+    "name": "A Bedouin shepherd finds the first Dead Sea Scrolls in a cave near Qumran",
+    "year": 1947,
+    "lat": 31.7419,
+    "lon": 35.4586,
+    "desc": "In late 1946 or early 1947 a Bedouin shepherd found ancient scrolls in a cave near Qumran by the Dead Sea. The caves held the oldest surviving manuscripts of books later in the Bible.",
+    "wiki": "Dead_Sea_Scrolls"
    }
   ],
   "polities": [
@@ -8248,15 +8257,6 @@
   "desc": "The State of Israel is declared in Tel Aviv. The Chinese Communists are a year from Beijing. Indian partition has displaced fifteen million and killed a million. The postwar religious map is being drawn in blood.",
   "events": [
    {
-    "id": "religion-dead-sea-scrolls-found-1947",
-    "name": "A Bedouin shepherd finds the first Dead Sea Scrolls in a cave near Qumran",
-    "year": 1947,
-    "lat": 31.7419,
-    "lon": 35.4586,
-    "desc": "In late 1946 or early 1947 a Bedouin shepherd found ancient scrolls in a cave near Qumran by the Dead Sea. The caves held the oldest surviving manuscripts of books later in the Bible.",
-    "wiki": "Dead_Sea_Scrolls"
-   },
-   {
     "id": "religion-declaration-of-israel-1948",
     "name": "Declaration of Israel",
     "year": 1948,
@@ -8312,6 +8312,24 @@
     "desc": "On 14 October 1956 B. R. Ambedkar and about 400,000 followers, mostly Dalits, took Buddhist vows at Nagpur. The rite launched the Dalit Buddhist movement, tying conversion to the fight against caste.",
     "wiki": "Deekshabhoomi",
     "grokipedia": "Dalit_Buddhist_movement"
+   },
+   {
+    "id": "religion-second-vatican-council-1962",
+    "name": "Second Vatican Council",
+    "year": 1962,
+    "lat": 41.9029,
+    "lon": 12.4534,
+    "desc": "John XXIII opens the windows of the Church. Mass in the vernacular, ecumenism, religious liberty, engagement with the modern world. The shape of post-Tridentine Catholicism ends.",
+    "wiki": "Second_Vatican_Council"
+   },
+   {
+    "id": "religion-death-of-god-theology-1966",
+    "name": "Death of God theology",
+    "year": 1966,
+    "lat": 40.7128,
+    "lon": -74.006,
+    "desc": "Time magazine's April 8 cover asks: Is God Dead? Thomas Altizer and William Hamilton argue that the Christian God has lost cultural reality. The high-water mark of secular confidence in the West.",
+    "wiki": "Death_of_God_theology"
    }
   ],
   "polities": [
@@ -8918,24 +8936,6 @@
     "wiki": "September_11_attacks"
    },
    {
-    "id": "religion-second-vatican-council-1962",
-    "name": "Second Vatican Council",
-    "year": 1962,
-    "lat": 41.9029,
-    "lon": 12.4534,
-    "desc": "John XXIII opens the windows of the Church. Mass in the vernacular, ecumenism, religious liberty, engagement with the modern world. The shape of post-Tridentine Catholicism ends.",
-    "wiki": "Second_Vatican_Council"
-   },
-   {
-    "id": "religion-death-of-god-theology-1966",
-    "name": "Death of God theology",
-    "year": 1966,
-    "lat": 40.7128,
-    "lon": -74.006,
-    "desc": "Time magazine's April 8 cover asks: Is God Dead? Thomas Altizer and William Hamilton argue that the Christian God has lost cultural reality. The high-water mark of secular confidence in the West.",
-    "wiki": "Death_of_God_theology"
-   },
-   {
     "id": "religion-khomeini-fatwa-rushdie-1989",
     "name": "Khomeini issues a fatwa calling for the death of Salman Rushdie over The Satanic Verses",
     "year": 1989,
@@ -8944,6 +8944,52 @@
     "desc": "On 14 February 1989, Iran's supreme leader called on Muslims to kill the author and publishers of the 1988 novel. The affair became a global fight over blasphemy, free speech and violence.",
     "wiki": "Satanic_Verses_controversy",
     "grokipedia": "The_Satanic_Verses"
+   },
+   {
+    "id": "religion-rise-of-the-nones-2020",
+    "name": "Rise of the Nones",
+    "year": 2020,
+    "lat": 39.8283,
+    "lon": -98.5795,
+    "desc": "Religiously unaffiliated Americans surpass any single Christian denomination. The US joins Western Europe on the long glide from Christendom. A rewrite of American identity is in progress.",
+    "wiki": "Irreligion_in_the_United_States"
+   },
+   {
+    "id": "religion-abu-dhabi-abrahamic-family-house-2023",
+    "name": "Abu Dhabi Abrahamic Family House",
+    "year": 2023,
+    "lat": 24.4539,
+    "lon": 54.3773,
+    "desc": "A mosque, church, and synagogue on a single plaza commissioned by the UAE. The Abraham Accords' architectural expression — the Gulf as an interfaith laboratory.",
+    "wiki": "Abrahamic_Family_House"
+   },
+   {
+    "id": "religion-chinese-religious-revival-2020",
+    "name": "Chinese religious revival",
+    "year": 2020,
+    "lat": 39.9042,
+    "lon": 116.4074,
+    "desc": "Despite state atheism and sharper crackdowns under Xi, Christianity, Buddhism, folk religion, and Confucianism all grow. Estimates of Chinese Christians range from 70 to 100 million.",
+    "wiki": "Religion_in_China"
+   },
+   {
+    "id": "religion-ai-and-new-religious-movements-2024",
+    "name": "AI and new religious movements",
+    "year": 2024,
+    "lat": 37.4275,
+    "lon": -122.1697,
+    "desc": "Silicon Valley's technological millenarianism — longtermism, effective altruism, the Singularity — displays the structural features of religious movements. The oldest pattern in a new substrate.",
+    "wiki": "Transhumanism"
+   },
+   {
+    "id": "religion-hagia-sophia-mosque-2020",
+    "name": "Turkey turns Hagia Sophia back into a mosque",
+    "year": 2020,
+    "lat": 41.0086,
+    "lon": 28.9802,
+    "desc": "On 10 July 2020 a Turkish court voided Hagia Sophia's museum status and Erdogan ordered it reopened as a mosque. The decree reversed the 1934 museum conversion of the former Byzantine cathedral.",
+    "wiki": "Hagia_Sophia",
+    "grokipedia": "Hagia_Sophia"
    }
   ],
   "polities": [
@@ -9502,52 +9548,6 @@
   "era": "AD",
   "desc": "Secularization has proceeded in Europe, the Anglosphere, and East Asia — but not globally. Islam, Pentecostal Christianity, and Hindu nationalism are growing faster than populations. China's officially atheist Party governs a religiously reawakening society. The twenty-first century is religiously plural in ways the twentieth did not predict.",
   "events": [
-   {
-    "id": "religion-rise-of-the-nones-2020",
-    "name": "Rise of the Nones",
-    "year": 2020,
-    "lat": 39.8283,
-    "lon": -98.5795,
-    "desc": "Religiously unaffiliated Americans surpass any single Christian denomination. The US joins Western Europe on the long glide from Christendom. A rewrite of American identity is in progress.",
-    "wiki": "Irreligion_in_the_United_States"
-   },
-   {
-    "id": "religion-abu-dhabi-abrahamic-family-house-2023",
-    "name": "Abu Dhabi Abrahamic Family House",
-    "year": 2023,
-    "lat": 24.4539,
-    "lon": 54.3773,
-    "desc": "A mosque, church, and synagogue on a single plaza commissioned by the UAE. The Abraham Accords' architectural expression — the Gulf as an interfaith laboratory.",
-    "wiki": "Abrahamic_Family_House"
-   },
-   {
-    "id": "religion-chinese-religious-revival-2020",
-    "name": "Chinese religious revival",
-    "year": 2020,
-    "lat": 39.9042,
-    "lon": 116.4074,
-    "desc": "Despite state atheism and sharper crackdowns under Xi, Christianity, Buddhism, folk religion, and Confucianism all grow. Estimates of Chinese Christians range from 70 to 100 million.",
-    "wiki": "Religion_in_China"
-   },
-   {
-    "id": "religion-ai-and-new-religious-movements-2024",
-    "name": "AI and new religious movements",
-    "year": 2024,
-    "lat": 37.4275,
-    "lon": -122.1697,
-    "desc": "Silicon Valley's technological millenarianism — longtermism, effective altruism, the Singularity — displays the structural features of religious movements. The oldest pattern in a new substrate.",
-    "wiki": "Transhumanism"
-   },
-   {
-    "id": "religion-hagia-sophia-mosque-2020",
-    "name": "Turkey turns Hagia Sophia back into a mosque",
-    "year": 2020,
-    "lat": 41.0086,
-    "lon": 28.9802,
-    "desc": "On 10 July 2020 a Turkish court voided Hagia Sophia's museum status and Erdogan ordered it reopened as a mosque. The decree reversed the 1934 museum conversion of the former Byzantine cathedral.",
-    "wiki": "Hagia_Sophia",
-    "grokipedia": "Hagia_Sophia"
-   },
    {
     "id": "religion-leo-xiv-first-american-pope-2025",
     "name": "Conclave elects Robert Prevost as Leo XIV, the first American pope",
