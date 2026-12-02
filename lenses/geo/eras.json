@@ -17196,6 +17196,15 @@
     "desc": "Signed on 4 April 1949, its Article 5 treats an armed attack on one member in Europe or North America as an attack on all. It bound the US to Western Europe's defense in the Cold War.",
     "wiki": "North_Atlantic_Treaty",
     "grokipedia": "North_Atlantic_Treaty"
+   },
+   {
+    "id": "geo-opec-founded-1960",
+    "name": "OPEC founded",
+    "year": 1960,
+    "lat": 33.3152,
+    "lon": 44.3661,
+    "desc": "Saudi Arabia, Iraq, Iran, Kuwait, and Venezuela found the Organization of Petroleum Exporting Countries in Baghdad. The end of the Seven Sisters' pricing monopoly. By 1973 OPEC will hold the industrialized world hostage.",
+    "wiki": "OPEC"
    }
   ],
   "polities": [
@@ -18292,15 +18301,6 @@
     "lon": 103.8198,
     "desc": "August 9, 1965. Singapore is expelled from the Federation of Malaysia after two years of political conflict. Lee Kuan Yew announces independence on television, tears in his eyes — he had believed the merger was his city's only viable future. Over the next three decades the PAP-governed city-state pursues export-led industrialization, public housing, rigorous English-language education, and ruthless meritocracy; per-capita GDP rises from that of a poor country to among the highest in the world. Singapore becomes the model invoked from Dubai to Rwanda to Shenzhen — the developmental authoritarian case study of the post-colonial era.",
     "wiki": "Singapore"
-   },
-   {
-    "id": "geo-opec-founded-1960",
-    "name": "OPEC founded",
-    "year": 1960,
-    "lat": 33.3152,
-    "lon": 44.3661,
-    "desc": "Saudi Arabia, Iraq, Iran, Kuwait, and Venezuela found the Organization of Petroleum Exporting Countries in Baghdad. The end of the Seven Sisters' pricing monopoly. By 1973 OPEC will hold the industrialized world hostage.",
-    "wiki": "OPEC"
    },
    {
     "id": "geo-partition-of-india-1947",
