@@ -9027,6 +9027,16 @@
     "lon": -71.208,
     "desc": "British forces under Wolfe defeat the French on the Plains of Abraham. Both commanders die. The Seven Years' War (the true first world war — fought on five continents) ends French colonial power in North America and establishes Britain as the dominant global empire.",
     "wiki": "Battle_of_the_Plains_of_Abraham"
+   },
+   {
+    "id": "geo-rousseau-social-contract-1762",
+    "name": "Rousseau's The Social Contract grounds legitimate rule in the general will of the people",
+    "year": 1762,
+    "lat": 52.3676,
+    "lon": 4.9041,
+    "desc": "Published in Amsterdam in 1762, it argued that only the people, bound by their general will, hold the right to make law. Banned in Paris and burned in Geneva, it helped inspire the French Revolution.",
+    "wiki": "The_Social_Contract",
+    "grokipedia": "The_Social_Contract"
    }
   ],
   "polities": [
@@ -15136,6 +15146,16 @@
     "lon": -77.0365,
     "desc": "On 11 March 1941 Roosevelt signed the Lend-Lease Act, letting the US supply arms, fuel and food free to nations whose defense it deemed vital. Aid reached Britain, China and the USSR until 1945.",
     "wiki": "Lend-Lease"
+   },
+   {
+    "id": "geo-destroyers-for-bases-deal-1940",
+    "name": "Neutral America trades Britain 50 old destroyers for 99-year leases on Atlantic bases",
+    "year": 1940,
+    "lat": 38.8977,
+    "lon": -77.0365,
+    "desc": "On 2 September 1940 Roosevelt used an executive agreement, skipping Congress, to send 50 destroyers to the Royal Navy for base rights from Newfoundland to British Guiana. Lend-Lease built on it.",
+    "wiki": "Destroyers-for-bases_deal",
+    "grokipedia": "Destroyers-for-bases_deal"
    }
   ],
   "polities": [
