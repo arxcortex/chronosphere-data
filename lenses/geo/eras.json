@@ -620,6 +620,26 @@
     "desc": "In June 197 BCE Flamininus's Roman-Aetolian army routed Philip V of Macedon in Thessaly. Macedon kept its throne but gave up its Greek conquests and never again checked Rome's rise in the east.",
     "wiki": "Battle_of_Cynoscephalae",
     "grokipedia": "Battle_of_Cynoscephalae"
+   },
+   {
+    "id": "geo-melian-dialogue--416",
+    "name": "Athens tells neutral Melos that the strong do what they can, then crushes it",
+    "year": -416,
+    "lat": 36.73,
+    "lon": 24.42,
+    "desc": "In 416 BCE Athens demanded neutral Melos submit, then besieged it, killed its men and enslaved the rest. Thucydides' Melian Dialogue became a founding text of realist thought on power.",
+    "wiki": "Siege_of_Melos",
+    "grokipedia": "Siege_of_Melos"
+   },
+   {
+    "id": "geo-battle-of-salamis--480",
+    "name": "Themistocles' Greek fleet defeats Xerxes' navy in the straits of Salamis",
+    "year": -480,
+    "lat": 37.9514,
+    "lon": 23.5667,
+    "desc": "In September 480 BCE an outnumbered Greek fleet under Themistocles routed the Persian navy off Salamis. It forced Xerxes to withdraw and turned the war, launching Athens as a sea power.",
+    "wiki": "Battle_of_Salamis",
+    "grokipedia": "Battle_of_Salamis"
    }
   ],
   "polities": [
@@ -32618,6 +32638,16 @@
     "desc": "On 13 April 2024 Iran answered an Israeli strike on its Damascus embassy with about 170 drones and 150 missiles; Israel and its allies downed most. Their long shadow war turned into open exchange.",
     "wiki": "April_2024_Iranian_strikes_on_Israel",
     "grokipedia": "Iran–Israel_proxy_conflict"
+   },
+   {
+    "id": "geo-mexico-judicial-reform-2024",
+    "name": "Mexico makes its judges stand for popular election",
+    "year": 2024,
+    "lat": 19.4326,
+    "lon": -99.1332,
+    "desc": "On 15 September 2024 López Obrador enacted amendments putting all judges to popular vote and cutting the Supreme Court from 11 to 9. Backers cited corruption; critics warned of lost independence.",
+    "wiki": "2024_Mexican_judicial_reform",
+    "grokipedia": "2024_Mexican_judicial_reform"
    }
   ],
   "polities": [
