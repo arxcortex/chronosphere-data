@@ -11,6 +11,7 @@ from __future__ import annotations
 import argparse
 import csv
 import datetime as dt
+import gzip
 import html
 import io
 import json
@@ -381,6 +382,35 @@ def strip(e: dict) -> dict:
     return {k: v for k, v in e.items() if k not in ("score", "key") and v not in (None, "", [])}
 
 
+def _json_gz(doc) -> int:
+    """Gzipped size of the compact JSON write_json emits. Same level 9 as validate.py."""
+    text = json.dumps(doc, ensure_ascii=False, separators=(",", ":"))
+    return len(gzip.compress(text.encode(), 9))
+
+
+def fit_budget(name: str, doc: dict) -> None:
+    """Drop events, then hazards, until the file gzips under BUDGET_GZ[name].
+
+    Events go lowest severity first, oldest first when severity ties. now.json
+    keeps at least 5. Hazards leave from the low-severity end (the list is
+    highest severity first). A file already under budget is not touched.
+    """
+    budget = BUDGET_GZ[name]
+    if _json_gz(doc) <= budget:
+        return
+    floor = 5 if name == "now.json" else 0
+    events, hazards = doc["events"], doc["hazards"]
+    dropped_e = dropped_h = 0
+    while _json_gz(doc) > budget and len(events) > floor:
+        worst = min(range(len(events)), key=lambda i: (events[i].get("sev", 1), events[i].get("t", "")))
+        events.pop(worst)
+        dropped_e += 1
+    while _json_gz(doc) > budget and hazards:
+        hazards.pop()
+        dropped_h += 1
+    log(f"{name}: dropped {dropped_e} events, {dropped_h} hazards, {_json_gz(doc)} B gz")
+
+
 # ------------------------------------------------------------------ story lede
 # The Now panel no longer lists historical echoes. When a source page gives up a
 # real first sentence, that sentence fills the same slot.
@@ -512,6 +542,7 @@ def main():
         doc = {"meta": {**meta, "window_days": days},
                "events": [strip(e) for e in window([e for e in archive if on_theme(e)], days, limit)],
                "hazards": h, "chokepoints": chokepoints, "dispatches": dispatches}
+        fit_budget(name, doc)
         size = write_json(LIVE / "now" / name, doc)
         log(f"{name}: {len(doc['events'])} events, {len(h)} hazards, {size} B gz (budget {BUDGET_GZ[name]})")
 
