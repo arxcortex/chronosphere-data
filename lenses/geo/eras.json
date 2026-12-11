@@ -14215,6 +14215,16 @@
     "desc": "In 1925 French sociologist Marcel Mauss argued in The Gift that archaic societies rest on duties to give, receive and repay. It became the foundation of social theories of reciprocity and exchange.",
     "wiki": "The_Gift_(essay)",
     "grokipedia": "The_Gift_(essay)"
+   },
+   {
+    "id": "geo-treaty-of-sevres-1920",
+    "name": "The Allies and the Ottoman government sign the Treaty of Sèvres, carving up the empire",
+    "year": 1920,
+    "lat": 48.8236,
+    "lon": 2.2117,
+    "desc": "On 10 August 1920 the sultan's government gave up its Arab lands and Thrace, put Smyrna under Greek rule and accepted Allied zones. Kemal's nationalists fought it, and Lausanne replaced it in 1923.",
+    "wiki": "Treaty_of_S%C3%A8vres",
+    "grokipedia": "Treaty_of_S%C3%A8vres"
    }
   ],
   "polities": [
@@ -34550,6 +34560,16 @@
     "desc": "Under Trump's plan, the truce took effect on 10 October 2025, swapping living hostages for about 2,000 Palestinian prisoners. It paused two years of war, though violations went on.",
     "wiki": "Gaza_peace_plan",
     "grokipedia": "Israel–Hamas_war"
+   },
+   {
+    "id": "geo-madagascar-capsat-coup-2025",
+    "name": "Madagascar's elite CAPSAT unit joins Gen Z protesters and topples President Rajoelina",
+    "year": 2025,
+    "lat": -18.8792,
+    "lon": 47.5079,
+    "desc": "On 12 October 2025 the unit that helped bring Rajoelina to power in 2009 joined protests over power and water cuts. He fled, and Colonel Michael Randrianirina was sworn in as president.",
+    "wiki": "2025_Malagasy_coup_d%27%C3%A9tat",
+    "grokipedia": "2025_Malagasy_coup_d%27%C3%A9tat"
    }
   ],
   "polities": [

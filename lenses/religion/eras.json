@@ -9576,6 +9576,16 @@
     "lon": 12.4539,
     "desc": "On 8 May 2025 cardinals in the Sistine Chapel elected Robert Francis Prevost as Pope Leo XIV, the first US-born pontiff; a Latin American missionary career shaped the choice after Francis.",
     "wiki": "2025_papal_conclave"
+   },
+   {
+    "id": "religion-sspx-econe-consecrations-2026",
+    "name": "The SSPX consecrates four bishops at Écône in defiance of Pope Leo XIV",
+    "year": 2026,
+    "lat": 46.1561,
+    "lon": 7.2075,
+    "desc": "On 1 July 2026 Bishops de Galarreta and Fellay consecrated four priests without a papal mandate, ignoring Leo's plea to turn back. Rome declared all six excommunicated, reopening the 1988 schism.",
+    "wiki": "2026_%C3%89c%C3%B4ne_consecrations",
+    "grokipedia": "Society_of_Saint_Pius_X"
    }
   ],
   "polities": [
