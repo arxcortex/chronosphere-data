@@ -5674,6 +5674,16 @@
     "desc": "In 1377, in retreat at the fortress of Qal'at Ibn Salama, Ibn Khaldun drafted the Muqaddimah. Its asabiyyah, the cohesion that builds dynasties and then fades, still shapes theories of power.",
     "wiki": "Muqaddimah",
     "grokipedia": "Muqaddimah"
+   },
+   {
+    "id": "geo-philip-iv-arrests-the-templars-1307",
+    "name": "Philip IV of France has the Knights Templar arrested across his kingdom",
+    "year": 1307,
+    "lat": 48.8627,
+    "lon": 2.3593,
+    "desc": "At dawn on 13 October 1307 Philip's agents seized Grand Master Jacques de Molay and scores of Templars. Pope Clement V dissolved the order in 1312, and the crown broke a papal-protected power.",
+    "wiki": "Knights_Templar",
+    "grokipedia": "Knights_Templar"
    }
   ],
   "polities": [
@@ -9047,6 +9057,16 @@
     "desc": "Published in Amsterdam in 1762, it argued that only the people, bound by their general will, hold the right to make law. Banned in Paris and burned in Geneva, it helped inspire the French Revolution.",
     "wiki": "The_Social_Contract",
     "grokipedia": "The_Social_Contract"
+   },
+   {
+    "id": "geo-beccaria-on-crimes-and-punishments-1764",
+    "name": "Beccaria's On Crimes and Punishments attacks torture and the death penalty",
+    "year": 1764,
+    "lat": 43.5485,
+    "lon": 10.3106,
+    "desc": "Printed anonymously at Livorno in July 1764, it argued that torture and the death penalty were unjust and that punishment should follow reason. Tuscany became the first state to abolish both, in 1786.",
+    "wiki": "On_Crimes_and_Punishments",
+    "grokipedia": "On_Crimes_and_Punishments"
    }
   ],
   "polities": [
@@ -27048,6 +27068,16 @@
     "desc": "On 5 September 2021 Col. Mamady Doumbouya's special forces seized Condé, who had changed the constitution to win a third term. Guinea joined West Africa's run of military takeovers.",
     "wiki": "2021_Guinean_coup_d'état",
     "grokipedia": "2021_Guinean_coup_d'état"
+   },
+   {
+    "id": "geo-merkel-hands-power-to-scholz-2021",
+    "name": "Merkel leaves office after 16 years as Olaf Scholz becomes German chancellor",
+    "year": 2021,
+    "lat": 52.5186,
+    "lon": 13.3762,
+    "desc": "On 8 December 2021 the Bundestag elected Scholz 395 to 303, ending Merkel's 16 years in office. His three-party coalition took over Europe's largest economy as the pandemic worsened.",
+    "wiki": "Angela_Merkel",
+    "grokipedia": "Angela_Merkel"
    }
   ],
   "polities": [
