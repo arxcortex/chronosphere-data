@@ -6263,6 +6263,16 @@
     "lon": 12.4534,
     "desc": "Clement XIV abolished the Society of Jesus in July 1773, after Portugal, France and Spain had expelled it. It showed Catholic crowns could make the papacy abolish one of its own orders.",
     "wiki": "Suppression_of_the_Society_of_Jesus"
+   },
+   {
+    "id": "religion-wahhab-and-ibn-saud-pact-diriyah-1744",
+    "name": "Muhammad ibn Abd al-Wahhab and Muhammad bin Saud seal their pact at Diriyah",
+    "year": 1744,
+    "lat": 24.7345,
+    "lon": 46.5754,
+    "desc": "In 1744 the Najdi preacher and the emir of Diriyah joined his reform movement to Saudi rule, founding the first Saudi state. Their clergy-dynasty alliance shaped Saudi rule for over 250 years.",
+    "wiki": "Wahhabism",
+    "grokipedia": "Wahhabism"
    }
   ],
   "polities": [

@@ -1911,6 +1911,16 @@
     "lon": 12.4823,
     "desc": "Alaric's Visigoths enter Rome and sack the city for three days. The symbolic blow is greater than the material damage — the city has not been taken by a foreign enemy in 800 years. Augustine's *City of God* is written in response.",
     "wiki": "Sack_of_Rome_(410)"
+   },
+   {
+    "id": "geo-caracalla-constitutio-antoniniana-212",
+    "name": "Caracalla's edict grants Roman citizenship to all free men of the empire",
+    "year": 212,
+    "lat": 41.8925,
+    "lon": 12.4853,
+    "desc": "In AD 212 the Constitutio Antoniniana made free provincials citizens, ending a status held mostly by Italians. The historian Cassius Dio said Caracalla's real aim was to widen the tax base.",
+    "wiki": "Constitutio_Antoniniana",
+    "grokipedia": "Constitutio_Antoniniana"
    }
   ],
   "polities": [
@@ -2772,6 +2782,16 @@
     "desc": "Clovis I had the Franks' customary law compiled in Late Latin between 507 and 511. Its later use to bar women from inheriting the throne shaped royal succession in France for centuries.",
     "wiki": "Salic_law",
     "grokipedia": "Salic_law"
+   },
+   {
+    "id": "geo-boethius-consolation-of-philosophy-523",
+    "name": "Boethius writes The Consolation of Philosophy in prison before Theodoric executes him",
+    "year": 523,
+    "lat": 45.1847,
+    "lon": 9.1582,
+    "desc": "Jailed at Pavia in 523 on a treason charge, the former consul wrote a dialogue with Lady Philosophy on fortune and God. Alfred, Chaucer and Elizabeth I later translated it; he died in 524.",
+    "wiki": "On_the_Consolation_of_Philosophy",
+    "grokipedia": "On_the_Consolation_of_Philosophy"
    }
   ],
   "polities": [
