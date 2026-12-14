@@ -5704,6 +5704,16 @@
     "desc": "At dawn on 13 October 1307 Philip's agents seized Grand Master Jacques de Molay and scores of Templars. Pope Clement V dissolved the order in 1312, and the crown broke a papal-protected power.",
     "wiki": "Knights_Templar",
     "grokipedia": "Knights_Templar"
+   },
+   {
+    "id": "geo-marsilius-defensor-pacis-1324",
+    "name": "Marsilius of Padua's Defensor Pacis grounds law in the citizens, not the pope",
+    "year": 1324,
+    "lat": 48.8506,
+    "lon": 2.3444,
+    "desc": "In 1324 the Paris scholar argued that lawmaking power rests with the citizen body and denied the papacy any coercive authority. John XXII condemned his views in 1327; Reformers later echoed him.",
+    "wiki": "Defensor_pacis",
+    "grokipedia": "Marsilius_of_Padua"
    }
   ],
   "polities": [
@@ -36480,6 +36490,16 @@
     "desc": "Announced on 28 April 2026 and effective 1 May, the exit freed the UAE to raise output toward its full capacity. It cost OPEC a major producer and exposed a widening rift with Saudi Arabia.",
     "wiki": "OPEC",
     "grokipedia": "OPEC"
+   },
+   {
+    "id": "geo-pakistan-open-war-afghan-taliban-2026",
+    "name": "Pakistan launches Operation Ghazab lil-Haq, an open war on Afghanistan's Taliban",
+    "year": 2026,
+    "lat": 34.5553,
+    "lon": 69.2075,
+    "desc": "After border clashes in February 2026, Pakistan bombed Kabul and Kandahar and its defence minister declared open war. Islamabad turned on the Taliban over the TTP militants it says they shelter.",
+    "wiki": "2026_Afghanistan–Pakistan_war",
+    "grokipedia": "2026_Afghanistan–Pakistan_war"
    }
   ],
   "polities": [
