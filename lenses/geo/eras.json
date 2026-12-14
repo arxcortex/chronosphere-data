@@ -9097,6 +9097,16 @@
     "desc": "Printed anonymously at Livorno in July 1764, it argued that torture and the death penalty were unjust and that punishment should follow reason. Tuscany became the first state to abolish both, in 1786.",
     "wiki": "On_Crimes_and_Punishments",
     "grokipedia": "On_Crimes_and_Punishments"
+   },
+   {
+    "id": "geo-treaty-of-paris-1763",
+    "name": "Treaty of Paris ends the Seven Years' War and drives France from Canada",
+    "year": 1763,
+    "lat": 48.8566,
+    "lon": 2.3522,
+    "desc": "On 10 February 1763 France ceded Canada and most of its lands east of the Mississippi to Britain, and Spain gave up Florida. Britain emerged as the dominant power beyond Europe.",
+    "wiki": "Treaty_of_Paris_(1763)",
+    "grokipedia": "Treaty_of_Paris_(1763)"
    }
   ],
   "polities": [
@@ -36500,6 +36510,16 @@
     "desc": "After border clashes in February 2026, Pakistan bombed Kabul and Kandahar and its defense minister declared open war. Islamabad turned on the Taliban over the TTP militants it says they shelter.",
     "wiki": "2026_Afghanistan–Pakistan_war",
     "grokipedia": "2026_Afghanistan–Pakistan_war"
+   },
+   {
+    "id": "geo-starmer-resigns-burnham-pm-2026",
+    "name": "Keir Starmer resigns and Andy Burnham becomes UK prime minister without an election",
+    "year": 2026,
+    "lat": 51.5034,
+    "lon": -0.1276,
+    "desc": "After heavy Labour losses in the May 2026 elections, Keir Starmer quit on 22 June and Andy Burnham took office on 20 July. Labour MPs forced out the leader who won a 172-seat majority in 2024.",
+    "wiki": "2026_Labour_Party_leadership_crisis",
+    "grokipedia": "Andy_Burnham"
    }
   ],
   "polities": [
