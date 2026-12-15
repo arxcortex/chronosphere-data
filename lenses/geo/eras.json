@@ -1105,6 +1105,16 @@
     "desc": "In January 27 BC Octavian handed power back to the Senate, which gave him key provinces and their legions and, on 16 January, the name Augustus. The Republic gave way to rule by one man.",
     "wiki": "Augustus",
     "grokipedia": "Augustus"
+   },
+   {
+    "id": "geo-agrippa-postumus-killed-14",
+    "name": "Augustus's grandson Agrippa Postumus is killed as Tiberius takes power",
+    "year": 14,
+    "lat": 42.5856,
+    "lon": 10.0789,
+    "desc": "Soon after Augustus died in AD 14, Agrippa Postumus was killed on his exile island of Pianosa. Tiberius denied giving the order, but the killing removed Augustus's last grandson.",
+    "wiki": "Agrippa_Postumus",
+    "grokipedia": "Agrippa_Postumus"
    }
   ],
   "polities": [
@@ -6348,6 +6358,16 @@
     "lon": 11.26,
     "desc": "Niccolò Machiavelli writes *Il Principe* in Florence, dedicated to Lorenzo de' Medici. The first modern treatise on politics as craft rather than moral philosophy. Banned by the Church; indispensable to every subsequent political thinker. Printed posthumously in 1532.",
     "wiki": "The_Prince"
+   },
+   {
+    "id": "geo-more-utopia-1516",
+    "name": "Thomas More's Utopia imagines an island commonwealth with no private property",
+    "year": 1516,
+    "lat": 50.8798,
+    "lon": 4.7005,
+    "desc": "Printed in Leuven in 1516 with Erasmus's help, More's Utopia set an island of common property against the greed of Europe's kings and landlords. Its title named a genre.",
+    "wiki": "Utopia_(book)",
+    "grokipedia": "Utopia_(book)"
    }
   ],
   "polities": [
