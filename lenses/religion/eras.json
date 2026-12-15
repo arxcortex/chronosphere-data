@@ -7736,6 +7736,16 @@
     "lon": 35.4586,
     "desc": "In late 1946 or early 1947 a Bedouin shepherd found ancient scrolls in a cave near Qumran by the Dead Sea. The caves held the oldest surviving manuscripts of books later in the Bible.",
     "wiki": "Dead_Sea_Scrolls"
+   },
+   {
+    "id": "religion-reichskonkordat-1933",
+    "name": "The Holy See and Hitler's Germany sign the Reichskonkordat",
+    "year": 1933,
+    "lat": 41.9022,
+    "lon": 12.4539,
+    "desc": "On 20 July 1933 Cardinal Pacelli and Franz von Papen signed a concordat protecting Catholic schools and worship in return for clergy staying out of party politics. It remains in force.",
+    "wiki": "Reichskonkordat",
+    "grokipedia": "Reichskonkordat"
    }
   ],
   "polities": [
