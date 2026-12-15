@@ -23358,6 +23358,16 @@
     "desc": "On 28 October 2018 right-wing congressman Jair Bolsonaro beat Fernando Haddad with over 55% of the runoff vote. His win brought Brazil's hard right to power after the Workers' Party era.",
     "wiki": "2018_Brazilian_general_election",
     "grokipedia": "2018_Brazilian_general_election"
+   },
+   {
+    "id": "geo-trump-kim-singapore-summit-2018",
+    "name": "Trump and Kim Jong Un meet in Singapore, the first US–North Korea leaders' summit",
+    "year": 2018,
+    "lat": 1.2494,
+    "lon": 103.8303,
+    "desc": "On 12 June 2018 Donald Trump and Kim Jong Un met on Sentosa and signed a joint statement on denuclearization. No US president had met a North Korean leader before.",
+    "wiki": "2018_North_Korea–United_States_Singapore_Summit",
+    "grokipedia": "2018_North_Korea–United_States_Singapore_Summit"
    }
   ],
   "polities": [
@@ -34640,6 +34650,16 @@
     "desc": "On 11 October 2025 the unit that helped bring Rajoelina to power in 2009 joined protests over power and water cuts. The next day it declared control of the army. Rajoelina fled the country, and on 17 October CAPSAT colonel Michael Randrianirina was sworn in as interim president.",
     "wiki": "2025_Malagasy_coup_d%27%C3%A9tat",
     "grokipedia": "2025_Malagasy_coup_d%27%C3%A9tat"
+   },
+   {
+    "id": "geo-china-japan-taiwan-crisis-2025",
+    "name": "China punishes Japan with a travel warning and seafood ban over Takaichi's Taiwan remarks",
+    "year": 2025,
+    "lat": 35.6759,
+    "lon": 139.7448,
+    "desc": "After Japan's PM Sanae Takaichi said on 7 November 2025 that a Chinese attack on Taiwan could justify force, Beijing warned off tourists and halted seafood imports. It aimed coercion at a US ally.",
+    "wiki": "2025–2026_China–Japan_diplomatic_crisis",
+    "grokipedia": "2025–2026_China–Japan_diplomatic_crisis"
    }
   ],
   "polities": [
