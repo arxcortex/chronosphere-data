@@ -4951,6 +4951,16 @@
     "desc": "On 12 February 1502 a royal edict proclaimed in Seville gave Castile's Muslims until the end of April to convert or go. It ended legal Islam in Castile and created the Morisco minority.",
     "wiki": "Forced_conversions_of_Muslims_in_Spain",
     "grokipedia": "Forced_conversions_of_Muslims_in_Spain"
+   },
+   {
+    "id": "religion-alhambra-decree-expels-jews-1492",
+    "name": "Ferdinand and Isabella order Spain's Jews to convert or leave by the Alhambra Decree",
+    "year": 1492,
+    "lat": 37.1761,
+    "lon": -3.5881,
+    "desc": "On 31 March 1492 the Catholic Monarchs ordered unconverted Jews to leave Castile and Aragon by the end of July. Sephardic Jews scattered to North Africa, Italy and the Ottoman Empire.",
+    "wiki": "Alhambra_Decree",
+    "grokipedia": "Alhambra_Decree"
    }
   ],
   "polities": [

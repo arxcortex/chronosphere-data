@@ -23398,6 +23398,16 @@
     "desc": "On 12 June 2018 Donald Trump and Kim Jong Un met on Sentosa and signed a joint statement on denuclearization. No US president had met a North Korean leader before.",
     "wiki": "2018_North_Korea–United_States_Singapore_Summit",
     "grokipedia": "2018_North_Korea–United_States_Singapore_Summit"
+   },
+   {
+    "id": "geo-iran-seizes-stena-impero-2019",
+    "name": "Iran's Revolutionary Guard seizes the British tanker Stena Impero in the Strait of Hormuz",
+    "year": 2019,
+    "lat": 26.57,
+    "lon": 56.25,
+    "desc": "On 19 July 2019 IRGC forces seized the UK-flagged Stena Impero in the Strait of Hormuz, weeks after Gibraltar detained the Iranian tanker Grace 1. Tankers became bargaining chips at the Gulf's exit.",
+    "wiki": "2019%E2%80%932021_Persian_Gulf_crisis",
+    "grokipedia": "2019%E2%80%932021_Persian_Gulf_crisis"
    }
   ],
   "polities": [
@@ -36580,6 +36590,16 @@
     "desc": "After heavy Labour losses in the May 2026 elections, Keir Starmer quit on 22 June and Andy Burnham took office on 20 July. Labour MPs forced out the leader who won a 172-seat majority in 2024.",
     "wiki": "2026_Labour_Party_leadership_crisis",
     "grokipedia": "Andy_Burnham"
+   },
+   {
+    "id": "geo-houthis-seize-mokha-bab-el-mandeb-2026",
+    "name": "Houthis seize Mokha and Perim Island, tightening their grip on the Bab el-Mandeb",
+    "year": 2026,
+    "lat": 12.65,
+    "lon": 43.42,
+    "desc": "In September 2026 Houthi forces took Mokha and Perim Island from Saudi-backed Yemeni government forces. With Hormuz shut, Saudi oil's Red Sea route via the Bab el-Mandeb came under Houthi pressure.",
+    "wiki": "2026_Yemen_offensives",
+    "grokipedia": "Houthis"
    }
   ],
   "polities": [
