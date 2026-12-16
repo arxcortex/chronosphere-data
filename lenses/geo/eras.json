@@ -10886,6 +10886,16 @@
     "desc": "On 3 March 1861 Alexander II's manifesto freed more than 23 million serfs, after defeat in Crimea exposed Russia's weakness. Its land terms still favored the landowners.",
     "wiki": "Emancipation_reform_of_1861",
     "grokipedia": "Emancipation_reform_of_1861"
+   },
+   {
+    "id": "geo-macaulay-minute-on-education-1835",
+    "name": "Macaulay's Minute makes English the medium of higher learning in British India",
+    "year": 1835,
+    "lat": 22.5726,
+    "lon": 88.3639,
+    "desc": "On 2 February 1835 Thomas Macaulay urged funding English over Sanskrit and Arabic learning; Bentinck's council adopted it on 7 March. It set out to raise an English-educated class.",
+    "wiki": "English_Education_Act_1835",
+    "grokipedia": "English_Education_Act_1835"
    }
   ],
   "polities": [
@@ -29026,6 +29036,16 @@
     "desc": "Mahsa Amini, 22, died on 16 September 2022 after Iran's morality police detained her over her hijab. Protests under 'Woman, Life, Freedom' spread nationwide but left the leadership in power.",
     "wiki": "Mahsa_Amini_protests",
     "grokipedia": "Mahsa_Amini_protests"
+   },
+   {
+    "id": "geo-shinzo-abe-assassinated-2022",
+    "name": "Former Japanese PM Shinzo Abe is shot dead at a campaign speech in Nara",
+    "year": 2022,
+    "lat": 34.6939,
+    "lon": 135.7836,
+    "desc": "On 8 July 2022 Tetsuya Yamagami shot Abe with a homemade gun outside Yamato-Saidaiji Station. His grudge against the Unification Church exposed its ties to the ruling LDP.",
+    "wiki": "Assassination_of_Shinzo_Abe",
+    "grokipedia": "Assassination_of_Shinzo_Abe"
    }
   ],
   "polities": [
