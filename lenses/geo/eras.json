@@ -2802,6 +2802,16 @@
     "desc": "Jailed at Pavia in 523 on a treason charge, the former consul wrote a dialogue with Lady Philosophy on fortune and God. Alfred, Chaucer and Elizabeth I later translated it; he died in 524.",
     "wiki": "On_the_Consolation_of_Philosophy",
     "grokipedia": "On_the_Consolation_of_Philosophy"
+   },
+   {
+    "id": "geo-justinian-code-corpus-juris-civilis-529",
+    "name": "Justinian's Code takes force, opening the Corpus Juris Civilis compilation of Roman law",
+    "year": 529,
+    "lat": 41.0082,
+    "lon": 28.9784,
+    "desc": "On 7 April 529 Justinian's commission issued one Code of imperial laws; the Digest and Institutes followed in 533. Recovered in Italy about 1070, it grounded Europe's civil law tradition.",
+    "wiki": "Corpus_Juris_Civilis",
+    "grokipedia": "Corpus_Juris_Civilis"
    }
   ],
   "polities": [
@@ -23408,6 +23418,16 @@
     "desc": "On 19 July 2019 IRGC forces seized the UK-flagged Stena Impero in the Strait of Hormuz, weeks after Gibraltar detained the Iranian tanker Grace 1. Tankers became bargaining chips at the Gulf's exit.",
     "wiki": "2019%E2%80%932021_Persian_Gulf_crisis",
     "grokipedia": "2019%E2%80%932021_Persian_Gulf_crisis"
+   },
+   {
+    "id": "geo-gulf-of-oman-tanker-attacks-2019",
+    "name": "Explosions cripple the tankers Kokuka Courageous and Front Altair in the Gulf of Oman",
+    "year": 2019,
+    "lat": 25.483,
+    "lon": 57.543,
+    "desc": "On 13 June 2019 two tankers caught fire after attacks near Hormuz as Japan's Abe met Khamenei in Tehran. The US blamed Iran, which denied it, and the Gulf shipping crisis deepened.",
+    "wiki": "June_2019_Gulf_of_Oman_incident",
+    "grokipedia": "June_2019_Gulf_of_Oman_incident"
    }
   ],
   "polities": [
@@ -27168,6 +27188,16 @@
     "desc": "On 8 December 2021 the Bundestag elected Scholz 395 to 303, ending Merkel's 16 years in office. His three-party coalition took over Europe's largest economy as the pandemic worsened.",
     "wiki": "Angela_Merkel",
     "grokipedia": "Angela_Merkel"
+   },
+   {
+    "id": "geo-tigray-forces-advance-state-of-emergency-2021",
+    "name": "Tigrayan forces take Dessie and Kombolcha, and Ethiopia declares a state of emergency",
+    "year": 2021,
+    "lat": 11.1333,
+    "lon": 39.6333,
+    "desc": "In November 2021 Tigray Defense Forces took towns on the highway to Addis Ababa; Ethiopia declared a state of emergency on 2 November. By 20 December the TPLF had pulled back to Tigray.",
+    "wiki": "2021–2022_Ethiopian_state_of_emergency",
+    "grokipedia": "Ethiopian_civil_conflict_(2018–present)"
    }
   ],
   "polities": [
