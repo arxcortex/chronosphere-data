@@ -1931,6 +1931,16 @@
     "desc": "In AD 212 the Constitutio Antoniniana made free provincials citizens, ending a status held mostly by Italians. The historian Cassius Dio said Caracalla's real aim was to widen the tax base.",
     "wiki": "Constitutio_Antoniniana",
     "grokipedia": "Constitutio_Antoniniana"
+   },
+   {
+    "id": "geo-constantine-dedicates-constantinople-330",
+    "name": "Constantine dedicates Constantinople as the Roman Empire's new eastern capital",
+    "year": 330,
+    "lat": 41.0086,
+    "lon": 28.9714,
+    "desc": "On 11 May 330 Constantine consecrated rebuilt Byzantium as Constantinople, a New Rome on the Bosporus. It remained the seat of Roman, later Byzantine, emperors until the Ottoman conquest of 1453.",
+    "wiki": "Constantinople",
+    "grokipedia": "Constantinople"
    }
   ],
   "polities": [
@@ -16278,6 +16288,16 @@
     "lon": -0.4944,
     "desc": "Operation Overlord: 156,000 Allied troops land on the Normandy beaches on June 6, 1944. The largest amphibious invasion in history opens the Western Front. Within eleven months the Wehrmacht surrenders unconditionally.",
     "wiki": "Normandy_landings"
+   },
+   {
+    "id": "geo-hayek-road-to-serfdom-1944",
+    "name": "Friedrich Hayek publishes The Road to Serfdom, warning that central planning ends freedom",
+    "year": 1944,
+    "lat": 51.5074,
+    "lon": -0.1278,
+    "desc": "In March 1944 Routledge published Hayek's argument that state economic planning leads to tyranny. Condensed by Reader's Digest in 1945, it became a touchstone for postwar critics of planning.",
+    "wiki": "The_Road_to_Serfdom",
+    "grokipedia": "The_Road_to_Serfdom"
    }
   ],
   "polities": [
