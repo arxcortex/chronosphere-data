@@ -11991,6 +11991,15 @@
     "desc": "In 1874 Nietzsche held that monumental, antiquarian and critical history serve life when balanced and poison it when one form rules. The essay remains the brief against history that buries action.",
     "wiki": "Untimely_Meditations",
     "grokipedia": "Untimely_Meditations"
+   },
+   {
+    "id": "geo-spooner-unconstitutionality-of-slavery-1845",
+    "name": "Lysander Spooner publishes The Unconstitutionality of Slavery",
+    "year": 1845,
+    "lat": 42.3601,
+    "lon": -71.0589,
+    "desc": "In 1845 Boston jurist Lysander Spooner argued from natural law and constitutional text that US slavery had no legal basis. His tract split abolitionists and swayed Frederick Douglass.",
+    "wiki": "The_Unconstitutionality_of_Slavery"
    }
   ],
   "polities": [
@@ -34760,6 +34769,15 @@
     "desc": "After Japan's PM Sanae Takaichi said on 7 November 2025 that a Chinese attack on Taiwan could justify force, Beijing warned off tourists and halted seafood imports. It aimed coercion at a US ally.",
     "wiki": "2025–2026_China–Japan_diplomatic_crisis",
     "grokipedia": "2025–2026_China–Japan_diplomatic_crisis"
+   },
+   {
+    "id": "geo-german-federal-election-merz-afd-2025",
+    "name": "Merz's CDU/CSU wins Germany's snap election as the AfD doubles to second place",
+    "year": 2025,
+    "lat": 52.5186,
+    "lon": 13.3761,
+    "desc": "On 23 February 2025 Merz's CDU/CSU won 28.6% in Germany's snap Bundestag vote as the AfD doubled to 20.8% and the SPD fell to 16.4%. The shift ended Scholz's coalition and reshaped Berlin.",
+    "wiki": "2025_German_federal_election"
    }
   ],
   "polities": [
