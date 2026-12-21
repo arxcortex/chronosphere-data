@@ -13208,6 +13208,16 @@
     "lon": -0.1278,
     "desc": "In 1904 Halford Mackinder told the Royal Geographical Society that whoever held inner Eurasia's pivot area could dominate the world. His heartland theory helped found modern geopolitics.",
     "wiki": "The_Geographical_Pivot_of_History"
+   },
+   {
+    "id": "geo-lei-aurea-abolishes-slavery-brazil-1888",
+    "name": "Brazil abolishes slavery as Princess Isabel signs the Lei Áurea",
+    "year": 1888,
+    "lat": -22.9111,
+    "lon": -43.2056,
+    "desc": "On 13 May 1888 Princess Isabel, regent for Pedro II, signed the Lei Áurea in Rio de Janeiro, declaring slavery extinct in Brazil. Brazil was the last country in the Americas to abolish slavery.",
+    "wiki": "Lei_Áurea",
+    "grokipedia": "Lei_Áurea"
    }
   ],
   "polities": [
@@ -18594,6 +18604,16 @@
     "lon": 120.9977,
     "desc": "Morris Chang founds Taiwan Semiconductor Manufacturing Company in Hsinchu Science Park as a pure-play foundry — a company that only manufactures chips designed by others. The model is initially dismissed; it becomes the foundation of the modern semiconductor industry. By 2025 TSMC fabricates over 90 percent of the world's most advanced logic chips, including every leading-edge Apple, AMD, Nvidia, and Broadcom product. The Taiwan Strait becomes the single most important choke point in the global economy — the 'silicon shield' underwriting Taiwanese sovereignty and locking American and Chinese strategic interests into direct confrontation.",
     "wiki": "TSMC"
+   },
+   {
+    "id": "geo-geertz-interpretation-of-cultures-1973",
+    "name": "Clifford Geertz publishes The Interpretation of Cultures and its 'thick description'",
+    "year": 1973,
+    "lat": 40.3317,
+    "lon": -74.6678,
+    "desc": "In 1973 Geertz, at Princeton's Institute for Advanced Study, collected essays reading culture as webs of meaning through 'thick description'. It spread interpretive method across the social sciences.",
+    "wiki": "The_Interpretation_of_Cultures",
+    "grokipedia": "The_Interpretation_of_Cultures"
    }
   ],
   "polities": [
@@ -36688,6 +36708,15 @@
     "desc": "On 25 October 2026 Serbia's Student List won 53.7% and 140 of 250 seats, ending Serbian Progressive Party rule since 2012, and Vučić conceded. The student protest movement reshaped Serbian politics.",
     "wiki": "2026_Serbian_parliamentary_election",
     "grokipedia": "2026_Serbian_parliamentary_election"
+   },
+   {
+    "id": "geo-mecca-defence-alliance-2026",
+    "name": "Saudi Arabia, Pakistan and Turkey sign the Mecca Defence Alliance",
+    "year": 2026,
+    "lat": 21.4225,
+    "lon": 39.8233,
+    "desc": "On 7 August 2026 Saudi Arabia, Pakistan and Turkey signed a mutual defence pact in Mecca, treating an attack on one as an attack on all. It formed a NATO-style Middle East alliance amid the Iran war.",
+    "wiki": "Mecca_Defence_Alliance"
    }
   ],
   "polities": [
