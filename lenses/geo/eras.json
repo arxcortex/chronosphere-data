@@ -12000,6 +12000,16 @@
     "lon": -71.0589,
     "desc": "In 1845 Boston jurist Lysander Spooner argued from natural law and constitutional text that US slavery had no legal basis. His tract split abolitionists and swayed Frederick Douglass.",
     "wiki": "The_Unconstitutionality_of_Slavery"
+   },
+   {
+    "id": "geo-alaska-purchase-1867",
+    "name": "The United States buys Alaska from Russia for $7.2 million",
+    "year": 1867,
+    "lat": 57.0533,
+    "lon": -135.3347,
+    "desc": "Seward and Russia's Stoeckl signed the Alaska purchase treaty in Washington on 30 March 1867, and the US flag rose at Sitka on 18 October. The $7.2 million sale ended Russia's hold in North America.",
+    "wiki": "Alaska_Purchase",
+    "grokipedia": "Alaska_Purchase"
    }
   ],
   "polities": [
@@ -36668,6 +36678,16 @@
     "desc": "In September 2026 Houthi forces took Mokha and Perim Island from Saudi-backed Yemeni government forces. With Hormuz shut, Saudi oil's Red Sea route via the Bab el-Mandeb came under Houthi pressure.",
     "wiki": "2026_Yemen_offensives",
     "grokipedia": "Houthis"
+   },
+   {
+    "id": "geo-serbia-student-list-election-2026",
+    "name": "Serbia's Student List wins an absolute majority, ending SNS control of parliament",
+    "year": 2026,
+    "lat": 44.8117,
+    "lon": 20.4658,
+    "desc": "On 25 October 2026 Serbia's Student List won 53.7% and 140 of 250 seats, ending Serbian Progressive Party rule since 2012, and Vučić conceded. The student protest movement reshaped Serbian politics.",
+    "wiki": "2026_Serbian_parliamentary_election",
+    "grokipedia": "2026_Serbian_parliamentary_election"
    }
   ],
   "polities": [
