@@ -23507,6 +23507,16 @@
     "desc": "On 13 June 2019 two tankers caught fire after attacks near Hormuz as Japan's Abe met Khamenei in Tehran. The US blamed Iran, which denied it, and the Gulf shipping crisis deepened.",
     "wiki": "June_2019_Gulf_of_Oman_incident",
     "grokipedia": "June_2019_Gulf_of_Oman_incident"
+   },
+   {
+    "id": "geo-ober-demopolis-democracy-before-liberalism-2017",
+    "name": "Josiah Ober publishes Demopolis: Democracy before Liberalism",
+    "year": 2017,
+    "lat": 52.2053,
+    "lon": 0.1218,
+    "desc": "In 2017 Stanford classicist Josiah Ober published Demopolis with Cambridge University Press, drawing on ancient Athens to define democracy as collective self-rule prior to modern liberalism.",
+    "wiki": "Josiah_Ober",
+    "grokipedia": "Athenian_democracy"
    }
   ],
   "polities": [
@@ -36737,6 +36747,16 @@
     "lon": 39.8233,
     "desc": "On 7 August 2026 Saudi Arabia, Pakistan and Turkey signed a mutual defence pact in Mecca, treating an attack on one as an attack on all. It formed a NATO-style Middle East alliance amid the Iran war.",
     "wiki": "Mecca_Defence_Alliance"
+   },
+   {
+    "id": "geo-sdf-integrated-syria-2026",
+    "name": "SDF dissolves into the Syrian army, ending Rojava self-rule",
+    "year": 2026,
+    "lat": 33.5138,
+    "lon": 36.2765,
+    "desc": "On 25 August 2026 commander Mazloum Abdi announced in Damascus that the SDF had dissolved into the Syrian army. The deal absorbed Rojava's autonomous institutions and reunited northeast Syria.",
+    "wiki": "Syrian_Democratic_Forces",
+    "grokipedia": "Syrian_Democratic_Forces"
    }
   ],
   "polities": [
