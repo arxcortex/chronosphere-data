@@ -640,6 +640,16 @@
     "desc": "In September 480 BC an outnumbered Greek fleet under Themistocles routed the Persian navy off Salamis. It forced Xerxes to withdraw and turned the war, launching Athens as a sea power.",
     "wiki": "Battle_of_Salamis",
     "grokipedia": "Battle_of_Salamis"
+   },
+   {
+    "id": "geo-jing-ke-assassination-attempt-qin--227",
+    "name": "Jing Ke fails to assassinate King Zheng of Qin at the court of Xianyang",
+    "year": -227,
+    "lat": 34.3299,
+    "lon": 108.7088,
+    "desc": "In 227 BC the Yan envoy Jing Ke hid a dagger in a map scroll to kill King Zheng of Qin at Xianyang, but missed. Qin swiftly crushed Yan and completed China's first imperial unification in 221 BC.",
+    "wiki": "Jing_Ke",
+    "grokipedia": "Jing_Ke"
    }
   ],
   "polities": [
@@ -18614,6 +18624,16 @@
     "desc": "In 1973 Geertz, at Princeton's Institute for Advanced Study, collected essays reading culture as webs of meaning through 'thick description'. It spread interpretive method across the social sciences.",
     "wiki": "The_Interpretation_of_Cultures",
     "grokipedia": "The_Interpretation_of_Cultures"
+   },
+   {
+    "id": "geo-foucault-history-of-sexuality-1976",
+    "name": "Michel Foucault publishes Volume 1 of The History of Sexuality in Paris",
+    "year": 1976,
+    "lat": 48.8566,
+    "lon": 2.3522,
+    "desc": "In 1976 Michel Foucault published The Will to Knowledge, arguing modern institutions produce sexuality as a category rather than merely repressing it. It reshaped debates on power and discourse.",
+    "wiki": "The_History_of_Sexuality",
+    "grokipedia": "The_History_of_Sexuality"
    }
   ],
   "polities": [
