@@ -1135,6 +1135,16 @@
     "desc": "In 146 BCE Scipio Aemilianus razed Carthage after a three-year siege while Lucius Mummius sacked Corinth. Rome ended Punic and Achaean independence, emerging as master of the Mediterranean.",
     "wiki": "Siege_of_Carthage_(Third_Punic_War)",
     "grokipedia": "Third_Punic_War"
+   },
+   {
+    "id": "geo-cicero-de-legibus--52",
+    "name": "Cicero begins De Legibus, rooting true law in right reason and nature",
+    "year": -52,
+    "lat": 41.8925,
+    "lon": 12.4853,
+    "desc": "Around 52 BC Cicero began De Legibus, a dialogue arguing that true law rests on right reason shared by gods and men. It carried Stoic natural law into Roman thought and later European jurisprudence.",
+    "wiki": "De_legibus",
+    "grokipedia": "Cicero"
    }
   ],
   "polities": [
@@ -6408,6 +6418,16 @@
     "desc": "Printed in Leuven in 1516 with Erasmus's help, More's Utopia set an island of common property against the greed of Europe's kings and landlords. Its title named a genre.",
     "wiki": "Utopia_(book)",
     "grokipedia": "Utopia_(book)"
+   },
+   {
+    "id": "geo-rumelihisari-completed-1452",
+    "name": "Mehmed II builds Rumelihisarı to cut the Bosporus before attacking Constantinople",
+    "year": 1452,
+    "lat": 41.0847,
+    "lon": 29.0561,
+    "desc": "In 1452 Mehmed II built Rumelihisarı, the 'strait-cutter' fortress, on the Bosporus opposite Anadoluhisarı. The forts let Ottoman cannon choke sea traffic to Constantinople before the 1453 siege.",
+    "wiki": "Rumelihisar%C4%B1",
+    "grokipedia": "Rumelihisar%C4%B1"
    }
   ],
   "polities": [
@@ -36777,6 +36797,15 @@
     "desc": "On 25 August 2026 commander Mazloum Abdi announced in Damascus that the SDF had dissolved into the Syrian army. The deal absorbed Rojava's autonomous institutions and reunited northeast Syria.",
     "wiki": "Syrian_Democratic_Forces",
     "grokipedia": "Syrian_Democratic_Forces"
+   },
+   {
+    "id": "geo-greenland-security-agreement-2026",
+    "name": "US, Denmark and Greenland sign a deal expanding the US military presence",
+    "year": 2026,
+    "lat": 64.1767,
+    "lon": -51.7361,
+    "desc": "On 22 September 2026 the US, Denmark and Greenland signed a deal at UN headquarters, expanding the US military presence. It ended months of annexation threats while affirming Danish sovereignty.",
+    "wiki": "2026_US%E2%80%93Denmark%E2%80%93Greenland_agreement"
    }
   ],
   "polities": [
