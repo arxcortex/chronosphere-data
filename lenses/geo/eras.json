@@ -1125,6 +1125,16 @@
     "desc": "Soon after Augustus died in AD 14, Agrippa Postumus was killed on his exile island of Pianosa. Tiberius denied giving the order, but the killing removed Augustus's last grandson.",
     "wiki": "Agrippa_Postumus",
     "grokipedia": "Agrippa_Postumus"
+   },
+   {
+    "id": "geo-rome-destroys-carthage-and-corinth--146",
+    "name": "Rome destroys Carthage and Corinth in the same year",
+    "year": -146,
+    "lat": 36.8528,
+    "lon": 10.3233,
+    "desc": "In 146 BCE Scipio Aemilianus razed Carthage after a three-year siege while Lucius Mummius sacked Corinth. Rome ended Punic and Achaean independence, emerging as master of the Mediterranean.",
+    "wiki": "Siege_of_Carthage_(Third_Punic_War)",
+    "grokipedia": "Third_Punic_War"
    }
   ],
   "polities": [
@@ -27287,6 +27297,16 @@
     "desc": "In November 2021 Tigray Defense Forces took towns on the highway to Addis Ababa; Ethiopia declared a state of emergency on 2 November. By 20 December the TPLF had pulled back to Tigray.",
     "wiki": "2021–2022_Ethiopian_state_of_emergency",
     "grokipedia": "Ethiopian_civil_conflict_(2018–present)"
+   },
+   {
+    "id": "geo-jovenel-moise-assassinated-2021",
+    "name": "Mercenaries assassinate Haitian President Jovenel Moïse in Port-au-Prince",
+    "year": 2021,
+    "lat": 18.4986,
+    "lon": -72.2975,
+    "desc": "On 7 July 2021 armed commandos stormed President Jovenel Moïse's home in Port-au-Prince and killed him. The killing left Haiti without an elected leader as armed gangs seized the capital.",
+    "wiki": "Assassination_of_Jovenel_Moïse",
+    "grokipedia": "Assassination_of_Jovenel_Moïse"
    }
   ],
   "polities": [
