@@ -12050,6 +12050,16 @@
     "desc": "Seward and Russia's Stoeckl signed the Alaska purchase treaty in Washington on 30 March 1867, and the US flag rose at Sitka on 18 October. The $7.2 million sale ended Russia's hold in North America.",
     "wiki": "Alaska_Purchase",
     "grokipedia": "Alaska_Purchase"
+   },
+   {
+    "id": "geo-ottoman-land-code-1858",
+    "name": "The Ottoman Land Code of 1858 reorganizes land tenure across the empire",
+    "year": 1858,
+    "lat": 41.0082,
+    "lon": 28.9784,
+    "desc": "In 1858 the Ottoman Empire issued a land code from the Tanzimat Council, requiring registration and sorting land into legal categories. It sought more tax revenue and tighter state control of tenure.",
+    "wiki": "Ottoman_Land_Code_of_1858",
+    "grokipedia": "Ottoman_Land_Code_of_1858"
    }
   ],
   "polities": [
@@ -19768,6 +19778,16 @@
     "lon": 111.0069,
     "desc": "The largest power station on earth by installed capacity — 22.5 GW across 32 turbines, roughly the output of 20 nuclear reactors. 2.3 kilometers of concrete across the Yangtze in Hubei; 1.3 million people relocated; hundreds of archaeological sites submerged. The dam embodies the Chinese developmental state at its ambition: centralized, enormous, indifferent to cost. Completed in 2006, full generating capacity reached in 2012. Flood-control benefits disputed; sedimentation and seismic side-effects ongoing. The 21st-century successor to the Hoover Dam as the emblem of state-built infrastructure.",
     "wiki": "Three_Gorges_Dam"
+   },
+   {
+    "id": "geo-ricoeur-reality-of-the-historical-past-1984",
+    "name": "Paul Ricoeur publishes The Reality of the Historical Past",
+    "year": 1984,
+    "lat": 43.0392,
+    "lon": -87.9325,
+    "desc": "In 1984 Marquette University Press published Paul Ricoeur's Aquinas Lecture, The Reality of the Historical Past. It asked what it means to call the past real, and shaped later debate on narrative.",
+    "wiki": "Paul_Ricœur",
+    "grokipedia": "Paul_Ricœur"
    }
   ],
   "polities": [
