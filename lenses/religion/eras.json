@@ -3620,6 +3620,16 @@
     "desc": "In 863 the Byzantine brothers Cyril and Methodius came to Great Moravia at Prince Rastislav's request, bringing a Slavic liturgy in their Glagolitic script. Their work gave the Slavs a written tongue.",
     "wiki": "Cyril_and_Methodius",
     "grokipedia": "Cyril_and_Methodius"
+   },
+   {
+    "id": "religion-husayn-killed-at-karbala-680",
+    "name": "Umayyad troops kill Husayn ibn Ali, grandson of Muhammad, at Karbala",
+    "year": 680,
+    "lat": 32.6153,
+    "lon": 44.0314,
+    "desc": "On 10 October 680, Umayyad forces under Yazid I killed Husayn ibn Ali and his small party at Karbala. His death became the central martyrdom of Shia Islam, mourned each year on Ashura.",
+    "wiki": "Battle_of_Karbala",
+    "grokipedia": "Battle_of_Karbala"
    }
   ],
   "polities": [
