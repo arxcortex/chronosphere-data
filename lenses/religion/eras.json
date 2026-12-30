@@ -3043,6 +3043,26 @@
     "desc": "In 787 a council called by Empress Irene affirmed the veneration, not worship, of icons, reversing an imperial ban. Catholics and Orthodox count it as the seventh ecumenical council.",
     "wiki": "Second_Council_of_Nicaea",
     "grokipedia": "Second_Council_of_Nicaea"
+   },
+   {
+    "id": "religion-abbasid-caliph-proclaimed-kufa-749",
+    "name": "Abu al-Abbas al-Saffah is proclaimed the first Abbasid caliph at Kufa",
+    "year": 749,
+    "lat": 32.0286,
+    "lon": 44.4008,
+    "desc": "In November 749 the Abbasid revolt, raised in Khurasan under black banners, acclaimed Abu al-Abbas al-Saffah caliph at Kufa. Weeks later his army broke the Umayyads at the Zab.",
+    "wiki": "Abbasid_Revolution",
+    "grokipedia": "Abbasid_Revolution"
+   },
+   {
+    "id": "religion-triumph-of-orthodoxy-843",
+    "name": "Empress Theodora and Patriarch Methodios restore the icons in Constantinople",
+    "year": 843,
+    "lat": 41.0083,
+    "lon": 28.98,
+    "desc": "On 11 March 843 a procession carried icons from Blachernae to Hagia Sophia after a synod under Theodora and Patriarch Methodios. It ended Byzantine iconoclasm and is kept as the Feast of Orthodoxy.",
+    "wiki": "Feast_of_Orthodoxy",
+    "grokipedia": "Feast_of_Orthodoxy"
    }
   ],
   "polities": [

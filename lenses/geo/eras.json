@@ -1145,6 +1145,16 @@
     "desc": "Around 52 BC Cicero began De Legibus, a dialogue arguing that true law rests on right reason shared by gods and men. It carried Stoic natural law into Roman thought and later European jurisprudence.",
     "wiki": "De_legibus",
     "grokipedia": "Cicero"
+   },
+   {
+    "id": "geo-tacitus-annals-116",
+    "name": "Tacitus writes the Annals, dissecting how the Roman principate masked autocracy",
+    "year": 116,
+    "lat": 41.9028,
+    "lon": 12.4964,
+    "desc": "Around AD 116 Roman senator Tacitus composed the Annals, tracing Rome from Augustus's death through Nero. His anatomy of imperial hypocrisy became a lasting text of political realism.",
+    "wiki": "Annals_(Tacitus)",
+    "grokipedia": "Annals_(Tacitus)"
    }
   ],
   "polities": [
@@ -18674,6 +18684,15 @@
     "desc": "In 1976 Michel Foucault published The Will to Knowledge, arguing modern institutions produce sexuality as a category rather than merely repressing it. It reshaped debates on power and discourse.",
     "wiki": "The_History_of_Sexuality",
     "grokipedia": "The_History_of_Sexuality"
+   },
+   {
+    "id": "geo-novick-that-noble-dream-1988",
+    "name": "Peter Novick publishes That Noble Dream on objectivity in history",
+    "year": 1988,
+    "lat": 41.8819,
+    "lon": -87.6278,
+    "desc": "In 1988 Cambridge University Press published Peter Novick's That Noble Dream, on the ideal of objectivity among American historians. It became a key text in debate on whether history can be objective.",
+    "wiki": "Peter_Novick"
    }
   ],
   "polities": [
@@ -33007,6 +33026,16 @@
     "desc": "On 15 September 2024 López Obrador enacted amendments putting all judges to popular vote and cutting the Supreme Court from 11 to 9. Backers cited corruption; critics warned of lost independence.",
     "wiki": "2024_Mexican_judicial_reform",
     "grokipedia": "2024_Mexican_judicial_reform"
+   },
+   {
+    "id": "geo-sweden-joins-nato-2024",
+    "name": "Sweden joins NATO as the alliance's 32nd member",
+    "year": 2024,
+    "lat": 59.3293,
+    "lon": 18.0686,
+    "desc": "On 7 March 2024 Sweden deposited its accession instrument in Washington to become NATO's 32nd member. It ended two centuries of non-alignment and brought the Baltic Sea rim under NATO.",
+    "wiki": "Sweden–NATO_relations",
+    "grokipedia": "Sweden–NATO_relations"
    }
   ],
   "polities": [
@@ -36826,6 +36855,16 @@
     "lon": -51.7361,
     "desc": "On 22 September 2026 the US, Denmark and Greenland signed a deal at UN headquarters, expanding the US military presence. It ended months of annexation threats while affirming Danish sovereignty.",
     "wiki": "2026_US%E2%80%93Denmark%E2%80%93Greenland_agreement"
+   },
+   {
+    "id": "geo-democrats-win-2026-midterms",
+    "name": "Democrats win the House and Senate in the 2026 midterm elections",
+    "year": 2026,
+    "lat": 38.8897,
+    "lon": -77.0089,
+    "desc": "On 3 November 2026 Democrats won majorities in the House and Senate, gaining nine Senate seats. It was the first election since 2006 in which both chambers of Congress changed party control.",
+    "wiki": "2026_United_States_elections",
+    "grokipedia": "2026_United_States_elections"
    }
   ],
   "polities": [
